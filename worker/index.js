@@ -118,7 +118,17 @@ async function page(req, env, url) {
 
 const okType = t => /^image\/(jpeg|png|webp|gif|heic|heif)$/.test(t) || /^audio\/[\w.+-]+$/.test(t) || t === 'application/pdf';
 const s = (v, n) => (typeof v === 'string' ? v : '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, n);
-async function send(req, env, url) {
+// tell Meir that something is waiting
+async function mail(env, rows, files) {
+  if (!env.EMAIL) return;
+  const n = (await q(env, `SELECT COUNT(DISTINCT grp) n FROM items WHERE created>?`, Date.now() - 864e5))[0].n; if (n > 40) return; // a flood shouldn't fill his inbox
+  const r = rows[0], d = JSON.parse(r.data), wait = (await q(env, `SELECT COUNT(*) n FROM items WHERE status='pending'`))[0].n;
+  const what = { edit: rows.length > 1 ? rows.length + ' corrections' : 'a correction', story: 'a story', photo: 'a photo or paper', voice: 'a recording', person: 'a new person: ' + d.name, question: 'a question', answer: 'an answer', note: 'a note' }[r.kind];
+  const who = r.name || 'Someone', about = pagename(r.page), o = env.ORIGIN;
+  await env.EMAIL.send({ from: { email: 'site@family.meirwarcel.com', name: 'Family site' }, to: env.MAILTO, subject: `${who.replace(/\s+/g, ' ')} sent ${what}${about && r.page !== '/' ? ' about ' + about : ''}`.replace(/[\r\n]+/g, ' ').slice(0, 150),
+    text: `${who} sent ${what}${about ? ' (' + about + ')' : ''}.\n\n${rows.slice(0, 5).map(x => (x.title ? x.title + '\n' : '') + (x.kind === 'edit' ? 'Before: ' + x.old.slice(0, 600) + '\nNow: ' : '') + x.body.slice(0, 1500)).join('\n\n')}${files ? `\n\nFiles: ${files}` : ''}${r.contact ? '\n\nContact: ' + r.contact : ''}\n\nWaiting for you: ${wait}\n${o}/review` });
+}
+async function send(req, env, url, ctx) {
   if (+req.headers.get('content-length') > 60e6) return json({ error: 'That is too much at once. Send the files one or two at a time.' }, 413);
   let f; try { f = await req.formData(); } catch { return json({ error: 'The form did not arrive in one piece. Please try again.' }, 400); }
   if (f.get('website')) return json({ ok: true }); // only robots fill this in
@@ -147,6 +157,7 @@ async function send(req, env, url) {
     ...rows.map(r => env.DB.prepare(`INSERT INTO items(id,grp,kind,page,ref,title,old,body,name,contact,how,data,status,created,iph) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,'pending',?,?)`).bind(r.id, r.grp, r.kind, r.page, r.ref, r.title, r.old, r.body, r.name, r.contact, r.how, r.data, now, iph)),
     ...saved.map(x => env.DB.prepare(`INSERT INTO files(id,type,name,size,item) VALUES(?,?,?,?,?)`).bind(...x, rows[0].id)),
   ]);
+  ctx.waitUntil(mail(env, rows, saved.length).catch(e => console.error('mail', e.message)));
   return json({ ok: true, n: rows.length });
 }
 
@@ -159,10 +170,10 @@ async function start(env, url) {
   return json({ ok: true }, 200, { 'set-cookie': `fam=${t}; Path=/; HttpOnly; SameSite=Strict; Max-Age=15552000${url.protocol === 'https:' ? '; Secure' : ''}` });
 }
 async function tries(env) { const k = 'tries' + Math.floor(Date.now() / 36e5); await q(env, `DELETE FROM settings WHERE k LIKE 'tries%' AND k<>?`, k); const r = await q(env, `INSERT INTO settings VALUES(?,'1') ON CONFLICT(k) DO UPDATE SET v=CAST(v AS INTEGER)+1 RETURNING v`, k); return +r[0].v; }
-async function api(req, env, url) {
+async function api(req, env, url, ctx) {
   const p = url.pathname.slice(5);
   if (req.method === 'POST') { const o = req.headers.get('origin'); if (o && o !== url.origin) return json({ error: 'Not allowed.' }, 403); }
-  if (p === 'send' && req.method === 'POST') return send(req, env, url);
+  if (p === 'send' && req.method === 'POST') return send(req, env, url, ctx);
   if (p === 'export' || p === 'live') {
     const r = await q(env, `SELECT id,kind,page,ref,title,old,body,name,how,data,both,created,decided FROM items WHERE status='live' ORDER BY decided`), fs = await filesFor(env, r);
     return json(r.map(x => ({ ...x, data: JSON.parse(x.data || '{}'), about: pagename(x.page), files: (fs[x.id] || []).map(f => ({ url: url.origin + '/file/' + f.id, type: f.type, name: f.name })) })));
@@ -212,11 +223,11 @@ async function file(req, env, url) {
   return new Response(b, { headers: h });
 }
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (url.protocol === 'http:' && env.ORIGIN === 'https://' + url.host) { url.protocol = 'https:'; return Response.redirect(url, 301); }
     try {
-      if (url.pathname.startsWith('/api/')) return await api(req, env, url);
+      if (url.pathname.startsWith('/api/')) return await api(req, env, url, ctx);
       if (url.pathname.startsWith('/file/')) return await file(req, env, url);
       if (url.pathname === '/sitemap.xml') {
         let l = []; try { l = await q(env, `SELECT json_extract(data,'$.path') p FROM items WHERE kind='person' AND status='live'`); } catch { }

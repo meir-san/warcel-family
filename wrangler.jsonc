@@ -9,5 +9,6 @@
   },
   "d1_databases": [{ "binding": "DB", "database_name": "family" }],
   "kv_namespaces": [{ "binding": "FILES" }],
-  "vars": { "ORIGIN": "https://family.meirwarcel.com", "SETUP_HASH": "7e50782ff78fbeae07f8856389c7e8a31a50c6da7672f006a21f45a7871b99d0" }
+  "send_email": [{ "name": "EMAIL", "destination_address": "meir.warcel@gmail.com" }],
+  "vars": { "MAILTO": "meir.warcel@gmail.com", "ORIGIN": "https://family.meirwarcel.com", "SETUP_HASH": "7e50782ff78fbeae07f8856389c7e8a31a50c6da7672f006a21f45a7871b99d0" }
 }

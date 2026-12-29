@@ -1706,7 +1706,9 @@
     "icek-fabian",
     "ruchla-wielkobroda"
    ],
-   "married": [],
+   "married": [
+    "symcha-binem-fabian"
+   ],
    "certainty": "From records",
    "sources": [
     "FelixArchief, Holocaust victims 2822; causes of death 1937, no. 3593",
@@ -1722,7 +1724,8 @@
    "dates": "Born 18 April 1910, Janowo",
    "relation": "Chana’s son. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1738,7 +1741,8 @@
    "dates": "10 November 1919, Raciąż – deported 29 August 1942, Auschwitz",
    "relation": "Chana’s son. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1759,7 +1763,8 @@
    "dates": "30 September 1921, Raciąż – deported 29 August 1942, Auschwitz",
    "relation": "Chana’s daughter. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1776,7 +1781,8 @@
    "dates": "15 June 1925, Raciąż – deported 29 August 1942, Auschwitz",
    "relation": "Chana’s daughter. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1793,7 +1799,8 @@
    "dates": "18 December 1928, Antwerp – 3 May 1945, Ebensee",
    "relation": "Chana’s son. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1811,7 +1818,8 @@
    "dates": "12 October 1931, Antwerp – deported 31 October 1942, Auschwitz",
    "relation": "Chana’s daughter. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "From records",
@@ -1876,7 +1884,9 @@
     "chiel-hersz-tygel",
     "chaia-sura-futerson"
    ],
-   "married": [],
+   "married": [
+    "ita-elka-frajdla-juwiler"
+   ],
    "certainty": "From records",
    "sources": [
     "FelixArchief Antwerp, foreigners’ file 124946"
@@ -1889,7 +1899,8 @@
    "dates": "Born 13 May 1912, Antwerp",
    "relation": "Leybish’s daughter. Leybish was Avrom’s brother",
    "parents": [
-    "leybish-leon-tygel"
+    "leybish-leon-tygel",
+    "ita-elka-frajdla-juwiler"
    ],
    "married": [],
    "certainty": "From records",
@@ -1902,7 +1913,8 @@
    "dates": "Born 15 August 1920, Antwerp",
    "relation": "Leybish’s daughter. Leybish was Avrom’s brother",
    "parents": [
-    "leybish-leon-tygel"
+    "leybish-leon-tygel",
+    "ita-elka-frajdla-juwiler"
    ],
    "married": [],
    "certainty": "From records",
@@ -1915,7 +1927,8 @@
    "dates": "14 September 1922, Antwerp – 17 February 2005",
    "relation": "Leybish’s son. Leybish was Avrom’s brother",
    "parents": [
-    "leybish-leon-tygel"
+    "leybish-leon-tygel",
+    "ita-elka-frajdla-juwiler"
    ],
    "married": [],
    "certainty": "From records",
@@ -2023,7 +2036,9 @@
     "abram-yom-tov-wurcel",
     "udel-rypsztajn"
    ],
-   "married": [],
+   "married": [
+    "tauba-ruchla-berkowicz"
+   ],
    "certainty": "From records",
    "sources": [
     "Łódź marriages 1931, no. 908",
@@ -2058,7 +2073,9 @@
     "berek-izrael-wurcel",
     "mirla-grundman"
    ],
-   "married": [],
+   "married": [
+    "israel-warszawski"
+   ],
    "certainty": "From records",
    "sources": [
     "Łódź marriages 1895, no. 432",
@@ -3467,7 +3484,9 @@
     "moszek-majer-wurcel",
     "chana-laja-flato"
    ],
-   "married": [],
+   "married": [
+    "ruchla-bugajska"
+   ],
    "certainty": "From the family and earlier research",
    "sources": [
     "Family tree on Geni",
@@ -3516,7 +3535,8 @@
    "dates": "1872–1873",
    "relation": "Binem’s daughter. Binem was Berek’s brother",
    "parents": [
-    "binem-wurcel"
+    "binem-wurcel",
+    "ruchla-bugajska"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3531,7 +3551,8 @@
    "dates": "Born 1874",
    "relation": "Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "binem-wurcel"
+    "binem-wurcel",
+    "ruchla-bugajska"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3546,9 +3567,12 @@
    "dates": "About 1876, Radomsko – 1957, Brussels",
    "relation": "Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "binem-wurcel"
+    "binem-wurcel",
+    "ruchla-bugajska"
    ],
-   "married": [],
+   "married": [
+    "blima-wurcel"
+   ],
    "certainty": "From the family and earlier research",
    "sources": [
     "Barbara Urbas, USC Shoah Foundation interview 22035",
@@ -3564,9 +3588,12 @@
    "dates": "15 April 1899, Radomsko – June 1977, United States",
    "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "mojsiej-wurcel"
+    "mojsiej-wurcel",
+    "blima-wurcel"
    ],
-   "married": [],
+   "married": [
+    "mariam-wurcel"
+   ],
    "certainty": "From the family and earlier research",
    "sources": [
     "US Social Security death index, June 1977",
@@ -3583,7 +3610,8 @@
    "dates": "25 December 1925, Radomsko – before October 2008",
    "relation": "Hercel’s daughter. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "hercel-wurcel"
+    "hercel-wurcel",
+    "mariam-wurcel"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3600,7 +3628,8 @@
    "dates": "2 May 1926, Radomsko – 17 October 2008",
    "relation": "Hercel’s daughter. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "hercel-wurcel"
+    "hercel-wurcel",
+    "mariam-wurcel"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3618,7 +3647,8 @@
    "dates": "Dates not known",
    "relation": "Mojsiej’s daughter. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "mojsiej-wurcel"
+    "mojsiej-wurcel",
+    "blima-wurcel"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3633,7 +3663,8 @@
    "dates": "Born 30 June 1902, Radomsko",
    "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "mojsiej-wurcel"
+    "mojsiej-wurcel",
+    "blima-wurcel"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3663,9 +3694,12 @@
    "dates": "20 January 1905, Radomsko – 25 September 1942, Auschwitz",
    "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "mojsiej-wurcel"
+    "mojsiej-wurcel",
+    "blima-wurcel"
    ],
-   "married": [],
+   "married": [
+    "perla-tuchklaper"
+   ],
    "certainty": "From the family and earlier research",
    "sources": [
     "Transport list V, no. 452 (Yad Vashem)",
@@ -3680,7 +3714,8 @@
    "dates": "21 May 1928, Liège – deported 25 August 1942, aged 14",
    "relation": "Fajwel’s daughter. Fajwel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "fajwel-wurcel"
+    "fajwel-wurcel",
+    "perla-tuchklaper"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3696,7 +3731,8 @@
    "dates": "1931, Antwerp – deported 25 August 1942, aged 11",
    "relation": "Fajwel’s son. Fajwel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "fajwel-wurcel"
+    "fajwel-wurcel",
+    "perla-tuchklaper"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3711,7 +3747,8 @@
    "dates": "Born about 1881, Radomsko",
    "relation": "Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "binem-wurcel"
+    "binem-wurcel",
+    "ruchla-bugajska"
    ],
    "married": [],
    "certainty": "From the family and earlier research",
@@ -3726,7 +3763,8 @@
    "dates": "Born 1897",
    "relation": "Chana’s daughter. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3741,7 +3779,8 @@
    "dates": "1900 – 11 August 1942",
    "relation": "Chana’s son. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3758,7 +3797,8 @@
    "dates": "1901 – about 1942",
    "relation": "Chana’s daughter. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3774,9 +3814,12 @@
    "dates": "10 January 1903, Sosnowiec – August 1942, Auschwitz",
    "relation": "Chana’s son. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
-   "married": [],
+   "married": [
+    "marjem-rachla-wolchendler"
+   ],
    "certainty": "From records",
    "sources": [
     "Page of testimony by his son, Yad Vashem, 2001",
@@ -3791,7 +3834,8 @@
    "dates": "11 December 1904, Sosnowiec – 22 April 1977, Campo Grande, Brazil",
    "relation": "Chana’s son. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3807,7 +3851,8 @@
    "dates": "1909, Sosnowiec – 12 October 1983, Israel",
    "relation": "Chana’s daughter. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3823,7 +3868,8 @@
    "dates": "1910 – about 1942",
    "relation": "Chana’s daughter. Chana was Abram’s sister",
    "parents": [
-    "chana-wurcel-1867"
+    "chana-wurcel-1867",
+    "israel-warszawski"
    ],
    "married": [],
    "certainty": "From records",
@@ -3837,7 +3883,7 @@
    "id": "mirla-wurcel",
    "name": "Mirla Wurcel",
    "dates": "Born 15 September 1919, Łódź",
-   "relation": "Szlama’s daughter. Szlama was Abram’s brother",
+   "relation": "Szlama’s son. Szlama was Abram’s brother",
    "parents": [
     "szlama-dawid-wurcel"
    ],
@@ -3883,7 +3929,7 @@
    "id": "hena-wurcel",
    "name": "Hena Wurcel",
    "dates": "1939 – 24 February 1943, Łódź ghetto",
-   "relation": "Mirla’s daughter. Mirla was Szlama’s daughter. Szlama was Abram’s brother",
+   "relation": "Mirla’s son. Mirla was Szlama’s son. Szlama was Abram’s brother",
    "parents": [
     "mirla-wurcel"
    ],
@@ -3936,7 +3982,8 @@
    "dates": "Born 1927, Antwerp; reached Switzerland in 1942 and Palestine in 1945",
    "relation": "Chana’s son. Chana was Chawa’s sister",
    "parents": [
-    "chana-lea-fabian"
+    "chana-lea-fabian",
+    "symcha-binem-fabian"
    ],
    "married": [],
    "certainty": "Probable, not proven",
@@ -3952,7 +3999,8 @@
    "dates": "Born 1930, Łódź",
    "relation": "Szmil’s son. Szmil was Dawid’s brother",
    "parents": [
-    "szmil-szmul-wurcel"
+    "szmil-szmul-wurcel",
+    "tauba-ruchla-berkowicz"
    ],
    "married": [],
    "certainty": "From records",
@@ -3967,7 +4015,8 @@
    "dates": "Born 1930, Radomsko",
    "relation": "Hercel’s son. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
    "parents": [
-    "hercel-wurcel"
+    "hercel-wurcel",
+    "mariam-wurcel"
    ],
    "married": [],
    "certainty": "From records",
@@ -3976,6 +4025,206 @@
     "Boston Globe, 18 October 2008"
    ],
    "note": "Hercel and Mariam’s son, brother of Bronia and Bluma. He was living in Manchester in 2008, by his sister’s obituary."
+  },
+  {
+   "id": "symcha-binem-fabian",
+   "name": "Symcha Binem Fabian",
+   "dates": "20 August 1888, Raciąż – 15 December 1937, Antwerp",
+   "relation": "Chana’s husband",
+   "parents": [],
+   "married": [
+    "chana-lea-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, Antwerp, foreigners’ files 185137 and 189087",
+    "Antwerp causes of death, 1937, no. 3593"
+   ],
+   "note": "Chana Lea’s husband and the father of all her children. He sold goods in the street. He had the same surname as his wife before they married, so they may have been cousins, but that is not proven. He died of pneumonia in the St Vincentius hospital, nearly five years before his wife and children were taken."
+  },
+  {
+   "id": "ita-elka-frajdla-juwiler",
+   "name": "Ita Elka Frajdla Juwiler",
+   "dates": "Born 4 September 1883, Warsaw",
+   "relation": "Leybish’s wife",
+   "parents": [],
+   "married": [
+    "leybish-leon-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, Antwerp, foreigners’ file 124946"
+   ],
+   "note": "Leybish’s wife. They married in Warsaw on 27 November 1907 and he left for Antwerp a few months later. She became a Belgian in 1938 and is in the index of Rio’s immigration cards."
+  },
+  {
+   "id": "tauba-ruchla-berkowicz",
+   "name": "Tauba Ruchla Berkowicz",
+   "dates": "Born about 1906; married 26 October 1930, Łódź",
+   "relation": "Szmil’s wife",
+   "parents": [],
+   "married": [
+    "szmil-szmul-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Marriage record, 1931 no. 908"
+   ],
+   "note": "Szmil’s wife, daughter of Dawid Berkowicz and Rywka Borkowska."
+  },
+  {
+   "id": "israel-warszawski",
+   "name": "Israel Warszawski",
+   "dates": "1869, Będzin – 1917",
+   "relation": "Chana’s husband",
+   "parents": [],
+   "married": [
+    "chana-wurcel-1867"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Marriage record, 1895 no. 432",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s husband, son of Majer Warszawski and Rywka Białka. They married in Łódź on 17 September 1895."
+  },
+  {
+   "id": "marjem-rachla-wolchendler",
+   "name": "Marjem Rachla Wolchendler",
+   "dates": "Dates not known",
+   "relation": "Joachim’s wife",
+   "parents": [],
+   "married": [
+    "joachim-jakow-warszawski"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Page of testimony, Yad Vashem",
+    "Family tree on Geni"
+   ],
+   "note": "Joachim’s wife. She stands with the family in the photo from Paris."
+  },
+  {
+   "id": "mariam-wurcel",
+   "name": "Mariam Wurcel",
+   "dates": "Died in Belgium",
+   "relation": "Hercel’s wife",
+   "parents": [],
+   "married": [
+    "hercel-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "USC Shoah Foundation, interview 22035, index"
+   ],
+   "note": "Hercel’s wife. She lived through the camp at Częstochowa with her three children and followed her husband to Belgium in 1957."
+  },
+  {
+   "id": "perla-tuchklaper",
+   "name": "Perla Tuchklaper",
+   "dates": "Murdered at Auschwitz, 1942",
+   "relation": "Fajwel’s wife",
+   "parents": [],
+   "married": [
+    "fajwel-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, Antwerp, foreigners’ file 208392"
+   ],
+   "note": "Fajwel’s wife, mother of Berta and Bernhard."
+  },
+  {
+   "id": "ruchla-bugajska",
+   "name": "Ruchla Bugajska",
+   "dates": "1846 – 15 October 1903, Radomsko",
+   "relation": "Binem’s wife",
+   "parents": [],
+   "married": [
+    "binem-wurcel"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Radomsko cemetery list",
+    "Family tree on Geni"
+   ],
+   "note": "Binem’s wife, almost certainly the Rachel Wurcel, daughter of Meshulam Feivel, buried in Radomsko."
+  },
+  {
+   "id": "blima-wurcel",
+   "name": "Blima Wurcel",
+   "dates": "About 1872 – July 1919, Radomsko",
+   "relation": "Mojsiej’s wife",
+   "parents": [],
+   "married": [
+    "mojsiej-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Radomsko court file",
+    "Radomsko cemetery list"
+   ],
+   "note": "Mojsiej’s wife, daughter of Natan. Hercel and Fajwel were her sons, and Bluma was named after her."
+  },
+  {
+   "id": "sara-swaab",
+   "name": "Sara Swaab",
+   "dates": "Born 7 March 1908, Amsterdam",
+   "relation": "Almost certainly Philip’s sister",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Declaration in Geneva, 1 October 1942",
+    "Digitaal Joods Monument, page of Jacob Swaab",
+    "Genealogie Van Raam, on Genealogie Online"
+   ],
+   "note": "A widow who crossed into Switzerland on 26 September 1942 with Chawa, Benny, Rosa, Jenny and Micky, and signed the declaration in Geneva with them. In Lyon she lived at 100 rue Sully. The family’s own story of the nine never mentions her. Her parents were Jacob Swaab and Selly Jacobs. Their family fits what is told of Philip’s: the mother died, the father had one more daughter with another woman, and they were deported from Antwerp. Philip’s own name has not been seen in their list of children, because the two youngest are hidden there. What became of her is not known."
+  },
+  {
+   "id": "jacob-swaab",
+   "name": "Jacob Swaab",
+   "dates": "2 December 1880, Amsterdam – 20 August 1942, Auschwitz",
+   "relation": "Almost certainly Philip’s father",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Declaration in Geneva, 1 October 1942",
+    "Digitaal Joods Monument, page of Jacob Swaab",
+    "Genealogie Van Raam, on Genealogie Online"
+   ],
+   "note": "A docker, labourer and baker from Amsterdam. He married Selly Jacobs in 1902 and they had nine children, two of whom died as babies. By January 1941 he lived at Leeuwerikstraat 9 in Antwerp, a widower, with a little daughter, Selma. He was deported from Antwerp and killed at Auschwitz."
+  },
+  {
+   "id": "selly-jacobs",
+   "name": "Selly Jacobs",
+   "dates": "11 April 1878, Amsterdam – 1932",
+   "relation": "Almost certainly Philip’s mother",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Declaration in Geneva, 1 October 1942",
+    "Digitaal Joods Monument, page of Jacob Swaab",
+    "Genealogie Van Raam, on Genealogie Online"
+   ],
+   "note": "Jacob Swaab’s wife. The family says that Philip’s mother died of a heart attack. In 1932 he was ten."
+  },
+  {
+   "id": "selma-swaab",
+   "name": "Selma Swaab",
+   "dates": "1935 – 1942, Auschwitz",
+   "relation": "Almost certainly Philip’s half-sister",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Declaration in Geneva, 1 October 1942",
+    "Digitaal Joods Monument, page of Jacob Swaab",
+    "Genealogie Van Raam, on Genealogie Online"
+   ],
+   "note": "Jacob Swaab’s youngest daughter. Her mother was Chaja Garbous, born in Pinsk in 1893, who was deported from Mechelen on 18 August 1942. Selma was seven."
   }
  ],
  "records": [

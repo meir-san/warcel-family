@@ -2588,6 +2588,7 @@
 1 NOTE Source: Family tree on Geni
 1 WWW https://family.meirwarcel.com/people/joachim-jakow-warszawski
 1 FAMC @F70@
+1 FAMS @F76@
 0 @wjosef@ INDI
 1 NAME Josef /Warszawski/
 1 SEX M
@@ -2633,7 +2634,7 @@
 1 FAMC @F70@
 0 @wmirla@ INDI
 1 NAME Mirla /Wurcel/
-1 SEX F
+1 SEX M
 1 BIRT
 2 DATE 15 SEP 1919
 2 PLAC Łódź
@@ -2668,7 +2669,7 @@
 1 FAMC @F72@
 0 @whena@ INDI
 1 NAME Hena /Wurcel/
-1 SEX F
+1 SEX M
 1 BIRT
 2 DATE 1939
 1 DEAT
@@ -2739,6 +2740,168 @@
 1 NOTE Source: Boston Globe, 18 October 2008
 1 WWW https://family.meirwarcel.com/people/berek-wurzel
 1 FAMC @F67@
+0 @symcha@ INDI
+1 NAME Symcha Binem /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 20 AUG 1888
+2 PLAC Raciąż
+1 DEAT
+2 DATE 15 DEC 1937
+2 PLAC Antwerp
+1 NOTE 20 August 1888, Raciąż – 15 December 1937, Antwerp
+1 NOTE Chana Lea’s husband and the father of all her children. He sold goods in the street. He had the same surname as his wife before they married, so they may have been cousins, but that is not proven. He 
+2 CONC died of pneumonia in the St Vincentius hospital, nearly five years before his wife and children were taken.
+1 NOTE Source: FelixArchief, Antwerp, foreigners’ files 185137 and 189087
+1 NOTE Source: Antwerp causes of death, 1937, no. 3593
+1 WWW https://family.meirwarcel.com/people/symcha-binem-fabian
+1 FAMS @F49@
+0 @ita@ INDI
+1 NAME Ita Elka Frajdla /Juwiler/
+1 SEX F
+1 BIRT
+2 DATE 4 SEP 1883
+2 PLAC Warsaw
+1 NOTE Born 4 September 1883, Warsaw
+1 NOTE Leybish’s wife. They married in Warsaw on 27 November 1907 and he left for Antwerp a few months later. She became a Belgian in 1938 and is in the index of Rio’s immigration cards.
+1 NOTE Source: FelixArchief, Antwerp, foreigners’ file 124946
+1 WWW https://family.meirwarcel.com/people/ita-elka-frajdla-juwiler
+1 FAMS @F51@
+0 @tauba@ INDI
+1 NAME Tauba Ruchla /Berkowicz/
+1 SEX F
+1 BIRT
+2 DATE ABT 1906
+1 NOTE Born about 1906; married 26 October 1930, Łódź
+1 NOTE Szmil’s wife, daughter of Dawid Berkowicz and Rywka Borkowska.
+1 NOTE Source: Marriage record, 1931 no. 908
+1 WWW https://family.meirwarcel.com/people/tauba-ruchla-berkowicz
+1 FAMS @F74@
+0 @israelw@ INDI
+1 NAME Israel /Warszawski/
+1 SEX M
+1 BIRT
+2 DATE 1869
+2 PLAC Będzin
+1 DEAT
+2 DATE 1917
+1 NOTE 1869, Będzin – 1917
+1 NOTE Chana’s husband, son of Majer Warszawski and Rywka Białka. They married in Łódź on 17 September 1895.
+1 NOTE Source: Marriage record, 1895 no. 432
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/israel-warszawski
+1 FAMS @F70@
+0 @rachla@ INDI
+1 NAME Marjem Rachla /Wolchendler/
+1 SEX F
+1 NOTE Dates not known
+1 NOTE Joachim’s wife. She stands with the family in the photo from Paris.
+1 NOTE Source: Page of testimony, Yad Vashem
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/marjem-rachla-wolchendler
+1 FAMS @F76@
+0 @mariamw@ INDI
+1 NAME Mariam /Wurcel/
+1 SEX F
+1 NOTE Died in Belgium
+1 NOTE Hercel’s wife. She lived through the camp at Częstochowa with her three children and followed her husband to Belgium in 1957.
+1 NOTE Source: USC Shoah Foundation, interview 22035, index
+1 WWW https://family.meirwarcel.com/people/mariam-wurcel
+1 FAMS @F67@
+0 @perlat@ INDI
+1 NAME Perla /Tuchklaper/
+1 SEX F
+1 NOTE Murdered at Auschwitz, 1942
+1 NOTE Fajwel’s wife, mother of Berta and Bernhard.
+1 NOTE Source: FelixArchief, Antwerp, foreigners’ file 208392
+1 WWW https://family.meirwarcel.com/people/perla-tuchklaper
+1 FAMS @F69@
+0 @bugajska@ INDI
+1 NAME Ruchla /Bugajska/
+1 SEX F
+1 BIRT
+2 DATE 1846
+1 DEAT
+2 DATE 15 OCT 1903
+2 PLAC Radomsko
+1 NOTE 1846 – 15 October 1903, Radomsko
+1 NOTE Binem’s wife, almost certainly the Rachel Wurcel, daughter of Meshulam Feivel, buried in Radomsko.
+1 NOTE Source: Radomsko cemetery list
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/ruchla-bugajska
+1 FAMS @F65@
+0 @blimaw@ INDI
+1 NAME Blima /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE ABT 1872
+1 DEAT
+2 DATE JUL 1919
+2 PLAC Radomsko
+1 NOTE About 1872 – July 1919, Radomsko
+1 NOTE Mojsiej’s wife, daughter of Natan. Hercel and Fajwel were her sons, and Bluma was named after her.
+1 NOTE Source: Radomsko court file
+1 NOTE Source: Radomsko cemetery list
+1 WWW https://family.meirwarcel.com/people/blima-wurcel
+1 FAMS @F66@
+0 @sarasw@ INDI
+1 NAME Sara /Swaab/
+1 SEX F
+1 BIRT
+2 DATE 7 MAR 1908
+2 PLAC Amsterdam
+1 NOTE Born 7 March 1908, Amsterdam
+1 NOTE A widow who crossed into Switzerland on 26 September 1942 with Chawa, Benny, Rosa, Jenny and Micky, and signed the declaration in Geneva with them. In Lyon she lived at 100 rue Sully. The family’s own
+2 CONC  story of the nine never mentions her. Her parents were Jacob Swaab and Selly Jacobs. Their family fits what is told of Philip’s: the mother died, the father had one more daughter with another woman, 
+2 CONC and they were deported from Antwerp. Philip’s own name has not been seen in their list of children, because the two youngest are hidden there. What became of her is not known.
+1 NOTE Source: Declaration in Geneva, 1 October 1942
+1 NOTE Source: Digitaal Joods Monument, page of Jacob Swaab
+1 NOTE Source: Genealogie Van Raam, on Genealogie Online
+1 WWW https://family.meirwarcel.com/people/sara-swaab
+0 @jacobsw@ INDI
+1 NAME Jacob /Swaab/
+1 SEX M
+1 BIRT
+2 DATE 2 DEC 1880
+2 PLAC Amsterdam
+1 DEAT
+2 DATE 20 AUG 1942
+2 PLAC Auschwitz
+1 NOTE 2 December 1880, Amsterdam – 20 August 1942, Auschwitz
+1 NOTE A docker, labourer and baker from Amsterdam. He married Selly Jacobs in 1902 and they had nine children, two of whom died as babies. By January 1941 he lived at Leeuwerikstraat 9 in Antwerp, a widower
+2 CONC , with a little daughter, Selma. He was deported from Antwerp and killed at Auschwitz.
+1 NOTE Source: Declaration in Geneva, 1 October 1942
+1 NOTE Source: Digitaal Joods Monument, page of Jacob Swaab
+1 NOTE Source: Genealogie Van Raam, on Genealogie Online
+1 WWW https://family.meirwarcel.com/people/jacob-swaab
+0 @sellyj@ INDI
+1 NAME Selly /Jacobs/
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1878
+2 PLAC Amsterdam
+1 DEAT
+2 DATE 1932
+1 NOTE 11 April 1878, Amsterdam – 1932
+1 NOTE Jacob Swaab’s wife. The family says that Philip’s mother died of a heart attack. In 1932 he was ten.
+1 NOTE Source: Declaration in Geneva, 1 October 1942
+1 NOTE Source: Digitaal Joods Monument, page of Jacob Swaab
+1 NOTE Source: Genealogie Van Raam, on Genealogie Online
+1 WWW https://family.meirwarcel.com/people/selly-jacobs
+0 @selmasw@ INDI
+1 NAME Selma /Swaab/
+1 SEX F
+1 BIRT
+2 DATE 1935
+1 DEAT
+2 DATE 1942
+2 PLAC Auschwitz
+1 NOTE 1935 – 1942, Auschwitz
+1 NOTE Jacob Swaab’s youngest daughter. Her mother was Chaja Garbous, born in Pinsk in 1893, who was deported from Mechelen on 18 August 1942. Selma was seven.
+1 NOTE Source: Declaration in Geneva, 1 October 1942
+1 NOTE Source: Digitaal Joods Monument, page of Jacob Swaab
+1 NOTE Source: Genealogie Van Raam, on Genealogie Online
+1 WWW https://family.meirwarcel.com/people/selma-swaab
 0 @F1@ FAM
 1 HUSB @andre@
 1 WIFE @osnat@
@@ -3007,6 +3170,7 @@
 1 CHIL @zvi@
 1 CHIL @tuvia@
 0 @F49@ FAM
+1 HUSB @symcha@
 1 WIFE @chanalea@
 1 CHIL @iser@
 1 CHIL @josekchaim@
@@ -3022,6 +3186,7 @@
 1 CHIL @daniel@
 0 @F51@ FAM
 1 HUSB @leybish@
+1 WIFE @ita@
 1 CHIL @gisella@
 1 CHIL @rachel@
 1 CHIL @sigis@
@@ -3087,18 +3252,21 @@
 1 CHIL @mruchla@
 0 @F65@ FAM
 1 HUSB @mbinem@
+1 WIFE @bugajska@
 1 CHIL @bestera@
 1 CHIL @bicyk@
 1 CHIL @bmojsiej@
 1 CHIL @bherszlik@
 0 @F66@ FAM
 1 HUSB @bmojsiej@
+1 WIFE @blimaw@
 1 CHIL @bhercel@
 1 CHIL @bhanela@
 1 CHIL @bnatan@
 1 CHIL @bfajwel@
 0 @F67@ FAM
 1 HUSB @bhercel@
+1 WIFE @mariamw@
 1 CHIL @bbronia@
 1 CHIL @bbluma@
 1 CHIL @bberek@
@@ -3107,9 +3275,11 @@
 1 CHIL @bbinem2@
 0 @F69@ FAM
 1 HUSB @bfajwel@
+1 WIFE @perlat@
 1 CHIL @bberta@
 1 CHIL @bbernhard@
 0 @F70@ FAM
+1 HUSB @israelw@
 1 WIFE @chana@
 1 CHIL @wasz@
 1 CHIL @wanoach@
@@ -3125,12 +3295,16 @@
 1 HUSB @wmordcha@
 1 CHIL @wmbaby@
 0 @F73@ FAM
-1 WIFE @wmirla@
+1 HUSB @wmirla@
 1 CHIL @whena@
 0 @F74@ FAM
 1 HUSB @szmil@
+1 WIFE @tauba@
 1 CHIL @dawids@
 0 @F75@ FAM
 1 HUSB @philip@
 1 WIFE @berta@
+0 @F76@ FAM
+1 HUSB @wjoach@
+1 WIFE @rachla@
 0 TRLR
