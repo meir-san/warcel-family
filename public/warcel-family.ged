@@ -1309,12 +1309,15 @@
 1 BIRT
 2 DATE 17 MAR 1896
 2 PLAC Warsaw
-1 NOTE Born 17 March 1896, Warsaw
-1 NOTE The “uncle Chaskel” of the family photo. Probably the “Ch. Tygel, 1223 8th Street, Philadelphia” whom Chawa and Jenny named as a relative in 1942.
+1 NOTE 17 March 1896, Warsaw – probably 13 March 1981, Philadelphia
+1 NOTE The “uncle Chaskel” of the family photo. In 1942 Chawa and Jenny named “Ch. Tygel, 1223 8th Street, Philadelphia” as a relative in America. A Charles Tygel is buried in Montefiore Cemetery there, next
+2 CONC  to Annie Tygel. Charles was a usual American name for a Chaskel, so this is probably him, but his birth date still has to be checked.
 1 NOTE Source: Warsaw births 1896, no. 382
 1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 NOTE Source: Find a Grave, Montefiore Cemetery, Philadelphia
 1 WWW https://family.meirwarcel.com/people/chaskel-wolf-tygel
 1 FAMC @F21@
+1 FAMS @F76@
 0 @eidel@ INDI
 1 NAME Eidel /Tygel/
 1 SEX F
@@ -2588,7 +2591,7 @@
 1 NOTE Source: Family tree on Geni
 1 WWW https://family.meirwarcel.com/people/joachim-jakow-warszawski
 1 FAMC @F70@
-1 FAMS @F76@
+1 FAMS @F77@
 0 @wjosef@ INDI
 1 NAME Josef /Warszawski/
 1 SEX M
@@ -2799,7 +2802,7 @@
 1 NOTE Source: Page of testimony, Yad Vashem
 1 NOTE Source: Family tree on Geni
 1 WWW https://family.meirwarcel.com/people/marjem-rachla-wolchendler
-1 FAMS @F76@
+1 FAMS @F77@
 0 @mariamw@ INDI
 1 NAME Mariam /Wurcel/
 1 SEX F
@@ -2844,6 +2847,24 @@
 1 NOTE Source: Radomsko cemetery list
 1 WWW https://family.meirwarcel.com/people/blima-wurcel
 1 FAMS @F66@
+0 @annie@ INDI
+1 NAME Annie /Tygel/
+1 SEX F
+1 NOTE Died 21 May 1976, Philadelphia
+1 NOTE Probably Chaskel’s wife. She is buried next to Charles Tygel in Montefiore Cemetery, Philadelphia (section 10, lot 359, graves 3 and 4), and Charles is probably Chaskel.
+1 NOTE Source: Find a Grave, Montefiore Cemetery
+1 WWW https://family.meirwarcel.com/people/annie-tygel
+1 FAMS @F76@
+0 @leonard@ INDI
+1 NAME Leonard /Tygel/
+1 SEX M
+1 NOTE Died 17 March 1995, Philadelphia
+1 NOTE Probably Chaskel’s son. A photo in Jenny’s box had “Leonard Tygel” on the back, and nobody knew who he was. A man of that name is buried in the same Philadelphia cemetery as Charles and Annie Tygel. H
+2 CONC is wife was Ruth Schoenberger (1928–2018), and they had two children. No paper found so far names his father.
+1 NOTE Source: Find a Grave, Montefiore Cemetery
+1 NOTE Source: Goldsteins’ Rosenberg’s, death notice of Ruth Tygel, July 2018
+1 NOTE Source: The back of a family photo
+1 WWW https://family.meirwarcel.com/people/leonard-tygel
 0 @sarasw@ INDI
 1 NAME Sara /Swaab/
 1 SEX F
@@ -3305,6 +3326,9 @@
 1 HUSB @philip@
 1 WIFE @berta@
 0 @F76@ FAM
+1 HUSB @chaskel@
+1 WIFE @annie@
+0 @F77@ FAM
 1 HUSB @wjoach@
 1 WIFE @rachla@
 0 TRLR

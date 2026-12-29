@@ -1968,19 +1968,22 @@
   {
    "id": "chaskel-wolf-tygel",
    "name": "Chaskel-Wolf Tygel",
-   "dates": "Born 17 March 1896, Warsaw",
+   "dates": "17 March 1896, Warsaw – probably 13 March 1981, Philadelphia",
    "relation": "Avrom’s brother",
    "parents": [
     "chiel-hersz-tygel",
     "chaia-sura-futerson"
    ],
-   "married": [],
+   "married": [
+    "annie-tygel"
+   ],
    "certainty": "From records",
    "sources": [
     "Warsaw births 1896, no. 382",
-    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)",
+    "Find a Grave, Montefiore Cemetery, Philadelphia"
    ],
-   "note": "The “uncle Chaskel” of the family photo. Probably the “Ch. Tygel, 1223 8th Street, Philadelphia” whom Chawa and Jenny named as a relative in 1942."
+   "note": "The “uncle Chaskel” of the family photo. In 1942 Chawa and Jenny named “Ch. Tygel, 1223 8th Street, Philadelphia” as a relative in America. A Charles Tygel is buried in Montefiore Cemetery there, next to Annie Tygel. Charles was a usual American name for a Chaskel, so this is probably him, but his birth date still has to be checked."
   },
   {
    "id": "eidel-tygel",
@@ -4165,6 +4168,36 @@
     "Radomsko cemetery list"
    ],
    "note": "Mojsiej’s wife, daughter of Natan. Hercel and Fajwel were her sons, and Bluma was named after her."
+  },
+  {
+   "id": "annie-tygel",
+   "name": "Annie Tygel",
+   "dates": "Died 21 May 1976, Philadelphia",
+   "relation": "Probably Chaskel’s wife",
+   "parents": [],
+   "married": [
+    "chaskel-wolf-tygel"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Find a Grave, Montefiore Cemetery"
+   ],
+   "note": "Probably Chaskel’s wife. She is buried next to Charles Tygel in Montefiore Cemetery, Philadelphia (section 10, lot 359, graves 3 and 4), and Charles is probably Chaskel."
+  },
+  {
+   "id": "leonard-tygel",
+   "name": "Leonard Tygel",
+   "dates": "Died 17 March 1995, Philadelphia",
+   "relation": "Probably Chaskel’s son",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Find a Grave, Montefiore Cemetery",
+    "Goldsteins’ Rosenberg’s, death notice of Ruth Tygel, July 2018",
+    "The back of a family photo"
+   ],
+   "note": "Probably Chaskel’s son. A photo in Jenny’s box had “Leonard Tygel” on the back, and nobody knew who he was. A man of that name is buried in the same Philadelphia cemetery as Charles and Annie Tygel. His wife was Ruth Schoenberger (1928–2018), and they had two children. No paper found so far names his father."
   },
   {
    "id": "sara-swaab",
