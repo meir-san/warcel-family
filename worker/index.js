@@ -214,6 +214,7 @@ async function file(req, env, url) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.protocol === 'http:' && env.ORIGIN === 'https://' + url.host) { url.protocol = 'https:'; return Response.redirect(url, 301); }
     try {
       if (url.pathname.startsWith('/api/')) return await api(req, env, url);
       if (url.pathname.startsWith('/file/')) return await file(req, env, url);
