@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /review
+Disallow: /api/
+Sitemap: https://family.meirwarcel.com/sitemap.xml

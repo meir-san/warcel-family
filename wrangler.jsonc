@@ -1,0 +1,13 @@
+{
+  "name": "family",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-10-01",
+  "routes": [{ "pattern": "family.meirwarcel.com", "custom_domain": true }],
+  "assets": {
+    "directory": "public", "binding": "ASSETS", "html_handling": "auto-trailing-slash", "not_found_handling": "404-page",
+    "run_worker_first": ["/*", "!/scans/*", "!/faces/*", "!/maps/*", "!/site.css", "!/site.js", "!/review.js", "!/icon.svg", "!/search.json", "!/warcel-family.ged", "!/warcel-family.json", "!/robots.txt"]
+  },
+  "d1_databases": [{ "binding": "DB", "database_name": "family" }],
+  "kv_namespaces": [{ "binding": "FILES" }],
+  "vars": { "ORIGIN": "https://family.meirwarcel.com", "SETUP_HASH": "7e50782ff78fbeae07f8856389c7e8a31a50c6da7672f006a21f45a7871b99d0" }
+}

@@ -1,0 +1,4589 @@
+{
+ "site": "https://family.meirwarcel.com",
+ "people": [
+  {
+   "id": "meir-warcel",
+   "name": "Meir Warcel",
+   "dates": "",
+   "relation": "André and Osnat’s son",
+   "parents": [
+    "andre-warcel",
+    "osnat-hogeg"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named after his grandfather Marcel, who was also Meir. He did the research behind this site."
+  },
+  {
+   "id": "andre-warcel",
+   "name": "André Warcel",
+   "dates": "",
+   "relation": "Meir’s father",
+   "parents": [
+    "marcel-meir-warcel",
+    "jenny-eugenie-tygel"
+   ],
+   "married": [
+    "osnat-hogeg"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Joins the Wurcel and Tygel lines."
+  },
+  {
+   "id": "osnat-hogeg",
+   "name": "Osnat Hogeg",
+   "dates": "",
+   "relation": "Meir’s mother",
+   "parents": [
+    "moshe-hogeg",
+    "leah-shimoni"
+   ],
+   "married": [
+    "andre-warcel"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "The name is also spelled Chogeg."
+  },
+  {
+   "id": "moshe-hogeg",
+   "name": "Moshe Hogeg",
+   "dates": "1902–1979",
+   "relation": "Osnat’s father",
+   "parents": [
+    "yaakov-hagege",
+    "nisa-hagege"
+   ],
+   "married": [
+    "leah-shimoni"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone, Be’er Sheva old cemetery, block י, plot 32, row 18, no. 16"
+   ],
+   "note": "His stone, spelled חגג, reads “son of Nisa and Yaakov”. He died on 4 May 1979 and is buried in the old cemetery of Be’er Sheva. In French records the name is Hagège. He had a shop in the market of Gabès, and a house nearby. His 1958 passport says he was 1.72 m tall, with brown eyes and greying hair. He was first married to Leah’s sister. His brothers were Lahder and Shaul."
+  },
+  {
+   "id": "yaakov-hagege",
+   "name": "Yaakov Hagège",
+   "dates": "",
+   "relation": "Moshe’s father",
+   "parents": [],
+   "married": [
+    "nisa-hagege"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone of Moshe Hogeg, Be’er Sheva, 1979"
+   ],
+   "note": "יעקב חג׳ג׳. Named by his granddaughter Osnat, and on his son Moshe’s gravestone."
+  },
+  {
+   "id": "nisa-hagege",
+   "name": "Nisa Hagège",
+   "dates": "",
+   "relation": "Moshe’s mother",
+   "parents": [],
+   "married": [
+    "yaakov-hagege"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone of Moshe Hogeg, Be’er Sheva, 1979"
+   ],
+   "note": "Also called Nitza. Her son Moshe’s gravestone spells her name ניסה. Her maiden name is not known yet."
+  },
+  {
+   "id": "haim-shimoni",
+   "name": "Haim Shimoni",
+   "dates": "",
+   "relation": "Leah’s father",
+   "parents": [],
+   "married": [
+    "shalbia-shimoni"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "חיים שמעוני. Named by his granddaughter Osnat. His son Raphael’s gravestone calls him Hai, a short form of Haim. In French records, look for Haïm or Haï Chemouni."
+  },
+  {
+   "id": "shalbia-shimoni",
+   "name": "Shalbia Shimoni",
+   "dates": "",
+   "relation": "Leah’s mother",
+   "parents": [],
+   "married": [
+    "haim-shimoni"
+   ],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named by her granddaughter Osnat, and on her daughter Leah’s gravestone, spelled שלביה. In French records the name appears as Chelbia or Chalbia. Her maiden name is not known yet."
+  },
+  {
+   "id": "leah-shimoni",
+   "name": "Leah Shimoni",
+   "dates": "1919 or 1920 – 2011",
+   "relation": "Osnat’s mother",
+   "parents": [
+    "haim-shimoni",
+    "shalbia-shimoni"
+   ],
+   "married": [
+    "moshe-hogeg"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone, Be’er Sheva old cemetery, block י, plot 32, row 18, no. 17"
+   ],
+   "note": "From a Gabès family in southern Tunisia. In her Tunisian passport she is Chemouni Lihan. Her stone reads “our dear mother and grandmother, daughter of Shalbia”. It gives no birth year. The family says 1919 or 1920. She died on 2 May 2011 and lies beside Moshe."
+  },
+  {
+   "id": "marcel-meir-warcel",
+   "name": "Marcel (Meir) Warcel",
+   "dates": "Born 10 February 1922, Łódź",
+   "relation": "André’s father",
+   "parents": [
+    "dawid-warcel",
+    "rywka-szajndla-epsztajn"
+   ],
+   "married": [
+    "jenny-eugenie-tygel"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 245655 (with photo)",
+    "FelixArchief Antwerp, foreigners’ file 206665",
+    "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
+   ],
+   "note": "Called Marcel or Maurice. His grandson Meir is named after him. An orphan from Łódź who took a false Dutch name to save himself and his little brother."
+  },
+  {
+   "id": "jenny-eugenie-tygel",
+   "name": "Jenny (Eugenie) Tygel",
+   "dates": "Born 10 September 1925, Borgerhout",
+   "relation": "André’s mother",
+   "parents": [
+    "avrom-aron-tygel",
+    "chawa-estera-fabian"
+   ],
+   "married": [
+    "marcel-meir-warcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 267810",
+    "FelixArchief Antwerp, foreigners’ file 245655 (with photo)"
+   ],
+   "note": "Called Jenny or Gittel. Born in Borgerhout to Avrom and Chawa. She escaped to Switzerland at 17 and married Marcel in 1947."
+  },
+  {
+   "id": "dawid-warcel",
+   "name": "Dawid Warcel",
+   "dates": "Born 1890 or about 1893, Sulmierzyce; died 8 October 1934",
+   "relation": "Marcel’s father",
+   "parents": [
+    "abram-yom-tov-wurcel",
+    "udel-rypsztajn"
+   ],
+   "married": [
+    "rywka-szajndla-epsztajn"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1921, no. 737",
+    "FelixArchief Antwerp, foreigners’ file 206665 (with photo)",
+    "Antwerp causes of death 1934, no. 2834",
+    "Het Handelsblad, 11 October 1934, p. 6",
+    "Łódź registration cards, 1916–1921"
+   ],
+   "note": "Marcel’s father. A market trader who brought his family from Łódź to Antwerp in 1929 and died there five years later."
+  },
+  {
+   "id": "abram-yom-tov-wurcel",
+   "name": "Abram Yom Tov Wurcel",
+   "dates": "2 August 1868, Końskie – 27 March 1937, Łódź",
+   "relation": "Dawid’s father",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [
+    "udel-rypsztajn"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Końskie births 1868, no. 94 (index)",
+    "Łódź deaths 1937, no. 694",
+    "Łódź registration cards, 1916–1921: father Berek, trader"
+   ],
+   "note": "Trader. Later records say he was born in Piotrków, where the family was registered, but his birth was entered in Końskie, as Abram Warcel. By 1897 the family was in Łódź. He died there at six in the morning, aged 68, leaving his widow Udel. He had outlived his son Dawid."
+  },
+  {
+   "id": "udel-rypsztajn",
+   "name": "Udel Rypsztajn",
+   "dates": "Born about 1869, Piotrków; alive in 1937",
+   "relation": "Dawid’s mother",
+   "parents": [],
+   "married": [
+    "abram-yom-tov-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1921, no. 737; 1931, no. 908; 1936, no. 895",
+    "Łódź registration cards, 1916–1921"
+   ],
+   "note": "Also written Idela, and Ripstein. Named as mother in the marriage records of Dawid, Szmul, Sara and Chana. Widowed in 1937. Nothing later has been found."
+  },
+  {
+   "id": "berek-izrael-wurcel",
+   "name": "Berek Izrael Wurcel",
+   "dates": "1848–1908, Piotrków to Łódź",
+   "relation": "Abram’s father",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [
+    "mirla-grundman"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Piotrków births 1848, no. 79",
+    "Łódź deaths 1908, no. 1584",
+    "Łódź cemetery register"
+   ],
+   "note": "Died in Łódź on 30 October 1908, aged 60. His grave is listed: section T, row 5, grave 114."
+  },
+  {
+   "id": "mirla-grundman",
+   "name": "Mirla Grundman",
+   "dates": "About 1850, Końskie – 4 May 1917, Łódź",
+   "relation": "Abram’s mother",
+   "parents": [
+    "srul-izrael-grundman",
+    "chaja-szandla-chaja-grundman"
+   ],
+   "married": [
+    "berek-izrael-wurcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Łódź deaths 1917, no. 1709",
+    "Łódź marriages 1906, no. 337"
+   ],
+   "note": "Dawid’s grandmother, the wife of Berek Wurcel."
+  },
+  {
+   "id": "srul-izrael-grundman",
+   "name": "Srul (Izrael) Grundman",
+   "dates": "About 1815–1873, Końskie",
+   "relation": "Mirla’s father",
+   "parents": [
+    "hiler-grundman",
+    "hana-rozencwajg"
+   ],
+   "married": [
+    "chaja-szandla-chaja-grundman"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Łódź deaths 1917, no. 1709",
+    "Końskie marriages 1837, no. 1 (index)",
+    "Końskie deaths 1873, no. 185 (index)"
+   ],
+   "note": "Father of Mirla. Named in her death record. He is very probably Izrael Grundman, who married Szandla Chaja Grundman in Końskie in 1837 and died there in 1873."
+  },
+  {
+   "id": "chaja-szandla-chaja-grundman",
+   "name": "Chaja (Szandla Chaja) Grundman",
+   "dates": "Born about 1817, Końskie",
+   "relation": "Mirla’s mother",
+   "parents": [
+    "lejzor-grundman",
+    "hendla-grundman"
+   ],
+   "married": [
+    "srul-izrael-grundman"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Łódź deaths 1917, no. 1709",
+    "Końskie marriages 1837, no. 1 (index)"
+   ],
+   "note": "Mother of Mirla. Very probably Szandla Chaja, a Grundman by birth as well as by marriage."
+  },
+  {
+   "id": "hiler-grundman",
+   "name": "Hiler Grundman",
+   "dates": "Died 1851, Końskie",
+   "relation": "Srul’s father",
+   "parents": [],
+   "married": [
+    "hana-rozencwajg"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1851, no. 38 (index)",
+    "Końskie marriages 1837, no. 1 (index)",
+    "Końskie deaths 1873, no. 185 (index)"
+   ],
+   "note": "Father of Izrael. Probably the Hiler Grundman who died in Końskie in 1851."
+  },
+  {
+   "id": "hana-rozencwajg",
+   "name": "Hana Rozencwajg",
+   "dates": "Of Końskie",
+   "relation": "Srul’s mother",
+   "parents": [],
+   "married": [
+    "hiler-grundman"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1873, no. 185 (index)"
+   ],
+   "note": "Mother of Izrael. Her maiden name comes from his death record."
+  },
+  {
+   "id": "lejzor-grundman",
+   "name": "Lejzor Grundman",
+   "dates": "About 1781–1830, Końskie",
+   "relation": "Chaja’s father",
+   "parents": [
+    "dawid-grundman",
+    "laja-grundman"
+   ],
+   "married": [
+    "hendla-grundman"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1830, no. 11 (index)",
+    "Końskie marriages 1837, no. 1 (index)"
+   ],
+   "note": "Father of Szandla Chaja. He is very probably the Lejzor Grundman who died in Końskie in 1830, aged 49, son of Dawid and Laja."
+  },
+  {
+   "id": "hendla-grundman",
+   "name": "Hendla Grundman",
+   "dates": "About 1778–1826, Końskie",
+   "relation": "Chaja’s mother",
+   "parents": [
+    "lajb-judkowicz",
+    "szandla-judkowicz"
+   ],
+   "married": [
+    "lejzor-grundman"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1826, no. 2 (index)",
+    "Końskie marriages 1837, no. 1 (index)"
+   ],
+   "note": "Mother of Szandla Chaja. She is probably the Hindla Grundman who died in Końskie in 1826, aged 48, daughter of Lajb and Szandla. Her own daughter was called Szandla too."
+  },
+  {
+   "id": "dawid-grundman",
+   "name": "Dawid Grundman",
+   "dates": "Born in the 1700s, Końskie",
+   "relation": "Lejzor’s father",
+   "parents": [],
+   "married": [
+    "laja-grundman"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1830, no. 11 (index)"
+   ],
+   "note": "Lejzor’s father. Named in Lejzor’s death record of 1830. The index is all that was seen, not the page."
+  },
+  {
+   "id": "laja-grundman",
+   "name": "Laja Grundman",
+   "dates": "Born in the 1700s, Końskie",
+   "relation": "Lejzor’s mother",
+   "parents": [],
+   "married": [
+    "dawid-grundman"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1830, no. 11 (index)"
+   ],
+   "note": "Lejzor’s mother. Named in Lejzor’s death record of 1830."
+  },
+  {
+   "id": "lajb-judkowicz",
+   "name": "Lajb Judkowicz",
+   "dates": "Born in the 1700s, Końskie",
+   "relation": "Hendla’s father",
+   "parents": [],
+   "married": [
+    "szandla-judkowicz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1826, no. 2 (index)"
+   ],
+   "note": "Hendla’s father, if the Hindla who died in 1826 is her. The name Judkowicz, “son of Judka”, points one generation further back."
+  },
+  {
+   "id": "szandla-judkowicz",
+   "name": "Szandla Judkowicz",
+   "dates": "Born in the 1700s, Końskie",
+   "relation": "Hendla’s mother",
+   "parents": [],
+   "married": [
+    "lajb-judkowicz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Końskie deaths 1826, no. 2 (index)"
+   ],
+   "note": "Hendla’s mother, if the Hindla who died in 1826 is her. Szandla Chaja, Mirla’s mother, was probably named after her."
+  },
+  {
+   "id": "moszek-majer-wurcel",
+   "name": "Moszek Majer Wurcel",
+   "dates": "Children born 1838 to 1863, Piotrków",
+   "relation": "Berek’s father",
+   "parents": [],
+   "married": [
+    "chana-laja-flato"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Piotrków marriages 1853, no. 30"
+   ],
+   "note": "Married twice: to Chana Laja, who died in 1853, and then to Hawa Wainbaum. Two later boys in the family carry his name, one born in 1880 and one in about 1922."
+  },
+  {
+   "id": "chana-laja-flato",
+   "name": "Chana Laja Flato",
+   "dates": "Died 1853, Piotrków",
+   "relation": "Berek’s mother",
+   "parents": [],
+   "married": [
+    "moszek-majer-wurcel"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni",
+    "Piotrków deaths 1853, no. 3 (index)"
+   ],
+   "note": "First wife of Moszek Majer and mother of Berek, by the family tree on Geni. A Hana Wurcel’s death stands third in the Piotrków register of 1853, and Moszek Majer remarried that same year. Berek named a daughter Chana. Her maiden name comes from the same tree."
+  },
+  {
+   "id": "rywka-szajndla-epsztajn",
+   "name": "Rywka Szajndla Epsztajn",
+   "dates": "Born about 1893, Łódź; died 4 June 1932",
+   "relation": "Marcel’s mother",
+   "parents": [
+    "michal-epsztajn",
+    "ruchel-urbach"
+   ],
+   "married": [
+    "dawid-warcel"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 206665",
+    "Antwerp causes of death 1932, no. 1887",
+    "Gazet van Antwerpen, 6 and 8 June 1932",
+    "Het Handelsblad, 5 June 1932",
+    "De Schelde, 6 June 1932",
+    "Łódź registration cards, 1916–1921: Ryfka, in Michał Epstein’s household"
+   ],
+   "note": "Marcel’s mother. A market trader from a line of Stryków tailors. A taxi killed her on a Saturday morning in 1932, when Marcel was ten."
+  },
+  {
+   "id": "michal-epsztajn",
+   "name": "Michał Epsztajn",
+   "dates": "Born 7 August 1854, Stryków",
+   "relation": "Rywka’s father",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [
+    "ruchel-urbach"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków births 1854, no. 8",
+    "Łódź registration cards, 1916–1921"
+   ],
+   "note": "Trader in Łódź. A Michał Epsztajn who died there on 22 November 1926, aged 71, is probably him. His son Lejb Sender was a watchmaker."
+  },
+  {
+   "id": "ruchel-urbach",
+   "name": "Ruchel Urbach",
+   "dates": "Born 19 December 1859, Łódź, by the tree on Geni",
+   "relation": "Rywka’s mother",
+   "parents": [],
+   "married": [
+    "michal-epsztajn"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Łódź marriages 1921, no. 737",
+    "Łódź registration cards, 1916–1921"
+   ],
+   "note": "Ruchla Brana in her daughter’s marriage record, which spells the family name Orbach. The birth year 1895 in the Łódź card index cannot be right."
+  },
+  {
+   "id": "sender-wolf-epsztajn",
+   "name": "Sender Wolf Epsztajn",
+   "dates": "Born about 1817, Stryków",
+   "relation": "Michał’s father",
+   "parents": [
+    "hersz-epsztajn",
+    "liba"
+   ],
+   "married": [
+    "szajndla-pomeranc"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków marriages 1837, no. 13",
+    "Stryków births 1843, 1845, 1851, 1854"
+   ],
+   "note": "Tailor. Married Szajndla Pomeranc at 20."
+  },
+  {
+   "id": "szajndla-pomeranc",
+   "name": "Szajndla Pomeranc",
+   "dates": "Born about 1819, Stryków",
+   "relation": "Michał’s mother",
+   "parents": [
+    "faywie-pomeranc",
+    "udla-fajga"
+   ],
+   "married": [
+    "sender-wolf-epsztajn"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków marriages 1837, no. 13",
+    "Stryków deaths 1862, no. 25"
+   ],
+   "note": "Married at 18. Still alive in 1862, when her mother died."
+  },
+  {
+   "id": "hersz-epsztajn",
+   "name": "Hersz Epsztajn",
+   "dates": "About 1770–1845, Stryków",
+   "relation": "Sender’s father",
+   "parents": [],
+   "married": [
+    "liba"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków deaths 1845, no. 31"
+   ],
+   "note": "Tailor. Died aged 75, leaving four named children."
+  },
+  {
+   "id": "liba",
+   "name": "Liba",
+   "dates": "Died 1837, Stryków",
+   "relation": "Sender’s mother",
+   "parents": [],
+   "married": [
+    "hersz-epsztajn"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków deaths 1837, no. 18"
+   ],
+   "note": "Wife of Hersz. She died the year Sender married. Her maiden name was probably Wołek: a birth of 1824 gives it for the mother of her son Abram."
+  },
+  {
+   "id": "faywie-pomeranc",
+   "name": "Faywie Pomeranc",
+   "dates": "About 1785–1855, Stryków",
+   "relation": "Szajndla’s father",
+   "parents": [
+    "abraam-pomeranc",
+    "malka-pomeranc"
+   ],
+   "married": [
+    "udla-fajga"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków deaths 1855, no. 40"
+   ],
+   "note": "Labourer."
+  },
+  {
+   "id": "udla-fajga",
+   "name": "Udla Fajga",
+   "dates": "About 1792–1862, Stryków",
+   "relation": "Szajndla’s mother",
+   "parents": [],
+   "married": [
+    "faywie-pomeranc"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Stryków deaths 1862, no. 25"
+   ],
+   "note": "Died aged 70. Her record lists five living children."
+  },
+  {
+   "id": "abraam-pomeranc",
+   "name": "Abraam Pomeranc",
+   "dates": "Died before 1823",
+   "relation": "Faywie’s father",
+   "parents": [],
+   "married": [
+    "malka-pomeranc"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Stryków deaths 1823, no. 14"
+   ],
+   "note": "Husband of Malka. No record names him as Faywie’s father, but Faywie called a son Abram."
+  },
+  {
+   "id": "malka-pomeranc",
+   "name": "Malka Pomeranc",
+   "dates": "About 1750–1823, Stryków",
+   "relation": "Faywie’s mother",
+   "parents": [],
+   "married": [
+    "abraam-pomeranc"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Stryków deaths 1823, no. 14"
+   ],
+   "note": "Died aged 73. Faywie later named a daughter Malka, which fits a mother who had died."
+  },
+  {
+   "id": "avrom-aron-tygel",
+   "name": "Avrom Aron Tygel",
+   "dates": "8 December 1900 – 19 October 1928",
+   "relation": "Jenny’s father",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [
+    "chawa-estera-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 162293",
+    "Antwerp causes of death 1928, no. 3326",
+    "Leksikon fun der nayer yidisher literatur",
+    "Memorial issue, 26 October 1928"
+   ],
+   "note": "Jenny’s father. A young writer from Warsaw who cut diamonds for a living, started a Yiddish newspaper at 27, and died less than four months later."
+  },
+  {
+   "id": "chawa-estera-fabian",
+   "name": "Chawa Estera Fabian",
+   "dates": "Born 5 July 1893, Mława",
+   "relation": "Jenny’s mother",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [
+    "avrom-aron-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 152871",
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+   ],
+   "note": "Jenny’s mother. A seamstress who came to Antwerp alone at 20, was a widow at 35, and brought both her daughters through the war."
+  },
+  {
+   "id": "icek-fabian",
+   "name": "Icek Fabian",
+   "dates": "Born 1869, Mława; deported October 1942",
+   "relation": "Chawa’s father",
+   "parents": [
+    "feiwich-fajbus-fabian",
+    "perel-perla-rosen"
+   ],
+   "married": [
+    "ruchla-wielkobroda"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 159518 (with photo)"
+   ],
+   "note": "Chawa’s father. He kept a restaurant on the Lange Kievitstraat, then sold poultry there. He was deported in 1942, at 73."
+  },
+  {
+   "id": "ruchla-wielkobroda",
+   "name": "Ruchla Wielkobroda",
+   "dates": "1 August 1868, Mława – 29 May 1934, Antwerp",
+   "relation": "Chawa’s mother",
+   "parents": [
+    "schmoul-wielkobroda",
+    "sura-bajla-bajlowicz"
+   ],
+   "married": [
+    "icek-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 159518"
+   ],
+   "note": "Chawa’s mother. She brought up six children in Mława, and followed them to Antwerp at 51."
+  },
+  {
+   "id": "feiwich-fajbus-fabian",
+   "name": "Feiwich (Fajbuś) Fabian",
+   "dates": "Born about 1820, Drobin; dead by 1920",
+   "relation": "Icek’s father",
+   "parents": [
+    "beniamin-fabian",
+    "estera-fabian"
+   ],
+   "married": [
+    "perel-perla-rosen"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława marriages 1849, no. 8",
+    "Mława deaths 1858, no. 34 (Rojza Laja)",
+    "Mława marriages 1859, no. 2",
+    "Mława births 1860, no. 58",
+    "FelixArchief Antwerp, foreigners’ file 159518"
+   ],
+   "note": "Father of Icek. A teacher of children in Mława. He married Rojza Laja Rosen in 1849, and after her death her younger sister Perla, in 1859. The 1859 record makes him 36, the others put his birth at about 1819 or 1820."
+  },
+  {
+   "id": "beniamin-fabian",
+   "name": "Beniamin Fabian",
+   "dates": "Of Drobin; dead by 1849",
+   "relation": "Feiwich’s father",
+   "parents": [],
+   "married": [
+    "estera-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława marriages 1849, no. 8",
+    "Mława marriages 1859, no. 2"
+   ],
+   "note": "Father of Fajbuś. The furthest Fabian found. Named in both of his son’s marriage records."
+  },
+  {
+   "id": "estera-fabian",
+   "name": "Estera Fabian",
+   "dates": "Of Drobin; dead by 1849",
+   "relation": "Feiwich’s mother",
+   "parents": [],
+   "married": [
+    "beniamin-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława marriages 1849, no. 8",
+    "Mława marriages 1859, no. 2"
+   ],
+   "note": "Mother of Fajbuś. Her maiden name is not given."
+  },
+  {
+   "id": "perel-perla-rosen",
+   "name": "Perel (Perla) Rosen",
+   "dates": "Born about 1835, Mława; dead by 1920",
+   "relation": "Icek’s mother",
+   "parents": [
+    "abraham-jozef-rosen",
+    "rejla-szwarc"
+   ],
+   "married": [
+    "feiwich-fajbus-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1840, no. 3",
+    "Mława marriages 1859, no. 2",
+    "Mława births 1860, no. 58",
+    "FelixArchief Antwerp, foreigners’ file 159518"
+   ],
+   "note": "Mother of Icek. She was five when her father died. In 1859 she married the widower of her older sister Rojza Laja. Their first son found, Abram, was born in 1860."
+  },
+  {
+   "id": "abraham-jozef-rosen",
+   "name": "Abraham Józef Rosen",
+   "dates": "Born about 1790; died 28 February 1840, Mława",
+   "relation": "Perel’s father",
+   "parents": [
+    "jozef-fudalowicz",
+    "fajga-fudalowicz"
+   ],
+   "married": [
+    "rejla-szwarc"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława births 1824, no. 117",
+    "Mława births 1829, no. 27",
+    "Mława deaths 1840, no. 3"
+   ],
+   "note": "A merchant who lived on Mława’s market square in 1824. He left four children: Beniamin, Rojza Laja, Estera and Perla."
+  },
+  {
+   "id": "rejla-szwarc",
+   "name": "Rejla Szwarc",
+   "dates": "Born about 1789; alive in January 1859",
+   "relation": "Perel’s mother",
+   "parents": [],
+   "married": [
+    "abraham-jozef-rosen"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława births 1829, no. 27",
+    "Mława marriages 1849, no. 8",
+    "Mława marriages 1859, no. 2"
+   ],
+   "note": "Mother of Perla. She gave her consent at both daughters’ weddings to Fajbuś. The records disagree about her: her husband’s death record calls his widow Bajla, and Rojza’s calls Rejla already dead, two months before she stood at Perla’s wedding."
+  },
+  {
+   "id": "jozef-fudalowicz",
+   "name": "Józef Fudałowicz",
+   "dates": "Born in the 1700s",
+   "relation": "Abraham’s father",
+   "parents": [],
+   "married": [
+    "fajga-fudalowicz"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1840, no. 3"
+   ],
+   "note": "Father of Abraham Józef Rosen. His son’s death record gives the parents the name Fudałowicz. Why the son was called Rosen is not explained."
+  },
+  {
+   "id": "fajga-fudalowicz",
+   "name": "Fajga Fudałowicz",
+   "dates": "Born in the 1700s",
+   "relation": "Abraham’s mother",
+   "parents": [],
+   "married": [
+    "jozef-fudalowicz"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1840, no. 3"
+   ],
+   "note": "Mother of Abraham Józef."
+  },
+  {
+   "id": "schmoul-wielkobroda",
+   "name": "Schmoul Wielkobroda",
+   "dates": "Born about 1846",
+   "relation": "Ruchla’s father",
+   "parents": [],
+   "married": [
+    "sura-bajla-bajlowicz"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 159518"
+   ],
+   "note": "Father of Ruchla. Aged 73 in 1919 and living in Mława, at Warszawska 11."
+  },
+  {
+   "id": "sura-bajla-bajlowicz",
+   "name": "Sura Bajla Bajłowicz",
+   "dates": "Born about 1846, Mława; dead by 1919",
+   "relation": "Ruchla’s mother",
+   "parents": [
+    "abram-mosiek-bajlowicz",
+    "szyfra-asz"
+   ],
+   "married": [
+    "schmoul-wielkobroda"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Mława marriages 1866, no. 14 (index)",
+    "FelixArchief Antwerp, foreigners’ file 159518"
+   ],
+   "note": "Mother of Ruchla. Antwerp wrote her as Soura Beila Beilovitz. She married Szmul Wielkobroda in Mława in 1866."
+  },
+  {
+   "id": "abram-mosiek-bajlowicz",
+   "name": "Abram Mosiek Bajłowicz",
+   "dates": "Born about 1825, Szreńsk; died 26 October 1864, Mława",
+   "relation": "Sura’s father",
+   "parents": [
+    "joel-bajlowicz",
+    "laja-bajlowicz"
+   ],
+   "married": [
+    "szyfra-asz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13",
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "A teacher of children. He signed his marriage record in Hebrew letters. His death record names a daughter Sura Bajla, and she fits Ruchla’s mother in name, town and age."
+  },
+  {
+   "id": "szyfra-asz",
+   "name": "Szyfra Asz",
+   "dates": "Born about 1825, Mława",
+   "relation": "Sura’s mother",
+   "parents": [
+    "jakub-asz",
+    "rasza-asz"
+   ],
+   "married": [
+    "abram-mosiek-bajlowicz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13",
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "Widowed in 1864 with five children under age."
+  },
+  {
+   "id": "joel-bajlowicz",
+   "name": "Joel Bajłowicz",
+   "dates": "Of Szreńsk; alive in 1845",
+   "relation": "Abram’s father",
+   "parents": [],
+   "married": [
+    "laja-bajlowicz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13"
+   ],
+   "note": "Father of Abram Mosiek."
+  },
+  {
+   "id": "laja-bajlowicz",
+   "name": "Laja Bajłowicz",
+   "dates": "Of Szreńsk; alive in 1845",
+   "relation": "Abram’s mother",
+   "parents": [],
+   "married": [
+    "joel-bajlowicz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13"
+   ],
+   "note": "Mother of Abram Mosiek. The spelling of her name is hard to read."
+  },
+  {
+   "id": "jakub-asz",
+   "name": "Jakub Asz",
+   "dates": "Of Mława; alive in 1845",
+   "relation": "Szyfra’s father",
+   "parents": [],
+   "married": [
+    "rasza-asz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13"
+   ],
+   "note": "Father of Szyfra."
+  },
+  {
+   "id": "rasza-asz",
+   "name": "Rasza Asz",
+   "dates": "Of Mława; alive in 1845",
+   "relation": "Szyfra’s mother",
+   "parents": [],
+   "married": [
+    "jakub-asz"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Mława marriages 1845, no. 13"
+   ],
+   "note": "Mother of Szyfra. The spelling of her name is hard to read."
+  },
+  {
+   "id": "chiel-hersz-tygel",
+   "name": "Chiel Hersz Tygel",
+   "dates": "24 November 1861 – 5 February 1931",
+   "relation": "Avrom’s father",
+   "parents": [
+    "pinkus-tygel",
+    "szejwa-fastag"
+   ],
+   "married": [
+    "chaia-sura-futerson"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Antwerp causes of death 1931, no. 518",
+    "Gazet van Antwerpen, 7 February 1931, p. 9",
+    "Warsaw births 1862, no. 184",
+    "Gravestone, Putte"
+   ],
+   "note": "Yechiel Tzvi on the gravestone at Putte, son of Pinchas. A Trisker Hasid. The birth record gives the same names and the matching year. He died in Antwerp of kidney disease. His address was in Anderlecht, Brussels."
+  },
+  {
+   "id": "chaia-sura-futerson",
+   "name": "Chaia Sura Futerson",
+   "dates": "Born about 1862, married 1882",
+   "relation": "Avrom’s mother",
+   "parents": [
+    "zelik-futerson",
+    "gitla"
+   ],
+   "married": [
+    "chiel-hersz-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1882, no. 192 (index only)",
+    "Warsaw births 1887, no. 407",
+    "Warsaw births 1896, no. 382"
+   ],
+   "note": "Avrom’s mother. She was brought to America during the war and was alive in 1946."
+  },
+  {
+   "id": "pinkus-tygel",
+   "name": "Pinkus Tygel",
+   "dates": "6 February 1839 – 4 August 1908, Warsaw",
+   "relation": "Chiel’s father",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [
+    "szejwa-fastag"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1839, no. 64",
+    "Warsaw marriages 1862, no. 44",
+    "Gravestone, Okopowa cemetery, section 45, row 10, no. 26"
+   ],
+   "note": "The Pinchas on his son’s gravestone. His own stone says he worked nearly forty years at a Jewish school in Warsaw. He, Szejwa and both their families lived at no. 1433. They registered the marriage and their four-month-old son on the same day."
+  },
+  {
+   "id": "szejwa-fastag",
+   "name": "Szejwa Fastag",
+   "dates": "12 April 1838 – 16 January 1907, Warsaw",
+   "relation": "Chiel’s mother",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [
+    "pinkus-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1842, no. 123",
+    "Warsaw marriages 1862, no. 44",
+    "Gravestone, Okopowa cemetery, section 56, row 30, no. 16"
+   ],
+   "note": "A midwife, her gravestone says. Her birth was registered late, in 1842. She signed her marriage record in Polish letters. The men signed in Hebrew."
+  },
+  {
+   "id": "dawid-majlech-tygel",
+   "name": "Dawid Majlech Tygel",
+   "dates": "Born about 1817, Warsaw",
+   "relation": "Pinkus’s father",
+   "parents": [
+    "izrael-tygel",
+    "chaja"
+   ],
+   "married": [
+    "ajdla-kolmajster"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1837, no. 165",
+    "Warsaw births 1852, no. 491"
+   ],
+   "note": "A szkolnik, the caretaker of a synagogue. Married on 1 January 1837. Several of his children died as babies. He signed the 1862 records in Hebrew letters."
+  },
+  {
+   "id": "ajdla-kolmajster",
+   "name": "Ajdla Kolmajster",
+   "dates": "Born about 1818, Warsaw",
+   "relation": "Pinkus’s mother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [
+    "dawid-majlech-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1837, no. 165",
+    "Warsaw deaths 1846, no. 193"
+   ],
+   "note": "Also written Eydla Kulmayster. Before her wedding she lived with her parents on Dzika Street."
+  },
+  {
+   "id": "izrael-tygel",
+   "name": "Izrael Tygel",
+   "dates": "About 1786–1846, Warsaw",
+   "relation": "Dawid’s father",
+   "parents": [
+    "pinkus"
+   ],
+   "married": [
+    "chaja"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1847, no. 331"
+   ],
+   "note": "A stallholder in 1837 and a teacher when he died in the Jewish hospital in 1846. In a Jewish family that usually meant teaching boys Torah. His father’s name carried down to Pinkus, his grandson."
+  },
+  {
+   "id": "chaja",
+   "name": "Chaja",
+   "dates": "About 1784–1854, Warsaw",
+   "relation": "Dawid’s mother",
+   "parents": [
+    "herszek",
+    "bajla"
+   ],
+   "married": [
+    "izrael-tygel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 96"
+   ],
+   "note": "Izrael’s widow. Her record names two sons, Zelik and Dawid."
+  },
+  {
+   "id": "pinkus",
+   "name": "Pinkus",
+   "dates": "Born in the 1700s",
+   "relation": "Izrael’s father",
+   "parents": [],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1847, no. 331"
+   ],
+   "note": "Father of Izrael Tygel, and the furthest Tygel found. Izrael was born about 1786, so Pinkus was probably born before 1770."
+  },
+  {
+   "id": "herszek",
+   "name": "Herszek",
+   "dates": "Born in the 1700s",
+   "relation": "Chaja’s father",
+   "parents": [],
+   "married": [
+    "bajla"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 96"
+   ],
+   "note": "Father of Chaja."
+  },
+  {
+   "id": "bajla",
+   "name": "Bajla",
+   "dates": "Born in the 1700s",
+   "relation": "Chaja’s mother",
+   "parents": [],
+   "married": [
+    "herszek"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 96"
+   ],
+   "note": "Mother of Chaja."
+  },
+  {
+   "id": "herszek-kolmajster",
+   "name": "Herszek Kolmajster",
+   "dates": "Born about 1793 – 24 November 1854, Warsaw",
+   "relation": "Ajdla’s father",
+   "parents": [
+    "majer-kolmajster",
+    "lewia"
+   ],
+   "married": [
+    "ruchla-laja"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1826, no. 191",
+    "Warsaw deaths 1854, nos. 20 and 679"
+   ],
+   "note": "A brickmaker, later called a trader. He signed in Hebrew letters. He buried a son and a grandson in the last year of his life. His ages do not agree: 62 in January 1854, 56 when he died that November."
+  },
+  {
+   "id": "lewia",
+   "name": "Lewia",
+   "dates": "Born in the 1700s",
+   "relation": "Herszek’s mother",
+   "parents": [
+    "abram"
+   ],
+   "married": [
+    "majer-kolmajster"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 679"
+   ],
+   "note": "Mother of Herszek. The clerk wrote “Lewie, daughter of Abram”."
+  },
+  {
+   "id": "abram",
+   "name": "Abram",
+   "dates": "Born in the 1700s",
+   "relation": "Lewia’s father",
+   "parents": [],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 679"
+   ],
+   "note": "Father of Lewia. Herszek had a son called Abram Icek."
+  },
+  {
+   "id": "zelik-futerson",
+   "name": "Zelik Futerson",
+   "dates": "Born 1825, Warsaw",
+   "relation": "Chaia’s father",
+   "parents": [
+    "lewek-futerson",
+    "royza-chaja"
+   ],
+   "married": [
+    "gitla"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1825, no. 751 (index)",
+    "Warsaw births 1861, nos. 280 and 281"
+   ],
+   "note": "A trader in food. Probably Chaia Sura’s father."
+  },
+  {
+   "id": "gitla",
+   "name": "Gitla",
+   "dates": "Born about 1831",
+   "relation": "Chaia’s mother",
+   "parents": [
+    "mordka"
+   ],
+   "married": [
+    "zelik-futerson"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1861, nos. 280 and 281"
+   ],
+   "note": "Wife of Zelik Futerson. Probably Chaia Sura’s mother."
+  },
+  {
+   "id": "lewek-futerson",
+   "name": "Lewek Futerson",
+   "dates": "Lived on Lewartowska Street, Warsaw, in 1825",
+   "relation": "Zelik’s father",
+   "parents": [],
+   "married": [
+    "royza-chaja"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1825, no. 751 (index)",
+    "Warsaw marriages 1839, no. 143"
+   ],
+   "note": "Father of Zelik, and of Lipa and Mindla."
+  },
+  {
+   "id": "royza-chaja",
+   "name": "Royza Chaja",
+   "dates": "Of Warsaw",
+   "relation": "Zelik’s mother",
+   "parents": [],
+   "married": [
+    "lewek-futerson"
+   ],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1825, no. 751 (index)",
+    "Warsaw marriages 1839, no. 143"
+   ],
+   "note": "Wife of Lewek Futerson."
+  },
+  {
+   "id": "mordka",
+   "name": "Mordka",
+   "dates": "Born about 1800",
+   "relation": "Gitla’s father",
+   "parents": [],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1861, nos. 280 and 281"
+   ],
+   "note": "Father of Gitla."
+  },
+  {
+   "id": "ruchla-laja",
+   "name": "Ruchla Laja",
+   "dates": "About 1801–1858, Warsaw",
+   "relation": "Ajdla’s mother",
+   "parents": [
+    "lewek"
+   ],
+   "married": [
+    "herszek-kolmajster"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1837, no. 165",
+    "Warsaw deaths 1859, no. 552"
+   ],
+   "note": "The index calls her Ryfka Laja in 1837. The original says Ruchla."
+  },
+  {
+   "id": "majer-kolmajster",
+   "name": "Majer Kolmajster",
+   "dates": "Born in the 1700s",
+   "relation": "Herszek’s father",
+   "parents": [],
+   "married": [
+    "lewia"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1826, no. 191"
+   ],
+   "note": "Father of Herszek."
+  },
+  {
+   "id": "lewek",
+   "name": "Lewek",
+   "dates": "Born in the 1700s",
+   "relation": "Ruchla’s father",
+   "parents": [],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1826, no. 191"
+   ],
+   "note": "Father of Ruchla Laja."
+  },
+  {
+   "id": "pejsak-eliasz-fastag",
+   "name": "Pejsak Eliasz Fastag",
+   "dates": "Born about 1794–1801",
+   "relation": "Szejwa’s father",
+   "parents": [
+    "herszek-fastag",
+    "chaja-fastag"
+   ],
+   "married": [
+    "estera-etla"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1823, no. 256",
+    "Warsaw marriages 1855, no. 62"
+   ],
+   "note": "A small trader, then an attendant, then a feldsher: a barber-surgeon who treated ordinary people. Remarried in 1855, the year his wife died."
+  },
+  {
+   "id": "estera-etla",
+   "name": "Estera Etla",
+   "dates": "About 1799–1855, Warsaw",
+   "relation": "Szejwa’s mother",
+   "parents": [
+    "wolf",
+    "hena"
+   ],
+   "married": [
+    "pejsak-eliasz-fastag"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1855, no. 120"
+   ],
+   "note": "Born in Biłgoraj, in the south-east. Died of pneumonia at 56, leaving Sura, Hendla, Chaim, Nusyn and Szejna."
+  },
+  {
+   "id": "herszek-fastag",
+   "name": "Herszek Fastag",
+   "dates": "Born in the 1700s",
+   "relation": "Pejsak’s father",
+   "parents": [],
+   "married": [
+    "chaja-fastag"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1824, no. 277",
+    "Warsaw marriages 1855, no. 62"
+   ],
+   "note": "A szkolnik, the caretaker of a synagogue. Dead by 1834, when his wife was a widow."
+  },
+  {
+   "id": "chaja-fastag",
+   "name": "Chaja Fastag",
+   "dates": "Born about 1770 – 12 June 1834, Warsaw",
+   "relation": "Pejsak’s mother",
+   "parents": [
+    "dawid",
+    "sura-buna"
+   ],
+   "married": [
+    "herszek-fastag"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1834, no. 126",
+    "Warsaw marriages 1855, no. 62"
+   ],
+   "note": "Mother of Pejsak Eliasz. She died a widow in the Jewish hospital. Two porters registered her death."
+  },
+  {
+   "id": "sura-buna",
+   "name": "Sura Buna",
+   "dates": "Born in the 1700s",
+   "relation": "Chaja’s mother",
+   "parents": [],
+   "married": [
+    "dawid"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1834, no. 126"
+   ],
+   "note": "Mother of Chaja."
+  },
+  {
+   "id": "dawid",
+   "name": "Dawid",
+   "dates": "Born in the 1700s",
+   "relation": "Chaja’s father",
+   "parents": [],
+   "married": [
+    "sura-buna"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1855, no. 62"
+   ],
+   "note": "Father of Chaja."
+  },
+  {
+   "id": "wolf",
+   "name": "Wolf",
+   "dates": "Born in the 1700s",
+   "relation": "Estera’s father",
+   "parents": [],
+   "married": [
+    "hena"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1855, no. 120"
+   ],
+   "note": "Father of Estera."
+  },
+  {
+   "id": "hena",
+   "name": "Hena",
+   "dates": "Born in the 1700s",
+   "relation": "Estera’s mother",
+   "parents": [],
+   "married": [
+    "wolf"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1855, no. 120"
+   ],
+   "note": "Mother of Estera."
+  },
+  {
+   "id": "rosa-warcel",
+   "name": "Rosa Warcel",
+   "dates": "4 December 1919, Łódź – 18 March 2002",
+   "relation": "Marcel’s sister",
+   "parents": [
+    "dawid-warcel",
+    "rywka-szajndla-epsztajn"
+   ],
+   "married": [
+    "benny-benzion-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+   ],
+   "note": "Eldest of the four orphans. At 14 she took charge of the others. She learned to cut diamonds and sold ties in the street. She married Benny Fabian on 31 January 1939 and reached Switzerland on 26 September 1942, eight months pregnant."
+  },
+  {
+   "id": "micky-machla-warcel",
+   "name": "Micky (Machla) Warcel",
+   "dates": "9 September 1927, Łódź – 2 July 2013",
+   "relation": "Marcel’s sister",
+   "parents": [
+    "dawid-warcel",
+    "rywka-szajndla-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
+   ],
+   "note": "One of the nine. She was at an orphanage in Bern, and left for Palestine on 29 May 1945 with the first children’s transport. The passenger list has her as Miriam Warcel, no. 339, born 9 September 1927, the birthday the family remembers."
+  },
+  {
+   "id": "baruch-warcel-later-eyal",
+   "name": "Baruch Warcel, later Eyal",
+   "dates": "13 October 1929, Antwerp – 10 January 2004, Jerusalem",
+   "relation": "Marcel’s brother",
+   "parents": [
+    "dawid-warcel",
+    "rywka-szajndla-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
+   ],
+   "note": "The youngest of the nine. He had his bar mitzvah in Geneva, moved to Israel and took the name Eyal. The Swiss knew him as Boris van Praag. In 1945 he was in the Youth Aliyah home at Bex, waiting for papers to Palestine."
+  },
+  {
+   "id": "berta-tygel",
+   "name": "Berta Tygel",
+   "dates": "16 July 1922, Borgerhout – 21 January 1982, Brussels",
+   "relation": "Jenny’s sister",
+   "parents": [
+    "avrom-aron-tygel",
+    "chawa-estera-fabian"
+   ],
+   "married": [
+    "philip-swaab-flup"
+   ],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Eugenie’s elder sister. In January 1939, at 16, she asked to become Belgian. She married Philip Swaab on 9 June 1942 and crossed into Switzerland with him that autumn."
+  },
+  {
+   "id": "rela-fabian",
+   "name": "Rela Fabian",
+   "dates": "Born about 1903; killed at Auschwitz, 1942 or later",
+   "relation": "Chawa’s sister",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 159518",
+    "FelixArchief, Holocaust victims 2820"
+   ],
+   "note": "Chawa’s sister. She plucked chickens for a living, and stayed in Antwerp with her father. Both were deported in October 1942."
+  },
+  {
+   "id": "joseph-fabian",
+   "name": "Joseph Fabian",
+   "dates": "12 February 1927, Borgerhout – 29 September 1942, Auschwitz",
+   "relation": "Rela’s son. Rela was Chawa’s sister",
+   "parents": [
+    "rela-fabian"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Transport list XI, no. 2550, 25 September 1942 (State Archives of Belgium, Kazerne Dossin)",
+    "FelixArchief, Holocaust victims 2817"
+   ],
+   "note": "A boy of 15 who lived with Icek and Rela and was deported alone. Nobody knows for certain whose son he was."
+  },
+  {
+   "id": "dina-fabian",
+   "name": "Dina Fabian",
+   "dates": "Born 1905; lived in Montreal",
+   "relation": "Chawa’s sister",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [
+    "israel-yitzchak-tyberg"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 159518",
+    "The Gazette, Montreal, May 1990",
+    "USC Shoah Foundation interview 41884"
+   ],
+   "note": "Chawa’s younger sister. She refused to send her own sons away, and went to Antwerp to save her sister’s children."
+  },
+  {
+   "id": "samuel-tyberg-mully",
+   "name": "Samuel Tyberg, “Mully”",
+   "dates": "Born 1926, Borgerhout",
+   "relation": "Dina’s son. Dina was Chawa’s sister",
+   "parents": [
+    "dina-fabian",
+    "israel-yitzchak-tyberg"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "The “Mully” of Dina’s letter. He lived in Montreal and died before his father. Of Israel Yitzchak’s family, he is the one André knew best."
+  },
+  {
+   "id": "zvi-tyberg",
+   "name": "Zvi Tyberg",
+   "dates": "Son of Dina and Israel",
+   "relation": "Dina’s son. Dina was Chawa’s sister",
+   "parents": [
+    "dina-fabian",
+    "israel-yitzchak-tyberg"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "The “Tzvi” of Dina’s letter, who kept putting off writing to a girl."
+  },
+  {
+   "id": "tuvia-tyberg",
+   "name": "Tuvia Tyberg",
+   "dates": "Son of Dina and Israel",
+   "relation": "Dina’s son. Dina was Chawa’s sister",
+   "parents": [
+    "dina-fabian",
+    "israel-yitzchak-tyberg"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named in his father’s death notice in 1990."
+  },
+  {
+   "id": "sophie-szyfra-fabian",
+   "name": "Sophie (Szyfra) Fabian",
+   "dates": "Born 1909, Mława; deported from Drancy, 2 September 1942",
+   "relation": "Chawa’s sister",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "FelixArchief, Borgerhout sheet 994#1147",
+    "AJPN, arrests in Lyon"
+   ],
+   "note": "Chawa’s youngest sister. She took the nine in at Lyon and was arrested there."
+  },
+  {
+   "id": "chana-lea-fabian",
+   "name": "Chana Lea Fabian",
+   "dates": "1891, Mława – deported 31 October 1942, Auschwitz",
+   "relation": "Chawa’s sister",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, Holocaust victims 2822; causes of death 1937, no. 3593",
+    "Transport list XVII, no. 707, 31 October 1942 (Yad Vashem, Kazerne Dossin)",
+    "FelixArchief, foreigners’ file 185137",
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+   ],
+   "note": "Chawa’s eldest sister. She and five of her children were deported in 1942."
+  },
+  {
+   "id": "iser-fabian",
+   "name": "Iser Fabian",
+   "dates": "Born 18 April 1910, Janowo",
+   "relation": "Chana’s son. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, foreigners’ file 185137",
+    "Kazerne Dossin, person 28622"
+   ],
+   "note": "Eldest son of Chana Lea and Symcha Binem. One Antwerp file has him with an Ester Kaner, born in Mława in 1907. What happened to him is not known."
+  },
+  {
+   "id": "josek-chaim-fabian",
+   "name": "Josek Chaim Fabian",
+   "dates": "10 November 1919, Raciąż – deported 29 August 1942, Auschwitz",
+   "relation": "Chana’s son. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Yad Vashem, Transport VI, 29 August 1942",
+    "Kazerne Dossin, biography of Natan Ramet",
+    "Fortunoff Video Archive, testimony of Theo Z., HVT-4084",
+    "Arolsen Archives, document 134438175, his papers from Transport VI (listed, not shown)",
+    "Memorial book Mecheln-Auschwitz 1942–1944, vol. 1",
+    "Transport list VI, no. 668, 29 August 1942 (Yad Vashem, Kazerne Dossin)",
+    "FelixArchief, foreigners’ file 185137"
+   ],
+   "note": "The deportation list calls him a teacher, the Antwerp register gives no occupation. He lived at Wipstraat 10, not with his mother. His grandfather Icek had lived at no. 28 as a widower. Deported with his sisters Dwojra and Perla, nos. 667 to 669. He was 22. Their train stopped at Kosel, before Auschwitz, and men aged 15 to 50 were ordered off for forced labour camps. He was probably one of them. If so, his first months can be followed through men from the same train who lived. Most of the group went to Klein Mangersdorf, a camp building the Breslau motorway, and in December 1942 to Babitz, next to Auschwitz. Natan Ramet of Antwerp, 17, went that way with his father, who died at Trzebinia on 29 December 1942. Theo Z., a tailor’s son from Brussels, went the same way and kept a journal, which was later taken from him. Georges Gourary, 21, from Brussels, was in Klein Mangersdorf too. He kept a diary there and got it out to Belgium through a friend. He survived and moved to Israel around 1948. In autumn 1943 many of those still alive were sent to clear the ruins of the Warsaw ghetto. Only 35 people from the train survived, all of them men taken off at Kosel. Josek Chaim’s name has not been found in any camp record, so where and when he died is not known."
+  },
+  {
+   "id": "dwojra-rajzel-dora-fabian",
+   "name": "Dwojra Rajzel (Dora) Fabian",
+   "dates": "30 September 1921, Raciąż – deported 29 August 1942, Auschwitz",
+   "relation": "Chana’s daughter. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Memorial book Mecheln-Auschwitz 1942–1944, vol. 1",
+    "Transport list VI, no. 667, 29 August 1942 (Yad Vashem, Kazerne Dossin)",
+    "FelixArchief, foreigners’ file 185137"
+   ],
+   "note": "A diamond cutter in the Antwerp register, a tailor on the deportation list. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and sister. She was 20. No camp number is known. Most women on that train were killed on arrival, and probably she was too."
+  },
+  {
+   "id": "perla-szyfra-fabian",
+   "name": "Perla Szyfra Fabian",
+   "dates": "15 June 1925, Raciąż – deported 29 August 1942, Auschwitz",
+   "relation": "Chana’s daughter. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Memorial book Mecheln-Auschwitz 1942–1944, vol. 1",
+    "Transport list VI, no. 669, 29 August 1942 (Yad Vashem, Kazerne Dossin)",
+    "FelixArchief, foreigners’ file 185137"
+   ],
+   "note": "She worked as a tailor. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and sister. The transport list says born 1925, her police file 1923, so she was 17 or 19. No camp number is known. Most women on that train were killed on arrival, and probably she was too."
+  },
+  {
+   "id": "leon-fabian",
+   "name": "Léon Fabian",
+   "dates": "18 December 1928, Antwerp – 3 May 1945, Ebensee",
+   "relation": "Chana’s son. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Transport list VIII, no. 397, 8 September 1942 (Yad Vashem)",
+    "Mauthausen Memorial, Room of Names, Léo Fabjan",
+    "Arolsen Archives, documents 497318 (Auschwitz) and 1280365 (Mauthausen number register) and 1320334 (Mauthausen list, trade: tailor)",
+    "FelixArchief, Holocaust victims 2825; foreigners’ file 185137"
+   ],
+   "note": "Chana Lea’s son, Chawa’s nephew. He lived through two years and eight months of camps and died three days before the last one was freed."
+  },
+  {
+   "id": "bella-fabian",
+   "name": "Bella Fabian",
+   "dates": "12 October 1931, Antwerp – deported 31 October 1942, Auschwitz",
+   "relation": "Chana’s daughter. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Memorial book Mecheln-Auschwitz 1942–1944, vol. 1",
+    "Transport list XVII, no. 708, 31 October 1942 (Yad Vashem, Kazerne Dossin)"
+   ],
+   "note": "A schoolgirl. Deported with her mother, whose number is next to hers. She was 11. The train reached Auschwitz on 3 November 1942, and they were almost certainly killed that day."
+  },
+  {
+   "id": "benny-benzion-fabian",
+   "name": "Benny (Benzion) Fabian",
+   "dates": "August 1910, Mława – 18 May 2009, Jerusalem",
+   "relation": "Chawa’s brother",
+   "parents": [
+    "icek-fabian",
+    "ruchla-wielkobroda"
+   ],
+   "married": [
+    "rosa-warcel"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+   ],
+   "note": "The youngest. He came to Antwerp from London with his mother in 1919, married Rosa Warcel in 1939, and led the nine to Switzerland. He walked out of the Hedingen labour camp in March 1945."
+  },
+  {
+   "id": "renee-fabian",
+   "name": "Renée Fabian",
+   "dates": "Born 1942",
+   "relation": "Benny’s daughter. Benny was Chawa’s brother",
+   "parents": [
+    "benny-benzion-fabian",
+    "rosa-warcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Daughter of Benny and Rosa. Rosa was carrying her when they fled Antwerp."
+  },
+  {
+   "id": "daniel-fabian",
+   "name": "Daniel Fabian",
+   "dates": "Son of Benny and Rosa",
+   "relation": "Benny’s son. Benny was Chawa’s brother",
+   "parents": [
+    "benny-benzion-fabian",
+    "rosa-warcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Dina’s letter apologises for missing his bar mitzvah."
+  },
+  {
+   "id": "leybish-leon-tygel",
+   "name": "Leybish (Leon) Tygel",
+   "dates": "Born 13 May 1883, Warsaw",
+   "relation": "Avrom’s brother",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief Antwerp, foreigners’ file 124946"
+   ],
+   "note": "The eldest son. In Antwerp from 1908, a diamond dealer, Belgian from 1937. He married Ita Elka Juwiler. Their children reached Brazil, and Ita is in Rio’s immigration index."
+  },
+  {
+   "id": "gisella-tygel",
+   "name": "Gisella Tygel",
+   "dates": "Born 13 May 1912, Antwerp",
+   "relation": "Leybish’s daughter. Leybish was Avrom’s brother",
+   "parents": [
+    "leybish-leon-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "She married Jakob Szlezynger, a merchant of Plantin en Moretuslei 30, in 1932. They settled in Rio de Janeiro. Their son Henri named his company Unigel after her family."
+  },
+  {
+   "id": "rachel-tygel",
+   "name": "Rachel Tygel",
+   "dates": "Born 15 August 1920, Antwerp",
+   "relation": "Leybish’s daughter. Leybish was Avrom’s brother",
+   "parents": [
+    "leybish-leon-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "She is also in the index of Rio’s immigration cards."
+  },
+  {
+   "id": "sigismund-simon-tygel",
+   "name": "Sigismund (Simon) Tygel",
+   "dates": "14 September 1922, Antwerp – 17 February 2005",
+   "relation": "Leybish’s son. Leybish was Avrom’s brother",
+   "parents": [
+    "leybish-leon-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "A poet who wrote in French in Brazil. Father of Martin Tygel."
+  },
+  {
+   "id": "icchok-mordchaj-tygel",
+   "name": "Icchok Mordchaj Tygel",
+   "dates": "Born May 1887, Warsaw",
+   "relation": "Avrom’s brother",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1887, no. 407"
+   ],
+   "note": "Known only from his birth record."
+  },
+  {
+   "id": "zelig-tygel",
+   "name": "Zelig Tygel",
+   "dates": "30 July 1890, Warsaw – 12 March 1947, New York",
+   "relation": "Avrom’s brother",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Avrom’s elder brother in New York. A boot-stitcher who taught himself to write, ran the Federation of Polish Jews in America, and spent the war pleading for them."
+  },
+  {
+   "id": "chaskel-wolf-tygel",
+   "name": "Chaskel-Wolf Tygel",
+   "dates": "Born 17 March 1896, Warsaw",
+   "relation": "Avrom’s brother",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1896, no. 382",
+    "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+   ],
+   "note": "The “uncle Chaskel” of the family photo. Probably the “Ch. Tygel, 1223 8th Street, Philadelphia” whom Chawa and Jenny named as a relative in 1942."
+  },
+  {
+   "id": "eidel-tygel",
+   "name": "Eidel Tygel",
+   "dates": "Moved to the United States",
+   "relation": "Avrom’s sister",
+   "parents": [
+    "chiel-hersz-tygel",
+    "chaia-sura-futerson"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Avrom’s sister. Mother of Regina Severin."
+  },
+  {
+   "id": "izak-wurcel",
+   "name": "Izak Wurcel",
+   "dates": "In Abram’s household, Łódź",
+   "relation": "Dawid’s brother",
+   "parents": [
+    "abram-yom-tov-wurcel",
+    "udel-rypsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Listed on the cards of 1916 to 1921."
+  },
+  {
+   "id": "sara-wurcel",
+   "name": "Sara Wurcel",
+   "dates": "Born about 1897, Łódź",
+   "relation": "Dawid’s sister",
+   "parents": [
+    "abram-yom-tov-wurcel",
+    "udel-rypsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1927, no. 333",
+    "Łódź residents’ book 1903 to 1931, 39/221/10058 (name index)"
+   ],
+   "note": "She married the merchant Elja Fajwel Berliński in Łódź on 18 February 1927, at midnight. Both are in the Łódź residents’ book for houses 274 to 278, together with his parents, Mordka Moszek and Małka."
+  },
+  {
+   "id": "szmil-szmul-wurcel",
+   "name": "Szmil (Szmul) Wurcel",
+   "dates": "Born about 1900, Łódź",
+   "relation": "Dawid’s brother",
+   "parents": [
+    "abram-yom-tov-wurcel",
+    "udel-rypsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1931, no. 908",
+    "Łódź identity cards 1935, 39/221/86610 (name index)",
+    "Łódź business files 1928, 39/221/112633 and 103149 (titles only)",
+    "FelixArchief Antwerp, foreigners’ file 223185 (with photo, closed)"
+   ],
+   "note": "Dawid’s brother, by his own marriage record. A trader, he married Tauba Ruchla Berkowicz in Łódź on 26 October 1930. They moved to Antwerp in the 1930s. A Tauba Ruchla Wurcel, very probably his wife, was still given a Łódź identity card in 1935. A Szmul Wurcel had a hat workshop at Północna 20 and a thread-winding shop at Wolborska 36 in 1928, possibly him. In June 1932, in Antwerp, a “Szul Wurcel from Lodz”, very probably him, fell through a glass dome onto three women at their table. He had a son, Jacques."
+  },
+  {
+   "id": "chana-wurcel",
+   "name": "Chana Wurcel",
+   "dates": "Born about 1902, Łódź",
+   "relation": "Dawid’s sister",
+   "parents": [
+    "abram-yom-tov-wurcel",
+    "udel-rypsztajn"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1936, no. 895"
+   ],
+   "note": "Hanna on the Łódź card. She married the worker Arja Dobrzyński in Łódź on 5 October 1936."
+  },
+  {
+   "id": "chana-wurcel-1867",
+   "name": "Chana Wurcel",
+   "dates": "Born 1867 or 1870, Końskie – deported 6 November 1942, Auschwitz",
+   "relation": "Abram’s sister",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1895, no. 432",
+    "Page of testimony by her grandson, Yad Vashem, 2001",
+    "Family tree on Geni"
+   ],
+   "note": "Abram’s sister. On 17 September 1895 she married Izrael Warszawski, a barber or merchant in Sosnowiec. She was living at 241 rue de Belleville, Paris, when the French police arrested her."
+  },
+  {
+   "id": "moszek-majer-wurcel-1880",
+   "name": "Moszek Majer Wurcel",
+   "dates": "4 November 1880, Piotrków – 5 March 1918, Łódź",
+   "relation": "Abram’s brother",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź marriages 1906, no. 337"
+   ],
+   "note": "A weaver. He died four months after his wife, Chaja Mirla Wajsfisz. Two of their children died in the same twelve months, and Chuna, 16, and Abram, 10, were left."
+  },
+  {
+   "id": "szlama-dawid-wurcel",
+   "name": "Szlama Dawid Wurcel",
+   "dates": "6 February 1884 – 13 October 1940, Łódź",
+   "relation": "Abram’s brother",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź births 1923, nos. 2745 to 2748",
+    "Łódź cemetery register"
+   ],
+   "note": "A weaver, married to Hena Knobel. In August 1923 he registered four children in one go: Mordka, Chana, Mirla and Mojsze Majer. Mojsze Majer died in May 1941 at 19."
+  },
+  {
+   "id": "lejb-sender-epsztajn",
+   "name": "Lejb Sender Epsztajn",
+   "dates": "Born 20 February 1879 or 1883, Łódź; in the Łódź ghetto",
+   "relation": "Rywka’s brother",
+   "parents": [
+    "michal-epsztajn",
+    "ruchel-urbach"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards",
+    "US Holocaust Memorial Museum, names database, records 1833160, 6336167 and 1833178"
+   ],
+   "note": "Rywka’s brother, a watchmaker. He married Miriam Warmund, daughter of Icek Lejzor Warmund (1858–1921) and Frymeta Lewi of Koniecpol. Her brothers were Abram Herszlik and Josek, a musician. In the ghetto Lejb Sender still worked as a watchmaker, and lived with Miriam at Franzstrasse 42, flat 12. Beside his name stands a date, 31 July 1944, with no explanation."
+  },
+  {
+   "id": "mala-epsztajn",
+   "name": "Mala Epsztajn",
+   "dates": "Dates not known",
+   "relation": "Lejb’s daughter. Lejb was Rywka’s brother",
+   "parents": [
+    "lejb-sender-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Daughter of Lejb Sender and Miriam. No trace of her in the ghetto lists under that name."
+  },
+  {
+   "id": "rachel-epstein",
+   "name": "Rachel Epstein",
+   "dates": "In Michał’s household, Łódź",
+   "relation": "Rywka’s sister",
+   "parents": [
+    "michal-epsztajn",
+    "ruchel-urbach"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [],
+   "note": "Listed on the cards of 1916 to 1921, very likely a daughter."
+  },
+  {
+   "id": "cypra-epstein",
+   "name": "Cypra Epstein",
+   "dates": "Born 5 October 1894, Łódź",
+   "relation": "Rywka’s sister",
+   "parents": [
+    "michal-epsztajn",
+    "ruchel-urbach"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Listed on the cards of 1916 to 1921, very likely a daughter. The birth date comes from the tree on Geni."
+  },
+  {
+   "id": "moshe-asher-zelig-tygel",
+   "name": "Moshe Asher Zelig Tygel",
+   "dates": "Married 1824, Warsaw – probably died before March 1876",
+   "relation": "Dawid’s brother",
+   "parents": [
+    "izrael-tygel",
+    "chaja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1824, no. 85",
+    "His gravestone, Warsaw, section 12b"
+   ],
+   "note": "Dawid Majlech’s brother, “called by everyone R’ Zelig Mashgiach” on his gravestone. He married Ester, daughter of Kielman Grauszepszel. A grandson got his name in March 1876, so he had probably died by then."
+  },
+  {
+   "id": "ruchla-szajndla-tygel",
+   "name": "Ruchla Szajndla Tygel",
+   "dates": "10 September 1826 – December 1828, Warsaw",
+   "relation": "Moshe’s daughter. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1826, no. 106; deaths 1828, no. 146"
+   ],
+   "note": "Zelig and Estera’s first known child."
+  },
+  {
+   "id": "pinkus-tygel-1828",
+   "name": "Pinkus Tygel",
+   "dates": "15 June 1828, Warsaw – 1905 or 1906",
+   "relation": "Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1828, no. 119",
+    "Gravestone, Warsaw, section 51"
+   ],
+   "note": "Zelig and Estera’s son. His stone stands in the same Warsaw cemetery as his father’s and speaks of his ancestor, the holy Kalman."
+  },
+  {
+   "id": "binem-tygel",
+   "name": "Binem Tygel",
+   "dates": "Born 16 September 1834, Warsaw; alive in March 1876",
+   "relation": "Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1848, no. 43",
+    "Warsaw births 1876, district VII, no. 94"
+   ],
+   "note": "A trader. He married Bajla Kajchensztejn and signed his son’s birth record in Russian letters. First cousin of Pinkus, Avrom’s grandfather."
+  },
+  {
+   "id": "ichok-tygel",
+   "name": "Ichok Tygel",
+   "dates": "Born 20 July 1836, Warsaw",
+   "relation": "Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1836, no. 267"
+   ],
+   "note": "Zelig and Estera’s son."
+  },
+  {
+   "id": "kielman-tygel",
+   "name": "Kielman Tygel",
+   "dates": "October 1839 – November 1840, Warsaw",
+   "relation": "Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1840, no. 150; deaths 1840, no. 72"
+   ],
+   "note": "Named after his mother’s father. He died at about one."
+  },
+  {
+   "id": "pessa-fejga-tygel",
+   "name": "Pessa Fejga Tygel",
+   "dates": "Born 22 October 1842, Warsaw",
+   "relation": "Moshe’s daughter. Moshe was Dawid’s brother",
+   "parents": [
+    "moshe-asher-zelig-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1842, no. 270"
+   ],
+   "note": "Zelig and Estera’s daughter."
+  },
+  {
+   "id": "brajndla-ruchla-tygel",
+   "name": "Brajndla Ruchla Tygel",
+   "dates": "Born 13 June 1861, Warsaw",
+   "relation": "Binem’s daughter. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "binem-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1862, no. 724"
+   ],
+   "note": "Binem and Bajla’s daughter."
+  },
+  {
+   "id": "kelman-mordka-tygel",
+   "name": "Kelman Mordka Tygel",
+   "dates": "Born 28 February 1865, Warsaw",
+   "relation": "Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "binem-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index: Warsaw births 1865, no. 277"
+   ],
+   "note": "Binem and Bajla’s son."
+  },
+  {
+   "id": "zelik-oucher-uszer-zelik-tygel",
+   "name": "Zelik Oucher (Uszer Zelik) Tygel",
+   "dates": "8 March 1876, Warsaw – 5 July 1944, Auschwitz",
+   "relation": "Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "binem-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1876, district VII, no. 94",
+    "AJPN, arrests in Toulouse",
+    "US Holocaust Memorial Museum names database"
+   ],
+   "note": "A leather worker in Paris who had studied to be a rabbi. Second cousin of Chiel Hersz. He married Gitla Treismann, born in Warsaw in 1871. They left Poland in 1905. Arrested in Toulouse on 25 May 1944 and deported from Drancy on 30 June with his wife, his daughter Blanche and her baby."
+  },
+  {
+   "id": "esther-tygel",
+   "name": "Esther Tygel",
+   "dates": "1901, Warsaw – 1989",
+   "relation": "Zelik’s daughter. Zelik was Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "zelik-oucher-uszer-zelik-tygel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "AJPN",
+    "Wikipedia, Magdalith"
+   ],
+   "note": "She came to Paris as a child of three. In 1931 she and her husband Jankiel Lipszyc opened a leather shop in Toulouse. He was shot at Miremont on 2 June 1944. She survived in hiding at Revel with her children."
+  },
+  {
+   "id": "blanche-tygel",
+   "name": "Blanche Tygel",
+   "dates": "12 August 1908, Paris – 1944, Auschwitz",
+   "relation": "Zelik’s daughter. Zelik was Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "zelik-oucher-uszer-zelik-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "AJPN, arrests in Toulouse"
+   ],
+   "note": "She was followed by the Gestapo while bringing food to her brother-in-law in hiding. Her husband Yehouda Gelernter escaped during the arrest."
+  },
+  {
+   "id": "michele-gelernter",
+   "name": "Michèle Gelernter",
+   "dates": "14 July 1943, Toulouse – 1944, Auschwitz",
+   "relation": "Blanche’s daughter. Blanche was Zelik’s daughter. Zelik was Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "blanche-tygel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "AJPN, arrests in Toulouse"
+   ],
+   "note": "Blanche’s baby. She was not yet one."
+  },
+  {
+   "id": "madeleine-lipszyc-magdalith",
+   "name": "Madeleine Lipszyc, “Magdalith”",
+   "dates": "4 August 1932, Toulouse – 14 September 2013, Draveil",
+   "relation": "Esther’s daughter. Esther was Zelik’s daughter. Zelik was Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "esther-tygel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Wikipedia, Magdalith"
+   ],
+   "note": "Singer and composer. She recorded the prophets and the Song of Songs in Hebrew, and won the Grand Prix du Disque in 1961. She turned Catholic at 19 and kept calling herself Jewish."
+  },
+  {
+   "id": "louis-lipszyc",
+   "name": "Louis Lipszyc",
+   "dates": "1937 – about 1940, Toulouse",
+   "relation": "Esther’s son. Esther was Zelik’s daughter. Zelik was Binem’s son. Binem was Moshe’s son. Moshe was Dawid’s brother",
+   "parents": [
+    "esther-tygel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Wikipedia, Magdalith"
+   ],
+   "note": "Esther’s son. He died at about three."
+  },
+  {
+   "id": "sura-krajndla-fastag",
+   "name": "Sura Krajndla Fastag",
+   "dates": "Of Warsaw",
+   "relation": "Szejwa’s sister",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw registers (index)"
+   ],
+   "note": "Szejwa’s sister. She married Mosiek Aron Rajnfeld."
+  },
+  {
+   "id": "sura-hendla-fastag",
+   "name": "Sura Hendla Fastag",
+   "dates": "Married 4 June 1840; alive in 1855",
+   "relation": "Szejwa’s sister",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1840, no. 62 (index)",
+    "Warsaw deaths 1855, no. 120"
+   ],
+   "note": "Szejwa’s sister. She married Dawid Zylberbart. Her mother’s death record writes “Sura, Hendla”, as if they were two people."
+  },
+  {
+   "id": "chaim-nusyn-fastag",
+   "name": "Chaim Nusyn Fastag",
+   "dates": "Alive in 1855",
+   "relation": "Szejwa’s brother",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1855, no. 120",
+    "JRI-Poland, Warsaw births 1874 (index)"
+   ],
+   "note": "Szejwa’s brother. He married Chana Mitman, and in 1874 named a son Pejsach Eliasz, so his father was dead by then. The 1855 record writes “Chaim, Nusyn”, very probably one man."
+  },
+  {
+   "id": "majer-kolmajster-1826",
+   "name": "Majer Kolmajster",
+   "dates": "1826, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1826, no. 191"
+   ],
+   "note": "He lived three days."
+  },
+  {
+   "id": "jta-laia-epsztajn",
+   "name": "Jta Laia Epsztajn",
+   "dates": "Alive in 1845",
+   "relation": "Sender’s sister",
+   "parents": [
+    "hersz-epsztajn",
+    "liba"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named in her father’s death record."
+  },
+  {
+   "id": "blima-epsztajn",
+   "name": "Blima Epsztajn",
+   "dates": "Alive in 1845",
+   "relation": "Sender’s sister",
+   "parents": [
+    "hersz-epsztajn",
+    "liba"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named in her father’s death record."
+  },
+  {
+   "id": "abram-icek-epsztajn",
+   "name": "Abram Icek Epsztajn",
+   "dates": "Alive in 1845",
+   "relation": "Sender’s brother",
+   "parents": [
+    "hersz-epsztajn",
+    "liba"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [],
+   "note": "Named in his father’s death record."
+  },
+  {
+   "id": "bruria-hogeg",
+   "name": "Bruria Hogeg",
+   "dates": "From Moshe’s first marriage",
+   "relation": "Osnat’s half-sister",
+   "parents": [
+    "moshe-hogeg"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Her mother was Leah’s sister. Masuda was her sister."
+  },
+  {
+   "id": "masuda-hogeg",
+   "name": "Masuda Hogeg",
+   "dates": "From Moshe’s first marriage",
+   "relation": "Osnat’s half-sister",
+   "parents": [
+    "moshe-hogeg"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "Bruria’s sister. Almost certainly the Masouda who married her cousin Hevron Hagège."
+  },
+  {
+   "id": "lahder-hagege",
+   "name": "Lahder Hagège",
+   "dates": "Moshe’s brother",
+   "relation": "Moshe’s brother",
+   "parents": [
+    "yaakov-hagege",
+    "nisa-hagege"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "His name means “green” in Arabic, and is often written Lakhdar."
+  },
+  {
+   "id": "shaul-hagege",
+   "name": "Shaul Hagège",
+   "dates": "About 1908 – 6 February 1986",
+   "relation": "Moshe’s brother",
+   "parents": [
+    "yaakov-hagege",
+    "nisa-hagege"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone, Be’er Sheva old cemetery, block י, plot 36, row 8, no. 14"
+   ],
+   "note": "Moshe’s brother. His stone, spelled שאול חגג, reads “son of Nisa”, the same mother. He died at 77. It says he was taken suddenly."
+  },
+  {
+   "id": "raphael-mordechai-shimoni",
+   "name": "Raphael Mordechai Shimoni",
+   "dates": "Died 26 June 1996",
+   "relation": "Leah’s brother",
+   "parents": [
+    "haim-shimoni",
+    "shalbia-shimoni"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone, Be’er Sheva new cemetery, block 7, plot 2, row 8, no. 1"
+   ],
+   "note": "Leah’s brother. His stone reads “son of Hai and Shalbia”, the same parents. Yvette Shimoni, who died in 2008, lies beside him and was probably his wife."
+  },
+  {
+   "id": "jacqueline-shimoni",
+   "name": "Jacqueline Shimoni",
+   "dates": "Leah’s sister",
+   "relation": "Leah’s sister",
+   "parents": [
+    "haim-shimoni",
+    "shalbia-shimoni"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "She lived in Jerusalem."
+  },
+  {
+   "id": "funed-shimoni",
+   "name": "Funed Shimoni",
+   "dates": "Leah’s sister",
+   "relation": "Leah’s sister",
+   "parents": [
+    "haim-shimoni",
+    "shalbia-shimoni"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [],
+   "note": "She lived in Be’er Sheva. The spelling of her name is a guess."
+  },
+  {
+   "id": "abram-icek-kolmajster",
+   "name": "Abram Icek Kolmajster",
+   "dates": "About 1824 – 17 January 1854, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1854, no. 20"
+   ],
+   "note": "A mason. Ajdla’s brother. He died of “nerve fever” and left a wife, Sura, and a baby, Mosiek Aron, who died four weeks later."
+  },
+  {
+   "id": "dawid-kolmajster",
+   "name": "Dawid Kolmajster",
+   "dates": "About 1835 – 24 January 1855, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1855, no. 249"
+   ],
+   "note": "Ajdla’s brother. He lived with his mother and died at 20 in the Jewish hospital, at eleven at night."
+  },
+  {
+   "id": "lewek-kolmajster",
+   "name": "Lewek Kolmajster",
+   "dates": "Married 1839, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw marriages 1839 (index)",
+    "Warsaw deaths 1854, no. 679"
+   ],
+   "note": "Ajdla’s brother. He married Fajga. A trader called Lewek Kohlmejster registered Herszek’s death, probably this son."
+  },
+  {
+   "id": "jakob-kolmajster",
+   "name": "Jakób Kolmajster",
+   "dates": "About 1832 – 22 May 1836, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw deaths (index)"
+   ],
+   "note": "Ajdla’s brother. He died at four."
+  },
+  {
+   "id": "josek-kolmajster",
+   "name": "Josek Kolmajster",
+   "dates": "Born 1835, Warsaw",
+   "relation": "Ajdla’s brother",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw registers (index)"
+   ],
+   "note": "Ajdla’s brother. He married Sura Kalbfeld."
+  },
+  {
+   "id": "ryfka-kolmajster",
+   "name": "Ryfka Kolmajster",
+   "dates": "Married 23 May 1852, Warsaw",
+   "relation": "Ajdla’s sister",
+   "parents": [
+    "herszek-kolmajster",
+    "ruchla-laja"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw marriages (index)"
+   ],
+   "note": "Ajdla’s sister. She married Szaja Mosek Gelber."
+  },
+  {
+   "id": "hana-fajga-fastag",
+   "name": "Hana Fajga Fastag",
+   "dates": "Died 30 May 1823, Warsaw",
+   "relation": "Szejwa’s sister",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw deaths 1823, no. 256"
+   ],
+   "note": "Szejwa’s sister. She died aged one."
+  },
+  {
+   "id": "pesa-hinda-fastag",
+   "name": "Pesa Hinda Fastag",
+   "dates": "Born 23 March 1824, Warsaw",
+   "relation": "Szejwa’s sister",
+   "parents": [
+    "pejsak-eliasz-fastag",
+    "estera-etla"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Warsaw births 1824, no. 277"
+   ],
+   "note": "Szejwa’s sister."
+  },
+  {
+   "id": "cywia-futerson",
+   "name": "Cywia Futerson",
+   "dates": "Born 1 September 1856, Warsaw",
+   "relation": "Chaia’s sister",
+   "parents": [
+    "zelik-futerson",
+    "gitla"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1861, no. 280"
+   ],
+   "note": "Probably Chaia Sura’s sister. Registered when she was almost five."
+  },
+  {
+   "id": "rechla-futerson",
+   "name": "Rechla Futerson",
+   "dates": "Born 2 April 1859, Warsaw",
+   "relation": "Chaia’s sister",
+   "parents": [
+    "zelik-futerson",
+    "gitla"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw births 1861, no. 281"
+   ],
+   "note": "Probably Chaia Sura’s sister. Registered on the same day as Cywia."
+  },
+  {
+   "id": "lipa-futerson",
+   "name": "Lipa Futerson",
+   "dates": "Married 3 October 1839, Warsaw",
+   "relation": "Zelik’s brother",
+   "parents": [
+    "lewek-futerson",
+    "royza-chaja"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw marriages 1839, no. 143"
+   ],
+   "note": "Zelik’s brother. A widower of 26 when he married Sura Brańszczyk."
+  },
+  {
+   "id": "mindla-futerson",
+   "name": "Mindla Futerson",
+   "dates": "Married 20 January 1847, Warsaw",
+   "relation": "Zelik’s sister",
+   "parents": [
+    "lewek-futerson",
+    "royza-chaja"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Warsaw marriages 1847, no. 34 (index)"
+   ],
+   "note": "Zelik’s sister. A widow of 22 when she married Aron Getrajde."
+  },
+  {
+   "id": "izrael-tygel-1847",
+   "name": "Izrael Tygel",
+   "dates": "1847 – 18 January 1915, Warsaw",
+   "relation": "Pinkus’s brother",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Gravestone register, Okopowa cemetery"
+   ],
+   "note": "Pinkus’s brother. He lies in the Okopowa cemetery, section 77."
+  },
+  {
+   "id": "bajla-tygel",
+   "name": "Bajla Tygel",
+   "dates": "1846, Warsaw",
+   "relation": "Pinkus’s sister",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw deaths (index)"
+   ],
+   "note": "Pinkus’s sister. She lived eight days."
+  },
+  {
+   "id": "perla-tygel",
+   "name": "Perla Tygel",
+   "dates": "Died 1850, Warsaw",
+   "relation": "Pinkus’s sister",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw deaths (index)"
+   ],
+   "note": "Pinkus’s sister. She lived three months."
+  },
+  {
+   "id": "mosiek-tygel",
+   "name": "Mosiek Tygel",
+   "dates": "Died 1851, Warsaw",
+   "relation": "Pinkus’s brother",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw deaths (index)"
+   ],
+   "note": "Pinkus’s brother. He lived two months."
+  },
+  {
+   "id": "abraham-tygel",
+   "name": "Abraham Tygel",
+   "dates": "Died 1852, Warsaw",
+   "relation": "Pinkus’s brother",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw deaths (index)"
+   ],
+   "note": "Pinkus’s brother. He lived two months."
+  },
+  {
+   "id": "laja-tygel",
+   "name": "Laja Tygel",
+   "dates": "Of Warsaw",
+   "relation": "Pinkus’s sister",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw registers (index)"
+   ],
+   "note": "Pinkus’s sister."
+  },
+  {
+   "id": "lewek-tygel",
+   "name": "Lewek Tygel",
+   "dates": "Born 1860, Warsaw",
+   "relation": "Pinkus’s brother",
+   "parents": [
+    "dawid-majlech-tygel",
+    "ajdla-kolmajster"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Warsaw births (index)"
+   ],
+   "note": "Pinkus’s brother."
+  },
+  {
+   "id": "icek-hersz-wurcel",
+   "name": "Icek Hersz Wurcel",
+   "dates": "Born 1873, Końskie",
+   "relation": "Abram’s brother",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Końskie births 1873, no. 8 (index)"
+   ],
+   "note": "Abram’s brother. The index spells him Worcal."
+  },
+  {
+   "id": "bina-wurcel",
+   "name": "Bina Wurcel",
+   "dates": "Born 1879, Piotrków",
+   "relation": "Abram’s sister",
+   "parents": [
+    "berek-izrael-wurcel",
+    "mirla-grundman"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Piotrków births 1879, no. 178 (index)",
+    "US Holocaust Memorial Museum, names database, record 8215634"
+   ],
+   "note": "Very probably Abram’s sister. She married Judel Gellade. Her son was called Berek and a Mirla Gellade was born in 1920: the names of Abram’s parents. The index does not show her own parents."
+  },
+  {
+   "id": "zlata-ryfka-wurcel-later-zofja-abramowicz",
+   "name": "Złata Ryfka Wurcel, later Zofja Abramowicz",
+   "dates": "Born 22 August 1850, Piotrków",
+   "relation": "Berek’s sister",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Piotrków births 1850, no. 132 (index)",
+    "Piotrków marriages 1871, no. 60 (index)"
+   ],
+   "note": "Berek’s sister, by the family tree on Geni. She married Moszek Abramowicz in 1871. In Łódź in 1919 they were Zofja and Maurycy, a lawyer."
+  },
+  {
+   "id": "chuna-wurcel",
+   "name": "Chuna Wurcel",
+   "dates": "Born 4 March 1902",
+   "relation": "Moszek’s son. Moszek was Abram’s brother",
+   "parents": [
+    "moszek-majer-wurcel-1880"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Moszek Majer’s son. Left an orphan at 16, with his brother Abram."
+  },
+  {
+   "id": "simcha-wurcel",
+   "name": "Simcha Wurcel",
+   "dates": "1 May 1904 – 1 October 1918, Łódź",
+   "relation": "Moszek’s son. Moszek was Abram’s brother",
+   "parents": [
+    "moszek-majer-wurcel-1880"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Moszek Majer’s son. He died at 14, seven months after his father."
+  },
+  {
+   "id": "abram-wurcel",
+   "name": "Abram Wurcel",
+   "dates": "Born 12 March 1908",
+   "relation": "Moszek’s son. Moszek was Abram’s brother",
+   "parents": [
+    "moszek-majer-wurcel-1880"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Moszek Majer’s son. Left an orphan at ten."
+  },
+  {
+   "id": "szewa-wurcel",
+   "name": "Szewa Wurcel",
+   "dates": "10 February 1913 – 17 October 1917, Łódź",
+   "relation": "Moszek’s daughter. Moszek was Abram’s brother",
+   "parents": [
+    "moszek-majer-wurcel-1880"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Moszek Majer’s daughter. She died at four, three weeks before her mother."
+  },
+  {
+   "id": "mordcha-mordka-wurcel",
+   "name": "Mordcha (Mordka) Wurcel",
+   "dates": "Born 1906 or 1919",
+   "relation": "Szlama’s son. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards",
+    "US Holocaust Memorial Museum, names database, record 2018788",
+    "US Holocaust Memorial Museum, names database, record 6285408"
+   ],
+   "note": "Child of Szlama Dawid and Hena. The registration card says 1906, the birth registered in 1923 says 20 June 1919. The Łódź ghetto had a Mordka Wurcel, a tailor, born on 20 June 1909, very probably him. His wife Sara Bach died there on 9 July 1940, four days after giving birth."
+  },
+  {
+   "id": "chana-wurcel-1910",
+   "name": "Chana Wurcel",
+   "dates": "1910 – 18 December 1935, Łódź",
+   "relation": "Szlama’s daughter. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Szlama Dawid’s daughter."
+  },
+  {
+   "id": "gitel-wurcel",
+   "name": "Gitel Wurcel",
+   "dates": "Born 1912",
+   "relation": "Szlama’s daughter. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Szlama Dawid’s daughter."
+  },
+  {
+   "id": "berek-wurcel",
+   "name": "Berek Wurcel",
+   "dates": "Born 1916",
+   "relation": "Szlama’s son. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź registration cards"
+   ],
+   "note": "Szlama Dawid’s son. He carried his grandfather’s name."
+  },
+  {
+   "id": "mojsze-majer-wurcel",
+   "name": "Mojsze Majer Wurcel",
+   "dates": "10 January 1922 – 13 May 1941, Łódź ghetto",
+   "relation": "Szlama’s son. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź cemetery register",
+    "US Holocaust Memorial Museum, names database, record 6297342"
+   ],
+   "note": "Szlama Dawid’s son, a labourer. He died at 19 at Bleigasse 9. His grave is listed in section P IV, no. 322."
+  },
+  {
+   "id": "liba-epsztajn",
+   "name": "Liba Epsztajn",
+   "dates": "Married 1861, Stryków",
+   "relation": "Michał’s sister",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków marriages 1861 (index)"
+   ],
+   "note": "Michał’s sister, named after her grandmother. She married Szmerel Olszer."
+  },
+  {
+   "id": "lewek-epsztajn",
+   "name": "Lewek Epsztajn",
+   "dates": "Born 1843, Stryków",
+   "relation": "Michał’s brother",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków births 1843 (index)"
+   ],
+   "note": "Michał’s brother. He moved to Częstochowa."
+  },
+  {
+   "id": "chaim-epsztajn",
+   "name": "Chaim Epsztajn",
+   "dates": "Born 1845, Stryków",
+   "relation": "Michał’s brother",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków births 1845 (index)"
+   ],
+   "note": "Michał’s brother."
+  },
+  {
+   "id": "henoch-epsztajn",
+   "name": "Henoch Epsztajn",
+   "dates": "Born 24 April 1877, Częstochowa",
+   "relation": "Lewek’s son. Lewek was Michał’s brother",
+   "parents": [
+    "lewek-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Lewek and Rajzla Herszlikowicz’s son. Rywka’s first cousin."
+  },
+  {
+   "id": "bluma-epsztajn",
+   "name": "Bluma Epsztajn",
+   "dates": "Born 23 December 1886, Częstochowa",
+   "relation": "Lewek’s daughter. Lewek was Michał’s brother",
+   "parents": [
+    "lewek-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Lewek and Rajzla’s daughter."
+  },
+  {
+   "id": "lajzer-epsztajn",
+   "name": "Lajzer Epsztajn",
+   "dates": "Born 16 April 1893, Częstochowa",
+   "relation": "Lewek’s son. Lewek was Michał’s brother",
+   "parents": [
+    "lewek-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Lewek and Rajzla’s son. The tree gives Chana the same birthday, so they were probably twins."
+  },
+  {
+   "id": "chana-epsztajn",
+   "name": "Chana Epsztajn",
+   "dates": "Born 16 April 1893, Częstochowa",
+   "relation": "Lewek’s daughter. Lewek was Michał’s brother",
+   "parents": [
+    "lewek-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Lewek and Rajzla’s daughter, probably Lajzer’s twin."
+  },
+  {
+   "id": "golda-epsztajn",
+   "name": "Golda Epsztajn",
+   "dates": "Born 1892, Stryków",
+   "relation": "Ezryel’s daughter. Ezryel was Michał’s brother",
+   "parents": [
+    "ezryel-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Ezryel’s daughter. Rywka’s first cousin."
+  },
+  {
+   "id": "udla-olszer",
+   "name": "Udla Olszer",
+   "dates": "Born 1862, Stryków",
+   "relation": "Liba’s daughter. Liba was Michał’s sister",
+   "parents": [
+    "liba-epsztajn"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Liba and Szmerel’s daughter. She was given the first name of her great-grandmother Udla Pomeranc, who died that year."
+  },
+  {
+   "id": "ezryel-epsztajn",
+   "name": "Ezryel Epsztajn",
+   "dates": "Born 1851, Stryków",
+   "relation": "Michał’s brother",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków births 1851 (index)"
+   ],
+   "note": "Michał’s brother."
+  },
+  {
+   "id": "towia-epsztajn",
+   "name": "Towia Epsztajn",
+   "dates": "Born about 1856",
+   "relation": "Michał’s brother",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland, Stryków registers (index)"
+   ],
+   "note": "Michał’s brother. Later in Łęczyca."
+  },
+  {
+   "id": "faywie-epsztajn",
+   "name": "Faywie Epsztajn",
+   "dates": "Born 1857, Stryków",
+   "relation": "Michał’s brother",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków births 1857 (index)"
+   ],
+   "note": "Michał’s brother."
+  },
+  {
+   "id": "estera-malka-epsztajn",
+   "name": "Estera Malka Epsztajn",
+   "dates": "Died 1860, Stryków",
+   "relation": "Michał’s sister",
+   "parents": [
+    "sender-wolf-epsztajn",
+    "szajndla-pomeranc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Stryków deaths 1860 (index)"
+   ],
+   "note": "Michał’s sister."
+  },
+  {
+   "id": "abram-fabian",
+   "name": "Abram Fabian",
+   "dates": "Born 22 August 1860, Mława",
+   "relation": "Icek’s brother",
+   "parents": [
+    "feiwich-fajbus-fabian",
+    "perel-perla-rosen"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława births 1860, no. 58"
+   ],
+   "note": "Icek’s elder brother, named after Perla’s father."
+  },
+  {
+   "id": "beniamin-rosen",
+   "name": "Beniamin Rosen",
+   "dates": "Birth registered 1 August 1824, Mława",
+   "relation": "Perel’s brother",
+   "parents": [
+    "abraham-jozef-rosen",
+    "rejla-szwarc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława births 1824, no. 117"
+   ],
+   "note": "Perla’s brother."
+  },
+  {
+   "id": "rojza-laja-rosen",
+   "name": "Rojza Laja Rosen",
+   "dates": "15 July 1829 – 4 November 1858, Mława",
+   "relation": "Perel’s sister",
+   "parents": [
+    "abraham-jozef-rosen",
+    "rejla-szwarc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława births 1829, no. 27",
+    "Mława deaths 1858, no. 34"
+   ],
+   "note": "Perla’s elder sister, and Fajbuś’s first wife. She left two children."
+  },
+  {
+   "id": "estera-rosen",
+   "name": "Estera Rosen",
+   "dates": "Born about 1833, Mława",
+   "relation": "Perel’s sister",
+   "parents": [
+    "abraham-jozef-rosen",
+    "rejla-szwarc"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1840, no. 3",
+    "Mława marriages 1852, no. 7 (index)"
+   ],
+   "note": "Perla’s sister. She married Josef Icek Kant in 1852."
+  },
+  {
+   "id": "hawa-bajlowicz",
+   "name": "Hawa Bajłowicz",
+   "dates": "A child in 1864, Mława",
+   "relation": "Sura’s sister",
+   "parents": [
+    "abram-mosiek-bajlowicz",
+    "szyfra-asz"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "Named in Abram Mosiek’s death record as one of his five young children."
+  },
+  {
+   "id": "szyja-bajlowicz",
+   "name": "Szyja Bajłowicz",
+   "dates": "A child in 1864, Mława",
+   "relation": "Sura’s brother",
+   "parents": [
+    "abram-mosiek-bajlowicz",
+    "szyfra-asz"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "Named in Abram Mosiek’s death record as one of his five young children."
+  },
+  {
+   "id": "icka-bajlowicz",
+   "name": "Icka Bajłowicz",
+   "dates": "A child in 1864, Mława",
+   "relation": "Sura’s brother or sister",
+   "parents": [
+    "abram-mosiek-bajlowicz",
+    "szyfra-asz"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "Named in Abram Mosiek’s death record as one of his five young children."
+  },
+  {
+   "id": "pessa-raszka-bajlowicz",
+   "name": "Pessa Raszka Bajłowicz",
+   "dates": "A child in 1864, Mława",
+   "relation": "Sura’s sister",
+   "parents": [
+    "abram-mosiek-bajlowicz",
+    "szyfra-asz"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Mława deaths 1864, no. 56"
+   ],
+   "note": "Named in Abram Mosiek’s death record as one of his five young children."
+  },
+  {
+   "id": "abraham-wurcel",
+   "name": "Abraham Wurcel",
+   "dates": "Born 1838, Piotrków",
+   "relation": "Berek’s brother",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Berek’s eldest brother."
+  },
+  {
+   "id": "izrael-szaja-wurcel",
+   "name": "Izrael Szaja Wurcel",
+   "dates": "Born 1840, Piotrków",
+   "relation": "Berek’s brother",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni",
+    "Piotrków births 1840, no. 102 (index)"
+   ],
+   "note": "Berek’s brother."
+  },
+  {
+   "id": "binem-wurcel",
+   "name": "Binem Wurcel",
+   "dates": "1844, Piotrków – 6 February 1920, Radomsko",
+   "relation": "Berek’s brother",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni",
+    "Radomsko Jewish cemetery list, ids 130950, 136454 and 132019 (cemetery.jewish.org.pl)",
+    "Piotrków births 1844, no. 73 (index)",
+    "Radomsko marriages 1863 (index)"
+   ],
+   "note": "Berek’s brother. In 1863 he married Ruchla Bugajska in Radomsko. His gravestone is recorded in the Jewish cemetery of Radomsko, row p10, no. 33: Simcha Binem, son of Moshe Meir. Ruchla, daughter of Meshulam Feivel Bugajski, very probably lies there too. She died on 15 October 1903."
+  },
+  {
+   "id": "bina-rojze-wurcel",
+   "name": "Bina Rojze Wurcel",
+   "dates": "Born 1847, Piotrków",
+   "relation": "Berek’s sister",
+   "parents": [
+    "moszek-majer-wurcel",
+    "chana-laja-flato"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni",
+    "Piotrków births 1847, no. 30 (index)"
+   ],
+   "note": "Berek’s sister."
+  },
+  {
+   "id": "ruchla-dwojra-wurcel-fenigsztejn",
+   "name": "Ruchla Dwojra Wurcel Fenigsztejn",
+   "dates": "1861 or 1863, Piotrków – 19 June 1940, Łódź ghetto",
+   "relation": "Berek’s sister",
+   "parents": [
+    "moszek-majer-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "US Holocaust Memorial Museum, names database, record 6284901",
+    "Family tree on Geni"
+   ],
+   "note": "Berek’s sister. A housewife, she died in the ghetto. Her death notice names her parents as Moszek and Chana Wurcel. The tree on Geni makes her the daughter of the second wife, Hawa, and the dates fit that better: Chana Laja died in 1853."
+  },
+  {
+   "id": "chaja-estera-wurcel",
+   "name": "Chaja Estera Wurcel",
+   "dates": "1872–1873",
+   "relation": "Binem’s daughter. Binem was Berek’s brother",
+   "parents": [
+    "binem-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Binem’s daughter. She died as a baby."
+  },
+  {
+   "id": "icyk-majer-wurcel",
+   "name": "Icyk Majer Wurcel",
+   "dates": "Born 1874",
+   "relation": "Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "binem-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Binem’s son."
+  },
+  {
+   "id": "mojsiej-wurcel",
+   "name": "Mojsiej Wurcel",
+   "dates": "About 1876, Radomsko – 1957, Brussels",
+   "relation": "Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "binem-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Barbara Urbas, USC Shoah Foundation interview 22035",
+    "Family tree on Geni",
+    "Radomsko births 1876, no. 110 (JRI-Poland index)",
+    "Auschwitz death register 32679/1942 (Yad Vashem)"
+   ],
+   "note": "Binem’s son, so a first cousin of Abram. He married Blima Przechocka and was the father of Hercel, Fajwel and Hanelah. The tree on Geni places him in Belgium and gives him four children. His granddaughter Bluma confirms Belgium: in 1957 he brought Hercel and Mariam there, and a photo shows him in Brussels that year. His birth is indexed in Radomsko in 1876, not 1874."
+  },
+  {
+   "id": "hercel-wurcel",
+   "name": "Hercel Wurcel",
+   "dates": "15 April 1899, Radomsko – June 1977, United States",
+   "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "mojsiej-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "US Social Security death index, June 1977",
+    "Włoszczowa municipal court, file 1694 (CRARG)",
+    "Barbara Urbas, USC Shoah Foundation interview 22035",
+    "’45 Aid Society, memorial quilt",
+    "Hasag Pelcery prisoners’ list (CRARG)"
+   ],
+   "note": "Fajwel’s brother and Dawid’s second cousin, a grain dealer. He hid his wife Mariam and their three children on farms, then bought them places in the Częstochowa arms camp. All five survived. In 1957 his father Mojsiej brought him and Mariam to Belgium, where he was mashgiach at a synagogue. Mariam died in Belgium. Hercel died in America, where Bluma lived. He also had a younger son, not named here."
+  },
+  {
+   "id": "bronia-wurcel-krzeszower",
+   "name": "Bronia Wurcel Krzeszower",
+   "dates": "25 December 1925, Radomsko – before October 2008",
+   "relation": "Hercel’s daughter. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "hercel-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Hasag Pelcery prisoners’ list (CRARG)",
+    "Barbara Urbas, USC Shoah Foundation interview 22035",
+    "Boston Globe, 18 October 2008"
+   ],
+   "note": "Hercel’s daughter, a seamstress in the Częstochowa camp. After the war she was in a camp for survivors near Munich, where Bluma joined her. She later lived in Belgium and died there."
+  },
+  {
+   "id": "bluma-barbara-wurcel-urbas",
+   "name": "Bluma (Barbara) Wurcel Urbas",
+   "dates": "2 May 1926, Radomsko – 17 October 2008",
+   "relation": "Hercel’s daughter. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "hercel-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "USC Shoah Foundation interview 22035",
+    "’45 Aid Society",
+    "Boston Globe, 18 October 2008",
+    "Yad Vashem 14499806"
+   ],
+   "note": "Hercel’s daughter, named after his mother Blima. Hidden on farms, then in the Częstochowa camp. Flown to England in August 1945 with “the Boys”. Married Binem Urbas at Föhrenwald and settled near Boston. She recorded her story in 1996."
+  },
+  {
+   "id": "hanelah-wurcel-zomberk",
+   "name": "Hanelah Wurcel Zomberk",
+   "dates": "Dates not known",
+   "relation": "Mojsiej’s daughter. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "mojsiej-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Barbara Urbas, USC Shoah Foundation interview 22035"
+   ],
+   "note": "Sister of Hercel and Fajwel. Known only from her niece Bluma’s interview. She may be the Chana Sura Wurcel born in Radomsko in 1896. That is a guess from the name."
+  },
+  {
+   "id": "natan-wurcel",
+   "name": "Natan Wurcel",
+   "dates": "Born 30 June 1902, Radomsko",
+   "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "mojsiej-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Radomsko identity cards 1935 and residents 1939 (CRARG)"
+   ],
+   "note": "A merchant, at Narutowicza 26 in Radomsko in 1939. Probably a brother of Hercel and Fajwel, named after Blima’s father, Nuta. That is a guess from the names."
+  },
+  {
+   "id": "binem-wurcel-1920",
+   "name": "Binem Wurcel",
+   "dates": "Born about 1920, Radomsko",
+   "relation": "Herszlik’s son. Herszlik was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "herszlik-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Radomsko residents 1939 (CRARG)"
+   ],
+   "note": "A painter, 19 in 1939, living with Herszlik at Reymonta 20. Very probably his son, named after old Binem, who died in February 1920."
+  },
+  {
+   "id": "fajwel-wurcel",
+   "name": "Fajwel Wurcel",
+   "dates": "20 January 1905, Radomsko – 25 September 1942, Auschwitz",
+   "relation": "Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "mojsiej-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Transport list V, no. 452 (Yad Vashem)",
+    "Auschwitz death register 32679/1942 (Yad Vashem)",
+    "Antwerp file 481#208392"
+   ],
+   "note": "A driver, and Dawid’s second cousin. He lived in Liège and then Antwerp with his wife Perla Tuchklaper, born in 1902. Both were deported on 25 August 1942 with their two children. That he is this Mojsiej’s son is almost certain: the register names his father Mozes."
+  },
+  {
+   "id": "berta-wurcel",
+   "name": "Berta Wurcel",
+   "dates": "21 May 1928, Liège – deported 25 August 1942, aged 14",
+   "relation": "Fajwel’s daughter. Fajwel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "fajwel-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Transport list V (Yad Vashem)",
+    "Antwerp file 481#208392"
+   ],
+   "note": "Fajwel and Perla’s daughter. Murdered with her parents and brother."
+  },
+  {
+   "id": "bernhard-wurcel",
+   "name": "Bernhard Wurcel",
+   "dates": "1931, Antwerp – deported 25 August 1942, aged 11",
+   "relation": "Fajwel’s son. Fajwel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "fajwel-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Transport list V (Yad Vashem)"
+   ],
+   "note": "A schoolboy, on the same transport as Fajwel, Perla and Berta. Very probably their son."
+  },
+  {
+   "id": "herszlik-wurcel",
+   "name": "Herszlik Wurcel",
+   "dates": "Born about 1881, Radomsko",
+   "relation": "Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "binem-wurcel"
+   ],
+   "married": [],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Family tree on Geni"
+   ],
+   "note": "Binem’s son. A merchant, still in Radomsko in 1939, at Reymonta 20."
+  },
+  {
+   "id": "szajndla-warszawski",
+   "name": "Szajndla Warszawski",
+   "dates": "Born 1897",
+   "relation": "Chana’s daughter. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index"
+   ],
+   "note": "Chana’s daughter."
+  },
+  {
+   "id": "avraham-noach-warszawski-waks",
+   "name": "Avraham Noach Warszawski (Waks)",
+   "dates": "1900 – 11 August 1942",
+   "relation": "Chana’s son. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index",
+    "Gravestone",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s son. His gravestone calls him Avraham Waks, “an activist and fighter for the workers”."
+  },
+  {
+   "id": "szprynca-warszawski",
+   "name": "Szprynca Warszawski",
+   "dates": "1901 – about 1942",
+   "relation": "Chana’s daughter. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s daughter."
+  },
+  {
+   "id": "joachim-jakow-warszawski",
+   "name": "Joachim Jakow Warszawski",
+   "dates": "10 January 1903, Sosnowiec – August 1942, Auschwitz",
+   "relation": "Chana’s son. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Page of testimony by his son, Yad Vashem, 2001",
+    "JRI-Poland index",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s son, an upholsterer in Paris and a volunteer in the French army. Arrested on 14 May 1941, held at Pithiviers, deported on convoy 4 on 25 June 1942."
+  },
+  {
+   "id": "josef-warszawski",
+   "name": "Josef Warszawski",
+   "dates": "11 December 1904, Sosnowiec – 22 April 1977, Campo Grande, Brazil",
+   "relation": "Chana’s son. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s son. He went to Brazil and died there."
+  },
+  {
+   "id": "rywka-warszawski-later-lasocki",
+   "name": "Rywka Warszawski, later Lasocki",
+   "dates": "1909, Sosnowiec – 12 October 1983, Israel",
+   "relation": "Chana’s daughter. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s daughter. She came to Israel."
+  },
+  {
+   "id": "sura-warszawski-later-korman",
+   "name": "Sura Warszawski, later Korman",
+   "dates": "1910 – about 1942",
+   "relation": "Chana’s daughter. Chana was Abram’s sister",
+   "parents": [
+    "chana-wurcel-1867"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "JRI-Poland index",
+    "Family tree on Geni"
+   ],
+   "note": "Chana’s daughter."
+  },
+  {
+   "id": "mirla-wurcel",
+   "name": "Mirla Wurcel",
+   "dates": "Born 15 September 1919, Łódź",
+   "relation": "Szlama’s daughter. Szlama was Abram’s brother",
+   "parents": [
+    "szlama-dawid-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Łódź births 1923",
+    "US Holocaust Memorial Museum, names database, record 2018787"
+   ],
+   "note": "Szlama Dawid’s daughter, named after her grandmother. Very probably the mother of little Hena. In the ghetto she brought up a younger sister too. Her fate is not known."
+  },
+  {
+   "id": "berek-gellade",
+   "name": "Berek Gellade",
+   "dates": "Born 1910, Łódź",
+   "relation": "Bina’s son. Bina was Abram’s sister",
+   "parents": [
+    "bina-wurcel"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "US Holocaust Memorial Museum, names database, record 8215634"
+   ],
+   "note": "Bina’s son. He survived, and registered in Warsaw on 4 August 1945. Before the war he lived on Ogrodowa Street."
+  },
+  {
+   "id": "a-baby-boy",
+   "name": "A baby boy",
+   "dates": "5 July – 5 September 1940, Łódź ghetto",
+   "relation": "Mordcha’s son. Mordcha was Szlama’s son. Szlama was Abram’s brother",
+   "parents": [
+    "mordcha-mordka-wurcel"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "US Holocaust Memorial Museum, names database, record 6287316"
+   ],
+   "note": "Son of Mordka Wurcel and Sara Bach. His mother died when he was four days old. The record gives him no name."
+  },
+  {
+   "id": "hena-wurcel",
+   "name": "Hena Wurcel",
+   "dates": "1939 – 24 February 1943, Łódź ghetto",
+   "relation": "Mirla’s daughter. Mirla was Szlama’s daughter. Szlama was Abram’s brother",
+   "parents": [
+    "mirla-wurcel"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Łódź cemetery register",
+    "US Holocaust Memorial Museum, names database, record 8613467"
+   ],
+   "note": "Very probably Mirla’s daughter, named after her grandmother Hena. They lived in the same flat."
+  },
+  {
+   "id": "philip-swaab-flup",
+   "name": "Philip Swaab, “Flup”",
+   "dates": "Amsterdam – 1997",
+   "relation": "Berta’s husband. Marcel’s brother-in-law and best friend",
+   "parents": [],
+   "married": [
+    "berta-tygel"
+   ],
+   "certainty": "From the family and earlier research",
+   "sources": [
+    "Swiss Federal Archives",
+    "A family memoir in French",
+    "Kazerne Dossin, Swaab-Tygel collection"
+   ],
+   "note": "Berta’s husband and Marcel’s best friend, a Dutchman from Amsterdam called “Flup”. He was the youngest of six. His family in Amsterdam was deported."
+  },
+  {
+   "id": "israel-yitzchak-tyberg",
+   "name": "Israel Yitzchak Tyberg",
+   "dates": "Died 2 May 1990, Montreal",
+   "relation": "Dina’s husband. Chawa’s brother-in-law, and Jenny’s uncle by marriage",
+   "parents": [],
+   "married": [
+    "dina-fabian"
+   ],
+   "certainty": "From records",
+   "sources": [
+    "FelixArchief, Antwerp, foreigners’ files 159518 and 174178",
+    "The Gazette, Montreal, death notice, May 1990",
+    "USC Shoah Foundation, interview 41884",
+    "Family memory, told in December 2026"
+   ],
+   "note": "Dina’s husband, an engraver. The police wrote his name Srul Icek or Sral Ysek, which is Israel Yitzchak in Yiddish. The family still remembers the name."
+  },
+  {
+   "id": "shmuel-salomon-fabian",
+   "name": "Shmuel (Salomon) Fabian",
+   "dates": "Born 1927, Antwerp; reached Switzerland in 1942 and Palestine in 1945",
+   "relation": "Chana’s son. Chana was Chawa’s sister",
+   "parents": [
+    "chana-lea-fabian"
+   ],
+   "married": [],
+   "certainty": "Probable, not proven",
+   "sources": [
+    "Swiss Federal Archives, file N06348",
+    "USC Shoah Foundation, interview 41884, index"
+   ],
+   "note": "Chana Lea’s son, and the only one of her children known to have lived. He got through to Switzerland, landed in Palestine on 11 September 1945, and later lived in Bnei Brak with his wife Yaffa. His cousin Zvi Tyberg names him and shows his photo from the 1960s. That Salomon and Shmuel are one person is as good as certain, but not written on any paper found so far. His own story is still missing."
+  },
+  {
+   "id": "dawid-wurcel",
+   "name": "Dawid Wurcel",
+   "dates": "Born 1930, Łódź",
+   "relation": "Szmil’s son. Szmil was Dawid’s brother",
+   "parents": [
+    "szmil-szmul-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "Marriage record, 1931 no. 908"
+   ],
+   "note": "Szmil and Tauba Ruchla’s son. Their marriage record of 1931 names him."
+  },
+  {
+   "id": "berek-wurzel",
+   "name": "Berek Wurzel",
+   "dates": "Born 1930, Radomsko",
+   "relation": "Hercel’s son. Hercel was Mojsiej’s son. Mojsiej was Binem’s son. Binem was Berek’s brother",
+   "parents": [
+    "hercel-wurcel"
+   ],
+   "married": [],
+   "certainty": "From records",
+   "sources": [
+    "USC Shoah Foundation, interview 22035, index",
+    "Boston Globe, 18 October 2008"
+   ],
+   "note": "Hercel and Mariam’s son, brother of Bronia and Bluma. He was living in Manchester in 2008, by his sister’s obituary."
+  }
+ ],
+ "records": [
+  [
+   1823,
+   "Malka Pomeranc dies, aged 73",
+   "Widow of Abraam",
+   "Stryków deaths, no. 14"
+  ],
+  [
+   1824,
+   "Zelig Tygel marries Ester Grauszepszel",
+   "Zelig is a son of Izrael and Chaja, and Dawid Majlech’s brother",
+   "Warsaw marriages, no. 85"
+  ],
+  [
+   1824,
+   "Beniamin Rosen’s birth is registered",
+   "1 August. Father Abraham, merchant, Market Square no. 30",
+   "Mława births, no. 117"
+  ],
+  [
+   1826,
+   "Majer Kolmajster is born",
+   "Son of Herszek (son of Majer) and Ruchla (daughter of Lewek). He lived three days",
+   "Warsaw births, no. 191"
+  ],
+  [
+   1829,
+   "Rojza Laja Rosen is born",
+   "15 July, to Abraham and Rejla",
+   "Mława births, no. 27"
+  ],
+  [
+   1834,
+   "Chaja Fastag dies, aged 64",
+   "12 June, in the Jewish hospital",
+   "Warsaw deaths, no. 126"
+  ],
+  [
+   1837,
+   "Izrael Grundman marries Szandla Chaja Grundman",
+   "Very probably Mirla’s parents",
+   "Końskie marriages, no. 1"
+  ],
+  [
+   1837,
+   "Dawid Tygel marries Eydla Kulmayster",
+   "1 January. Both aged 20",
+   "Warsaw marriages, no. 165"
+  ],
+  [
+   1837,
+   "Sender Epsztajn marries Szajndla Pomeranc",
+   "Aged 20 and 18",
+   "Stryków marriages, no. 13"
+  ],
+  [
+   1837,
+   "Liba Epsztajn dies",
+   "Wife of Hersz",
+   "Stryków deaths, no. 18"
+  ],
+  [
+   1839,
+   "Pinkus Tygel is born",
+   "6 February, to Dawid and Ejdla",
+   "Warsaw births, no. 64"
+  ],
+  [
+   1840,
+   "Abraham Józef Rosen dies, aged 50",
+   "28 February. Son of Józef and Fajga. Children Beniamin, Rojza Laja, Estera and Perla",
+   "Mława deaths, no. 3"
+  ],
+  [
+   1842,
+   "Szejwa Fastag’s birth is registered",
+   "The record gives 12 April 1838",
+   "Warsaw births, no. 123"
+  ],
+  [
+   1845,
+   "Hersz Epsztajn dies, aged 75",
+   "Children: Jta Laia, Sender, Blima, Abram Icek",
+   "Stryków deaths, no. 31"
+  ],
+  [
+   1845,
+   "Abram Mosiek Bajłowicz marries Szyfra Asz",
+   "31 December. Aged 21 and 20",
+   "Mława marriages, no. 13"
+  ],
+  [
+   1847,
+   "Izrael Tygel’s death is registered",
+   "Son of Pinkus, husband of Chaja. He died 19 April 1846",
+   "Warsaw deaths, no. 331"
+  ],
+  [
+   1848,
+   "Izrael Ber Wurcel is born",
+   "",
+   "Piotrków births, no. 79"
+  ],
+  [
+   1849,
+   "Fajbuś Fabian marries Rojza Laja Rosen",
+   "22 February. Written “Tobien”, signed Fabian",
+   "Mława marriages, no. 8"
+  ],
+  [
+   1853,
+   "Chana Laja Wurcel dies",
+   "Berek’s mother. The register’s index says Hana",
+   "Piotrków deaths, no. 3"
+  ],
+  [
+   1853,
+   "Moszek Majer Wurcel marries Hawa Wainbaum",
+   "",
+   "Piotrków marriages, no. 30"
+  ],
+  [
+   1854,
+   "Chaja Tygel dies, aged 70",
+   "Daughter of Herszek and Bajla. Sons Zelik and Dawid",
+   "Warsaw deaths, no. 96"
+  ],
+  [
+   1854,
+   "Michał Epsztajn is born",
+   "Father Sender, tailor. Mother Szajndla Pomeranc",
+   "Stryków births, no. 8"
+  ],
+  [
+   1855,
+   "Faywie Pomeranc dies, aged 70",
+   "",
+   "Stryków deaths, no. 40"
+  ],
+  [
+   1854,
+   "Herszek Kolmajster dies",
+   "24 November. A brickmaker. His son Abram Icek had died in January",
+   "Warsaw deaths, nos. 20 and 679"
+  ],
+  [
+   1855,
+   "Estera Etla Fastag dies, aged 56",
+   "Daughter of Wolf and Hena",
+   "Warsaw deaths, no. 120"
+  ],
+  [
+   1858,
+   "Rojza Laja Fabian dies, aged about 30",
+   "4 November. Leaves Fajbuś and two children",
+   "Mława deaths, no. 34"
+  ],
+  [
+   1859,
+   "Fajbuś Fabian marries Perla Rosen",
+   "6 January. She was Rojza Laja’s sister",
+   "Mława marriages, no. 2"
+  ],
+  [
+   1860,
+   "Abram Fabian is born",
+   "22 August, to Fajbuś, teacher, and Perla",
+   "Mława births, no. 58"
+  ],
+  [
+   1862,
+   "Udla Fajga Pomeranc dies, aged 70",
+   "",
+   "Stryków deaths, no. 25"
+  ],
+  [
+   1862,
+   "Chiel Hersz Tygel’s birth is registered",
+   "Born 24 November 1861 to Pinkus and Szejwa Fastag",
+   "Warsaw births, no. 184"
+  ],
+  [
+   1862,
+   "Pinkus Tygel marries Szejwa Fastag",
+   "24 March. Aged 23 and 22",
+   "Warsaw marriages, no. 44"
+  ],
+  [
+   1864,
+   "Abram Mosiek Bajłowicz dies, aged 38",
+   "26 October. Teacher of children, father of five",
+   "Mława deaths, no. 56"
+  ],
+  [
+   1866,
+   "Szmul Wielkobroda marries Sura Bajla Bajłowicz",
+   "Ruchla’s parents",
+   "Mława marriages, no. 14"
+  ],
+  [
+   1868,
+   "Abram Warcel is born in Końskie",
+   "Son of Berek and Mirla Grundman",
+   "Końskie births, no. 94"
+  ],
+  [
+   1871,
+   "Złata Wurcel marries Moszek Abramowicz",
+   "Probably Berek’s sister. Later Zofja and Maurycy",
+   "Piotrków marriages, no. 60"
+  ],
+  [
+   1882,
+   "Chiel Hersz Tygel marries Chaia Sura Futerson",
+   "The record itself is lost. Only the index entry survives",
+   "Warsaw marriages, no. 192"
+  ],
+  [
+   1883,
+   "Lewek (Leybish) Tygel is born",
+   "13 May, to Chil Hersz and Chaja Sara Fatersohn",
+   "Antwerp foreigners’ file 124946"
+  ],
+  [
+   1887,
+   "Icchok Mordchaj Tygel is born",
+   "1 May (13 May in the modern calendar)",
+   "Warsaw births, no. 407"
+  ],
+  [
+   1889,
+   "Icek Fabian marries Ruchla Wielkobroda",
+   "In Mława",
+   "Antwerp foreigners’ file 159518"
+  ],
+  [
+   1895,
+   "Chana Wurcel marries Izrael Warszawski",
+   "17 September, six in the evening. Chana is Abram’s sister. He is called a barber or merchant in Sosnowiec",
+   "Łódź marriages, no. 432"
+  ],
+  [
+   1896,
+   "Chaskel-Wolf Tygel is born",
+   "17 March, to Chil Gersz and Chaia Sura Faterzon",
+   "Warsaw births, no. 382"
+  ],
+  [
+   1906,
+   "Moszek Majer Wurcel marries Chaja Mirla Wajsfisz",
+   "Son of Izrael Ber and Mirla Grundman. A weaver, he died 5 March 1918, four months after his wife",
+   "Łódź marriages, no. 337"
+  ],
+  [
+   1907,
+   "Szejwa Tygel, born Fastag, dies",
+   "16 January. “The midwife” on her stone",
+   "Gravestone, Okopowa, Warsaw"
+  ],
+  [
+   1908,
+   "Pinkus Tygel dies, aged 69",
+   "4 August",
+   "Gravestone, Okopowa, Warsaw"
+  ],
+  [
+   1908,
+   "Izrael Ber Wurcel dies, aged 60",
+   "30 October",
+   "Łódź deaths, no. 1584, and cemetery register"
+  ],
+  [
+   1916,
+   "The Wurzel household in Łódź",
+   "Abram, Udel, Izak, Dawid, Sara, Szmil and Hanna. Cards from 1916 to 1921",
+   "Łódź registration cards"
+  ],
+  [
+   1916,
+   "The Epstein household in Łódź",
+   "Michał, Ruchel, Rachel, Cypra and Ryfka. Cards from 1916 to 1921",
+   "Łódź registration cards"
+  ],
+  [
+   1917,
+   "Mirla Wurcel, born Grundman, dies, aged 67",
+   "4 May. Born in Końskie, daughter of Srul and Chaja. Widow of Izrael Ber",
+   "Łódź deaths, no. 1709"
+  ],
+  [
+   1920,
+   "Leah Shimoni is born, in 1919 or 1920",
+   "Gabès. Daughter of Haim and Shalbia",
+   "Family memory"
+  ],
+  [
+   1921,
+   "Dawid Warcel marries Rywka Szajndla Epsztajn",
+   "25 February, registered 22 August. Parents Abram and Udel Rypsztajn; Michał and Ruchla Brana Urbach. They recognise Rosa",
+   "Łódź marriages, no. 737"
+  ],
+  [
+   1927,
+   "Sara Wurcel marries Elja Fajwel Berliński",
+   "18 February. Daughter of Abram and Udel",
+   "Łódź marriages, no. 333"
+  ],
+  [
+   1924,
+   "Avrom is seen at a meeting on the life of Lenin",
+   "1 February, El Bardo hall, Antwerp",
+   "La Voix du Peuple, 29 January 1924, p. 4; Antwerp police file"
+  ],
+  [
+   1928,
+   "Warsaw welcomes Avrom’s new weekly",
+   "20 July. “The first two issues make a very good impression”",
+   "Literarishe Bleter no. 29, p. 574"
+  ],
+  [
+   1928,
+   "No. 16 of Avrom’s paper",
+   "12 October, a week before his death. A copy survives in Brussels",
+   "Jewish Museum of Belgium, inv. 01520"
+  ],
+  [
+   1928,
+   "Warsaw reads that Avrom Tygel has died",
+   "9 November. Four lines in the leading Yiddish literary weekly",
+   "Literarishe Bleter no. 45, p. 894"
+  ],
+  [
+   1931,
+   "Szmul Wurcel’s marriage to Tauba Ruchla Berkowicz is registered",
+   "They married on 26 October 1930. Son of Abram and Udel Rypsztajn",
+   "Łódź marriages, no. 908"
+  ],
+  [
+   1936,
+   "Chana Wurcel marries Arja Dobrzyński",
+   "5 October. Daughter of Abram and Udel",
+   "Łódź marriages, no. 895"
+  ],
+  [
+   1936,
+   "Zelig’s federation brings Maccabi Tel Aviv to Yankee Stadium",
+   "27 September to 8 November, to raise money for the Jews of Poland",
+   "The Detroit Jewish Chronicle, 4 September 1936; Center for Israel Education"
+  ],
+  [
+   1937,
+   "Zelig speaks at a world conference in Antwerp",
+   "22 August, at the Harmonie hall. He heads the American delegation. His photo is in the paper the next day",
+   "Het Laatste Nieuws, 23 August 1937, p. 10; The Detroit Jewish Chronicle, 3 and 24 September 1937"
+  ],
+  [
+   1937,
+   "Abram Wurcel dies, aged 68",
+   "27 March. Son of Berek and Mirla. Leaves his widow Udel",
+   "Łódź deaths, no. 694"
+  ],
+  [
+   1932,
+   "Rywka Szajndla Epsztajn dies, aged 39",
+   "4 June. Market trader, hit by a hire car on the Frankrijklei. Buried at Schoonselhof",
+   "Antwerp causes of death, no. 1887; De Schelde, 6 June 1932, p. 2"
+  ],
+  [
+   1932,
+   "Szmil, very probably, falls through a glass dome in the Lentestraat",
+   "20 June. Fined 175 francs in December",
+   "Gazet van Antwerpen, 3 December 1932, p. 5"
+  ],
+  [
+   1934,
+   "Dawid Wurcel dies, aged 44",
+   "8 October. Trader, widower, born in Sulmierzyce. Tuberculosis",
+   "Antwerp causes of death, no. 2834"
+  ],
+  [
+   1934,
+   "Ruchla Fabian, born Wielkobroda, dies, aged 65",
+   "29 May, in Antwerp",
+   "Antwerp foreigners’ file 159518; La Métropole, 31 May 1934, p. 3"
+  ],
+  [
+   1939,
+   "Berta Tygel, 16, declares that she chooses Belgian nationality",
+   "The prosecutor’s notice appears on 18 January",
+   "Het Handelsblad, 18 January 1939, p. 8"
+  ],
+  [
+   1939,
+   "Zelig’s federation buys a village near Haifa for 500 families from Poland",
+   "Announced in July. The war begins seven weeks later",
+   "The Detroit Jewish Chronicle, 30 June 1939; JTA, 17 July 1939"
+  ],
+  [
+   1939,
+   "“F. Swaab”, very probably Philip, comes second in the JASK wrestling championship",
+   "20 December, featherweight, at 17",
+   "De Volksgazet, 23 December 1939, p. 5"
+  ],
+  [
+   1939,
+   "Sigismund Tygel, Leybish’s son, reaches Brazil",
+   "Aged 17. His sister Gisella’s family left Antwerp the same year",
+   "Belgian Club Brazil; interviews with Henri Slezynger"
+  ],
+  [
+   1940,
+   "Ruchla Dwojra Fenigsztejn, born Wurcel, dies in the Łódź ghetto",
+   "19 June. Sister of Berek",
+   "US Holocaust Memorial Museum, 6284901"
+  ],
+  [
+   1940,
+   "Sara Bach, wife of Mordka Wurcel, dies in the Łódź ghetto",
+   "9 July, four days after giving birth. The baby dies on 5 September",
+   "US Holocaust Memorial Museum, 6285408 and 6287316"
+  ],
+  [
+   1940,
+   "Szlama Dawid Wurcel dies, aged 57",
+   "13 October. Son of Ber Izrael",
+   "Łódź cemetery register"
+  ],
+  [
+   1944,
+   "Zelig writes to Roosevelt’s War Refugee Board",
+   "10 March: “Hitler will kill all the Jews in Europe before the war is over”",
+   "Franklin D. Roosevelt Library"
+  ],
+  [
+   1944,
+   "Lejb Sender Epsztajn, watchmaker, last date in the Łódź ghetto list",
+   "31 July. Rywka’s brother",
+   "US Holocaust Memorial Museum, 1833160"
+  ],
+  [
+   1944,
+   "Josek Warmund, musician, reaches Dachau from Auschwitz",
+   "1 September. Lejb Sender’s brother-in-law",
+   "US Holocaust Memorial Museum, 2741693"
+  ],
+  [
+   1941,
+   "Mojsze Majer Wurcel dies, aged 19",
+   "13 May. Son of Szlama Dawid",
+   "Łódź cemetery register"
+  ],
+  [
+   1942,
+   "Fajwel Wurcel, his wife and their children are deported",
+   "25 August, Transport V. Dawid’s second cousin, with Perla, Berta, 14, and Bernhard, 11",
+   "Transport list V, Yad Vashem; Auschwitz death register"
+  ],
+  [
+   1942,
+   "Chana Warszawski, born Wurcel, is deported from Paris",
+   "6 November, convoy 42 to Auschwitz. Her son Joachim went on convoy 4 on 25 June",
+   "Pages of testimony, Yad Vashem"
+  ],
+  [
+   1942,
+   "Three of Chana Lea’s children are deported",
+   "29 August, Transport VI. Josek Chaim, 22, Dwojra, 20, and Perla, 17 or 19, nos. 667 to 669",
+   "Transport list VI, Yad Vashem and Kazerne Dossin"
+  ],
+  [
+   1942,
+   "Zyfa Fabians is deported from Drancy to Auschwitz",
+   "2 September, convoy 27. Born 21 December 1909, arrested in Lyon. Very probably aunt Sophie",
+   "AJPN, arrests in Lyon"
+  ],
+  [
+   1942,
+   "Léon Fabian, 13, is listed for deportation",
+   "8 September, alone. Transport VIII. Son of Chana Lea",
+   "Transport list VIII, no. 397, Yad Vashem"
+  ],
+  [
+   1942,
+   "Chawa, Benny, Rosa, Jenny and Micky cross into Switzerland",
+   "26 September, near Saint-Julien. Stopped at Carouge",
+   "Swiss Federal Archives, E4264#1985/196#6642* (file N05075)"
+  ],
+  [
+   1942,
+   "Marcel and Baruch Warcel enter Switzerland as “Van Praag”",
+   "22 or 23 September, on false Dutch papers",
+   "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
+  ],
+  [
+   1942,
+   "Joseph Fabian, 15, is listed for deportation",
+   "25 September, alone. Transport XI",
+   "Transport list XI, no. 2550, Kazerne Dossin"
+  ],
+  [
+   1942,
+   "Icek and Rela Fabian are deported",
+   "Listed together on 2 October for Transport XII, nos. 685 and 686. Icek was about 73, Rela about 38",
+   "Transport list XII, Kazerne Dossin; FelixArchief, Holocaust victims 2816 and 2820"
+  ],
+  [
+   1942,
+   "Chana Lea Fabian and Bella, 11, are deported",
+   "31 October, Transport XVII, nos. 707 and 708",
+   "Transport list XVII, Yad Vashem and Kazerne Dossin"
+  ],
+  [
+   1942,
+   "Rosa writes to the Swiss police from the maternity ward",
+   "29 October. She asks to be reunited with Benny and Micky",
+   "Swiss Federal Archives, N05075"
+  ],
+  [
+   1944,
+   "A Basel lawyer gives Meir Warcel his name back",
+   "22 and 23 September. Until then the Swiss had him as Marcel van Praag",
+   "Swiss Federal Archives, N05294"
+  ],
+  [
+   1944,
+   "Zelik Tygel’s family is deported from Toulouse",
+   "Zelik, his wife Gitla, his daughter Blanche and her baby Michèle are killed at Auschwitz on 5 July. His son-in-law Jankiel Lipszyc was shot on 2 June",
+   "AJPN; US Holocaust Memorial Museum"
+  ],
+  [
+   1945,
+   "Léon arrives in Mauthausen from Auschwitz",
+   "25 January, no. 118710, aged 16",
+   "Arolsen Archives, 1280365; Mauthausen arrivals list of 25 January 1945"
+  ],
+  [
+   1945,
+   "Baruch applies for papers to go to Palestine",
+   "From the Youth Aliyah home in Bex",
+   "Swiss Federal Archives, N05294"
+  ],
+  [
+   1945,
+   "Bluma Wurcel and her brother are flown to England",
+   "14 August, from Prague, with the first group of “the Boys”. Hercel’s children, from the Częstochowa camp",
+   "’45 Aid Society"
+  ],
+  [
+   1945,
+   "Chana Lea’s son lands in Palestine",
+   "11 September, aged 18, on the ship Lima",
+   "Arolsen Archives, document 78777511, no. 61"
+  ],
+  [
+   1947,
+   "Marcel Warcel marries Jenny (Eugenie) Tygel",
+   "In Antwerp, between 17 and 21 June",
+   "Het Handelsblad, 24 June 1947, p. 6"
+  ],
+  [
+   1949,
+   "The Swiss cancel the notice against Meir Warcel",
+   "16 February",
+   "Swiss Federal Archives, N05294"
+  ],
+  [
+   1957,
+   "Hercel and Mariam Wurcel move to Belgium",
+   "His father Mojsiej brings them and finds Hercel a post as mashgiach",
+   "Barbara Urbas, USC Shoah Foundation interview 22035"
+  ],
+  [
+   1958,
+   "Moshe and Leah get a passport for the family",
+   "Spring or summer, with six children. The youngest was born in March",
+   "Family’s Tunisian passport"
+  ],
+  [
+   1977,
+   "Hercel Wurcel dies in America",
+   "June, aged 78. The brother who survived",
+   "US Social Security death index"
+  ],
+  [
+   1979,
+   "Moshe Hogeg dies",
+   "4 May. Born 1902, son of Nisa and Yaakov",
+   "Gravestone, Be’er Sheva"
+  ],
+  [
+   2008,
+   "Bluma Wurcel Urbas dies near Boston",
+   "17 October, aged 82. Hercel’s daughter",
+   "Boston Globe, 18 October 2008"
+  ],
+  [
+   2011,
+   "Leah Hogeg, born Shimoni, dies",
+   "2 May. Daughter of Shalbia",
+   "Gravestone, Be’er Sheva"
+  ],
+  [
+   1990,
+   "Israel Tyberg, Dina Fabian’s husband, dies in Montreal",
+   "2 May. Survived by Dinah, sons Zvi and Tuvia; their brother Samuel had died earlier",
+   "The Gazette, Montreal, death notice"
+  ]
+ ]
+}

@@ -1,0 +1,3136 @@
+﻿0 HEAD
+1 SOUR WARCELFAMILY
+2 NAME The Warcel family
+2 CORP https://family.meirwarcel.com
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SUBM @U1@
+0 @U1@ SUBM
+1 NAME Meir Warcel
+0 @me@ INDI
+1 NAME Meir /Warcel/
+1 SEX M
+1 WWW https://family.meirwarcel.com/people/meir-warcel
+1 FAMC @F1@
+0 @andre@ INDI
+1 NAME André /Warcel/
+1 SEX M
+1 NOTE Joins the Wurcel and Tygel lines.
+1 WWW https://family.meirwarcel.com/people/andre-warcel
+1 FAMS @F1@
+1 FAMC @F2@
+0 @osnat@ INDI
+1 NAME Osnat /Hogeg/
+1 SEX F
+1 NOTE The name is also spelled Chogeg.
+1 WWW https://family.meirwarcel.com/people/osnat-hogeg
+1 FAMS @F1@
+1 FAMC @F3@
+0 @moshe@ INDI
+1 NAME Moshe /Hogeg/
+1 SEX M
+1 NOTE 1902–1979
+1 NOTE Your grandfather. His stone, spelled חגג, reads “son of Nisa and Yaakov”. He died on 4 May 1979 and is buried in the old cemetery of Be’er Sheva. In French records the name is Hagège. He had a shop in
+2 CONC  the market of Gabès, and a house nearby. His 1958 passport says he was 1.72 m tall, with brown eyes and greying hair. He was first married to Leah’s sister. His brothers were Lahder and Shaul.
+1 NOTE Source: Gravestone, Be’er Sheva old cemetery, block י, plot 32, row 18, no. 16
+1 WWW https://family.meirwarcel.com/people/moshe-hogeg
+1 FAMS @F3@
+1 FAMC @F4@
+1 FAMS @F58@
+0 @yaakov@ INDI
+1 NAME Yaakov /Hagège/
+1 SEX M
+1 NOTE יעקב חג׳ג׳. Named by your mother, and on his son Moshe’s gravestone.
+1 NOTE Source: Gravestone of Moshe Hogeg, Be’er Sheva, 1979
+1 WWW https://family.meirwarcel.com/people/yaakov-hagege
+1 FAMS @F4@
+0 @nisa@ INDI
+1 NAME Nisa /Hagège/
+1 SEX F
+1 NOTE Also called Nitza. Her son Moshe’s gravestone spells her name ניסה. Her maiden name is not known yet.
+1 NOTE Source: Gravestone of Moshe Hogeg, Be’er Sheva, 1979
+1 WWW https://family.meirwarcel.com/people/nisa-hagege
+1 FAMS @F4@
+0 @haim@ INDI
+1 NAME Haim /Shimoni/
+1 SEX M
+1 NOTE חיים שמעוני. Named by your mother. His son Raphael’s gravestone calls him Hai, a short form of Haim. In French records, look for Haïm or Haï Chemouni.
+1 WWW https://family.meirwarcel.com/people/haim-shimoni
+1 FAMS @F5@
+0 @shalbia@ INDI
+1 NAME Shalbia /Shimoni/
+1 SEX F
+1 NOTE Named by your mother, and on her daughter Leah’s gravestone, spelled שלביה. In French records the name appears as Chelbia or Chalbia. Her maiden name is not known yet.
+1 WWW https://family.meirwarcel.com/people/shalbia-shimoni
+1 FAMS @F5@
+0 @leah@ INDI
+1 NAME Leah /Shimoni/
+1 SEX F
+1 DEAT
+2 DATE 2011
+1 NOTE 1919 or 1920 – 2011
+1 NOTE Your grandmother, from a Gabès family in southern Tunisia. In her Tunisian passport she is Chemouni Lihan. Her stone reads “our dear mother and grandmother, daughter of Shalbia”. It gives no birth yea
+2 CONC r. The family says 1919 or 1920. She died on 2 May 2011 and lies beside Moshe.
+1 NOTE Source: Gravestone, Be’er Sheva old cemetery, block י, plot 32, row 18, no. 17
+1 WWW https://family.meirwarcel.com/people/leah-shimoni
+1 FAMS @F3@
+1 FAMC @F5@
+0 @meirw@ INDI
+1 NAME Marcel /Warcel/
+1 SEX M
+1 BIRT
+2 DATE 10 FEB 1922
+2 PLAC Łódź
+1 NOTE Born 10 February 1922, Łódź
+1 NOTE Your grandfather. Another file gives his birthday as 10 December. Called Marcel or Maurice. An orphan at 12, with Rosa, Machla (Micky) and Baruch. He reached Switzerland in September 1942 with Baruch,
+2 CONC  on false Dutch papers in the name Van Praag, walked out of the Hedingen labour camp in March 1945 and, the family says, went back several times to bring others out. He married Jenny in Antwerp betwee
+2 CONC n 17 and 21 June 1947. The Swiss notice against him was cancelled in February 1949. Rosa married Beni Fabian, brother of Eugenie’s mother.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 245655 (with photo)
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 206665
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#7079* (file N05294)
+1 WWW https://family.meirwarcel.com/people/marcel-meir-warcel
+1 FAMS @F2@
+1 FAMC @F6@
+0 @eug@ INDI
+1 NAME Jenny /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 10 SEP 1925
+2 PLAC Borgerhout
+1 NOTE Born 10 September 1925, Borgerhout
+1 NOTE Your grandmother, called Gittel or Jenny. She married Marcel Warcel in Antwerp between 17 and 21 June 1947. Her sister Berta was born in Borgerhout on 16 July 1922. She was one of the nine who escaped
+2 CONC  to Switzerland in 1942. Eugenie is buried at Putte.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 267810
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 245655 (with photo)
+1 WWW https://family.meirwarcel.com/people/jenny-eugenie-tygel
+1 FAMS @F2@
+1 FAMC @F7@
+0 @dawid@ INDI
+1 NAME Dawid /Warcel/
+1 SEX M
+1 NOTE Born 1890 or about 1893, Sulmierzyce; died 8 October 1934
+1 NOTE Trader. Son of Abram and Udel, by his own marriage record. He married Rywka in Łódź on 25 February 1921, when Rosa was one. The clerk wrote Warcel, and he signed Wurcel. He was 27 then, which points t
+2 CONC o about 1893. Antwerp has 17 June 1890. He died there of tuberculosis two years after Rywka, a trader at Baron Joostensstraat 1.
+1 NOTE Source: Łódź marriages 1921, no. 737
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 206665 (with photo)
+1 NOTE Source: Antwerp causes of death 1934, no. 2834
+1 NOTE Source: Het Handelsblad, 11 October 1934, p. 6
+1 NOTE Source: Łódź registration cards, 1916–1921
+1 WWW https://family.meirwarcel.com/people/dawid-warcel
+1 FAMS @F6@
+1 FAMC @F8@
+0 @abram@ INDI
+1 NAME Abram Yom Tov /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 2 AUG 1868
+2 PLAC Końskie
+1 DEAT
+2 DATE 27 MAR 1937
+2 PLAC Łódź
+1 NOTE 2 August 1868, Końskie – 27 March 1937, Łódź
+1 NOTE Trader. Later records say he was born in Piotrków, where the family was registered, but his birth was entered in Końskie, as Abram Warcel. By 1897 the family was in Łódź. He died there at six in the m
+2 CONC orning, aged 68, leaving his widow Udel. He had outlived his son Dawid.
+1 NOTE Source: Końskie births 1868, no. 94 (index)
+1 NOTE Source: Łódź deaths 1937, no. 694
+1 NOTE Source: Łódź registration cards, 1916–1921: father Berek, trader
+1 WWW https://family.meirwarcel.com/people/abram-yom-tov-wurcel
+1 FAMS @F8@
+1 FAMC @F9@
+0 @udel@ INDI
+1 NAME Udel /Rypsztajn/
+1 SEX F
+1 BIRT
+2 DATE ABT 1869
+2 PLAC Piotrków
+1 NOTE Born about 1869, Piotrków; alive in 1937
+1 NOTE Also written Idela, and Ripstein. Named as mother in the marriage records of Dawid, Szmul, Sara and Chana. Widowed in 1937. Nothing later has been found.
+1 NOTE Source: Łódź marriages 1921, no. 737; 1931, no. 908; 1936, no. 895
+1 NOTE Source: Łódź registration cards, 1916–1921
+1 WWW https://family.meirwarcel.com/people/udel-rypsztajn
+1 FAMS @F8@
+0 @berek@ INDI
+1 NAME Berek Izrael /Wurcel/
+1 SEX M
+1 NOTE 1848–1908, Piotrków to Łódź
+1 NOTE Died in Łódź on 30 October 1908, aged 60. His grave is listed: section T, row 5, grave 114.
+1 NOTE Source: Piotrków births 1848, no. 79
+1 NOTE Source: Łódź deaths 1908, no. 1584
+1 NOTE Source: Łódź cemetery register
+1 WWW https://family.meirwarcel.com/people/berek-izrael-wurcel
+1 FAMS @F9@
+1 FAMC @F10@
+0 @mirla@ INDI
+1 NAME Mirla /Grundman/
+1 SEX F
+1 BIRT
+2 DATE ABT 1850
+2 PLAC Końskie
+1 DEAT
+2 DATE 4 MAY 1917
+2 PLAC Łódź
+1 NOTE About 1850, Końskie – 4 May 1917, Łódź
+1 NOTE Daughter of Srul and Chaja. She died at 67, a widow.
+1 NOTE Source: Łódź deaths 1917, no. 1709
+1 NOTE Source: Łódź marriages 1906, no. 337
+1 WWW https://family.meirwarcel.com/people/mirla-grundman
+1 FAMS @F9@
+1 FAMC @F11@
+0 @srulg@ INDI
+1 NAME Srul /Grundman/
+1 SEX M
+1 NOTE About 1815–1873, Końskie
+1 NOTE Father of Mirla. Named in her death record. He is very probably Izrael Grundman, who married Szandla Chaja Grundman in Końskie in 1837 and died there in 1873.
+1 NOTE Source: Łódź deaths 1917, no. 1709
+1 NOTE Source: Końskie marriages 1837, no. 1 (index)
+1 NOTE Source: Końskie deaths 1873, no. 185 (index)
+1 WWW https://family.meirwarcel.com/people/srul-izrael-grundman
+1 FAMS @F11@
+1 FAMC @F12@
+0 @chajag@ INDI
+1 NAME Chaja /Grundman/
+1 SEX F
+1 BIRT
+2 DATE ABT 1817
+2 PLAC Końskie
+1 NOTE Born about 1817, Końskie
+1 NOTE Mother of Mirla. Very probably Szandla Chaja, a Grundman by birth as well as by marriage.
+1 NOTE Source: Łódź deaths 1917, no. 1709
+1 NOTE Source: Końskie marriages 1837, no. 1 (index)
+1 WWW https://family.meirwarcel.com/people/chaja-szandla-chaja-grundman
+1 FAMS @F11@
+1 FAMC @F13@
+0 @hiler@ INDI
+1 NAME Hiler /Grundman/
+1 SEX M
+1 NOTE Died 1851, Końskie
+1 NOTE Father of Izrael. Probably the Hiler Grundman who died in Końskie in 1851.
+1 NOTE Source: Końskie deaths 1851, no. 38 (index)
+1 NOTE Source: Końskie marriages 1837, no. 1 (index)
+1 NOTE Source: Końskie deaths 1873, no. 185 (index)
+1 WWW https://family.meirwarcel.com/people/hiler-grundman
+1 FAMS @F12@
+0 @hanar@ INDI
+1 NAME Hana /Rozencwajg/
+1 SEX F
+1 NOTE Of Końskie
+1 NOTE Mother of Izrael. Her maiden name comes from his death record.
+1 NOTE Source: Końskie deaths 1873, no. 185 (index)
+1 WWW https://family.meirwarcel.com/people/hana-rozencwajg
+1 FAMS @F12@
+0 @lejzorg@ INDI
+1 NAME Lejzor /Grundman/
+1 SEX M
+1 NOTE About 1781–1830, Końskie
+1 NOTE Father of Szandla Chaja. He is very probably the Lejzor Grundman who died in Końskie in 1830, aged 49, son of Dawid and Laja.
+1 NOTE Source: Końskie deaths 1830, no. 11 (index)
+1 NOTE Source: Końskie marriages 1837, no. 1 (index)
+1 WWW https://family.meirwarcel.com/people/lejzor-grundman
+1 FAMS @F13@
+1 FAMC @F14@
+0 @hendlag@ INDI
+1 NAME Hendla /Grundman/
+1 SEX F
+1 NOTE About 1778–1826, Końskie
+1 NOTE Mother of Szandla Chaja. She is probably the Hindla Grundman who died in Końskie in 1826, aged 48, daughter of Lajb and Szandla. Her own daughter was called Szandla too.
+1 NOTE Source: Końskie deaths 1826, no. 2 (index)
+1 NOTE Source: Końskie marriages 1837, no. 1 (index)
+1 WWW https://family.meirwarcel.com/people/hendla-grundman
+1 FAMS @F13@
+1 FAMC @F15@
+0 @dawidg@ INDI
+1 NAME Dawid /Grundman/
+1 SEX M
+1 NOTE Born in the 1700s, Końskie
+1 NOTE Lejzor’s father. Named in Lejzor’s death record of 1830. The index is all that was seen, not the page.
+1 NOTE Source: Końskie deaths 1830, no. 11 (index)
+1 WWW https://family.meirwarcel.com/people/dawid-grundman
+1 FAMS @F14@
+0 @lajag@ INDI
+1 NAME Laja /Grundman/
+1 SEX F
+1 NOTE Born in the 1700s, Końskie
+1 NOTE Lejzor’s mother. Named in Lejzor’s death record of 1830.
+1 NOTE Source: Końskie deaths 1830, no. 11 (index)
+1 WWW https://family.meirwarcel.com/people/laja-grundman
+1 FAMS @F14@
+0 @lajbj@ INDI
+1 NAME Lajb /Judkowicz/
+1 SEX M
+1 NOTE Born in the 1700s, Końskie
+1 NOTE Hendla’s father, if the Hindla who died in 1826 is her. The name Judkowicz, “son of Judka”, points one generation further back.
+1 NOTE Source: Końskie deaths 1826, no. 2 (index)
+1 WWW https://family.meirwarcel.com/people/lajb-judkowicz
+1 FAMS @F15@
+0 @szandlaj@ INDI
+1 NAME Szandla /Judkowicz/
+1 SEX F
+1 NOTE Born in the 1700s, Końskie
+1 NOTE Hendla’s mother, if the Hindla who died in 1826 is her. Szandla Chaja, Mirla’s mother, was probably named after her.
+1 NOTE Source: Końskie deaths 1826, no. 2 (index)
+1 WWW https://family.meirwarcel.com/people/szandla-judkowicz
+1 FAMS @F15@
+0 @moszek@ INDI
+1 NAME Moszek Majer /Wurcel/
+1 SEX M
+1 NOTE Children born 1838 to 1863, Piotrków
+1 NOTE Married twice: to Chana Laja, who died in 1853, and then to Hawa Wainbaum. Two later boys in the family carry his name, one born in 1880 and one in about 1922.
+1 NOTE Source: Piotrków marriages 1853, no. 30
+1 WWW https://family.meirwarcel.com/people/moszek-majer-wurcel
+1 FAMS @F10@
+1 FAMS @F64@
+0 @chanal@ INDI
+1 NAME Chana Laja /Flato/
+1 SEX F
+1 NOTE Died 1853, Piotrków
+1 NOTE First wife of Moszek Majer and mother of Berek, by the family tree on Geni. A Hana Wurcel’s death stands third in the Piotrków register of 1853, and Moszek Majer remarried that same year. Berek named 
+2 CONC a daughter Chana. Her maiden name comes from the same tree.
+1 NOTE Source: Family tree on Geni
+1 NOTE Source: Piotrków deaths 1853, no. 3 (index)
+1 WWW https://family.meirwarcel.com/people/chana-laja-flato
+1 FAMS @F10@
+0 @rywka@ INDI
+1 NAME Rywka Szajndla /Epsztajn/
+1 SEX F
+1 BIRT
+2 DATE ABT 1893
+2 PLAC Łódź
+1 NOTE Born about 1893, Łódź; died 4 June 1932
+1 NOTE Market trader in Antwerp. A taxi hit her on the Frankrijklei as she was on her way to the market. She was 39 and buried at the Schoonselhof cemetery. Her second name repeats that of Szajndla Pomeranc,
+2 CONC  Michał’s mother.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 206665
+1 NOTE Source: Antwerp causes of death 1932, no. 1887
+1 NOTE Source: Gazet van Antwerpen, 6 and 8 June 1932
+1 NOTE Source: Het Handelsblad, 5 June 1932
+1 NOTE Source: De Schelde, 6 June 1932
+1 NOTE Source: Łódź registration cards, 1916–1921: Ryfka, in Michał Epstein’s household
+1 WWW https://family.meirwarcel.com/people/rywka-szajndla-epsztajn
+1 FAMS @F6@
+1 FAMC @F16@
+0 @michal@ INDI
+1 NAME Michał /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 7 AUG 1854
+2 PLAC Stryków
+1 NOTE Born 7 August 1854, Stryków
+1 NOTE Trader in Łódź. A Michał Epsztajn who died there on 22 November 1926, aged 71, is probably him. His son Lejb Sender was a watchmaker.
+1 NOTE Source: Stryków births 1854, no. 8
+1 NOTE Source: Łódź registration cards, 1916–1921
+1 WWW https://family.meirwarcel.com/people/michal-epsztajn
+1 FAMS @F16@
+1 FAMC @F17@
+0 @ruchel@ INDI
+1 NAME Ruchel /Urbach/
+1 SEX F
+1 BIRT
+2 DATE 19 DEC 1859
+2 PLAC Łódź, by the tree on Geni
+1 NOTE Born 19 December 1859, Łódź, by the tree on Geni
+1 NOTE Ruchla Brana in her daughter’s marriage record, which spells the family name Orbach. The birth year 1895 in the Łódź card index cannot be right.
+1 NOTE Source: Łódź marriages 1921, no. 737
+1 NOTE Source: Łódź registration cards, 1916–1921
+1 WWW https://family.meirwarcel.com/people/ruchel-urbach
+1 FAMS @F16@
+0 @sender@ INDI
+1 NAME Sender Wolf /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE ABT 1817
+2 PLAC Stryków
+1 NOTE Born about 1817, Stryków
+1 NOTE Tailor. Married Szajndla Pomeranc at 20.
+1 NOTE Source: Stryków marriages 1837, no. 13
+1 NOTE Source: Stryków births 1843, 1845, 1851, 1854
+1 WWW https://family.meirwarcel.com/people/sender-wolf-epsztajn
+1 FAMS @F17@
+1 FAMC @F18@
+0 @szajndla@ INDI
+1 NAME Szajndla /Pomeranc/
+1 SEX F
+1 BIRT
+2 DATE ABT 1819
+2 PLAC Stryków
+1 NOTE Born about 1819, Stryków
+1 NOTE Married at 18. Still alive in 1862, when her mother died.
+1 NOTE Source: Stryków marriages 1837, no. 13
+1 NOTE Source: Stryków deaths 1862, no. 25
+1 WWW https://family.meirwarcel.com/people/szajndla-pomeranc
+1 FAMS @F17@
+1 FAMC @F19@
+0 @hersz@ INDI
+1 NAME Hersz /Epsztajn/
+1 SEX M
+1 NOTE About 1770–1845, Stryków
+1 NOTE Tailor. Died aged 75, leaving four named children.
+1 NOTE Source: Stryków deaths 1845, no. 31
+1 WWW https://family.meirwarcel.com/people/hersz-epsztajn
+1 FAMS @F18@
+0 @liba@ INDI
+1 NAME Liba //
+1 SEX F
+1 NOTE Died 1837, Stryków
+1 NOTE Wife of Hersz. She died the year Sender married. Her maiden name was probably Wołek: a birth of 1824 gives it for the mother of her son Abram.
+1 NOTE Source: Stryków deaths 1837, no. 18
+1 WWW https://family.meirwarcel.com/people/liba
+1 FAMS @F18@
+0 @faywie@ INDI
+1 NAME Faywie /Pomeranc/
+1 SEX M
+1 NOTE About 1785–1855, Stryków
+1 NOTE Labourer.
+1 NOTE Source: Stryków deaths 1855, no. 40
+1 WWW https://family.meirwarcel.com/people/faywie-pomeranc
+1 FAMS @F19@
+1 FAMC @F20@
+0 @udla@ INDI
+1 NAME Udla Fajga //
+1 SEX F
+1 NOTE About 1792–1862, Stryków
+1 NOTE Died aged 70. Her record lists five living children.
+1 NOTE Source: Stryków deaths 1862, no. 25
+1 WWW https://family.meirwarcel.com/people/udla-fajga
+1 FAMS @F19@
+0 @abraamp@ INDI
+1 NAME Abraam /Pomeranc/
+1 SEX M
+1 NOTE Died before 1823
+1 NOTE Husband of Malka. No record names him as Faywie’s father, but Faywie called a son Abram.
+1 NOTE Source: Stryków deaths 1823, no. 14
+1 WWW https://family.meirwarcel.com/people/abraam-pomeranc
+1 FAMS @F20@
+0 @malkap@ INDI
+1 NAME Malka /Pomeranc/
+1 SEX F
+1 NOTE About 1750–1823, Stryków
+1 NOTE Died aged 73. Faywie later named a daughter Malka, which fits a mother who had died.
+1 NOTE Source: Stryków deaths 1823, no. 14
+1 WWW https://family.meirwarcel.com/people/malka-pomeranc
+1 FAMS @F20@
+0 @avrom@ INDI
+1 NAME Avrom Aron /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 8 DEC 1900
+1 DEAT
+2 DATE 19 OCT 1928
+1 NOTE 8 December 1900 – 19 October 1928
+1 NOTE Tili. Editor of Di Yidishe Tsaytung in Antwerp. Born in Warsaw, he arrived on 30 June 1920 and joined his brother Leon. He had worked in a munitions factory in Cologne during the First World War. Regi
+2 CONC stered as a diamond cutter. In 1924 and 1925 the police watched him for his politics. He died in Antwerp at 27, of chronic endocarditis, a disease of the heart lining.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 162293
+1 NOTE Source: Antwerp causes of death 1928, no. 3326
+1 NOTE Source: Leksikon fun der nayer yidisher literatur
+1 NOTE Source: Memorial issue, 26 October 1928
+1 WWW https://family.meirwarcel.com/people/avrom-aron-tygel
+1 FAMS @F7@
+1 FAMC @F21@
+0 @chawa@ INDI
+1 NAME Chawa Estera /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 5 JUL 1893
+2 PLAC Mława
+1 NOTE Born 5 July 1893, Mława
+1 NOTE Sister of Rela, Dina, Szyfra (Sophie), Beni and Chana Lea. A widow at 35, she escaped to Switzerland in 1942 with both daughters. Buried at Putte.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 152871
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 WWW https://family.meirwarcel.com/people/chawa-estera-fabian
+1 FAMS @F7@
+1 FAMC @F22@
+0 @icek@ INDI
+1 NAME Icek /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 1869
+2 PLAC Mława
+1 NOTE Born 1869, Mława; deported October 1942
+1 NOTE Restaurant keeper and poultry seller. He came to Antwerp on 24 October 1920 with Rela, Dina and Szyfra. The Antwerp court declared him dead as of 13 October 1942, “in an unknown place”.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518 (with photo)
+1 WWW https://family.meirwarcel.com/people/icek-fabian
+1 FAMS @F22@
+1 FAMC @F23@
+0 @ruchlaw@ INDI
+1 NAME Ruchla /Wielkobroda/
+1 SEX F
+1 BIRT
+2 DATE 1 AUG 1868
+2 PLAC Mława
+1 DEAT
+2 DATE 29 MAY 1934
+2 PLAC Antwerp
+1 NOTE 1 August 1868, Mława – 29 May 1934, Antwerp
+1 NOTE Mother of Chawa, Rela, Dina, Szyfra and Beni. She came to Antwerp from London in November 1919 with Beni, a year before Icek.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 WWW https://family.meirwarcel.com/people/ruchla-wielkobroda
+1 FAMS @F22@
+1 FAMC @F24@
+0 @feiwich@ INDI
+1 NAME Feiwich /Fabian/
+1 SEX M
+1 BIRT
+2 DATE ABT 1820
+2 PLAC Drobin
+1 NOTE Born about 1820, Drobin; dead by 1920
+1 NOTE Father of Icek. A teacher of children in Mława. He married Rojza Laja Rosen in 1849, and after her death her younger sister Perla, in 1859. The 1859 record makes him 36, the others put his birth at ab
+2 CONC out 1819 or 1820.
+1 NOTE Source: Mława marriages 1849, no. 8
+1 NOTE Source: Mława deaths 1858, no. 34 (Rojza Laja)
+1 NOTE Source: Mława marriages 1859, no. 2
+1 NOTE Source: Mława births 1860, no. 58
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 WWW https://family.meirwarcel.com/people/feiwich-fajbus-fabian
+1 FAMS @F23@
+1 FAMC @F25@
+0 @beniaminf@ INDI
+1 NAME Beniamin /Fabian/
+1 SEX M
+1 NOTE Of Drobin; dead by 1849
+1 NOTE Father of Fajbuś. The furthest Fabian found. Named in both of his son’s marriage records.
+1 NOTE Source: Mława marriages 1849, no. 8
+1 NOTE Source: Mława marriages 1859, no. 2
+1 WWW https://family.meirwarcel.com/people/beniamin-fabian
+1 FAMS @F25@
+0 @esteraf@ INDI
+1 NAME Estera /Fabian/
+1 SEX F
+1 NOTE Of Drobin; dead by 1849
+1 NOTE Mother of Fajbuś. Her maiden name is not given.
+1 NOTE Source: Mława marriages 1849, no. 8
+1 NOTE Source: Mława marriages 1859, no. 2
+1 WWW https://family.meirwarcel.com/people/estera-fabian
+1 FAMS @F25@
+0 @perel@ INDI
+1 NAME Perel /Rosen/
+1 SEX F
+1 BIRT
+2 DATE ABT 1835
+2 PLAC Mława
+1 NOTE Born about 1835, Mława; dead by 1920
+1 NOTE Mother of Icek. She was five when her father died. In 1859 she married the widower of her older sister Rojza Laja. Their first son found, Abram, was born in 1860.
+1 NOTE Source: Mława deaths 1840, no. 3
+1 NOTE Source: Mława marriages 1859, no. 2
+1 NOTE Source: Mława births 1860, no. 58
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 WWW https://family.meirwarcel.com/people/perel-perla-rosen
+1 FAMS @F23@
+1 FAMC @F26@
+0 @abrahamr@ INDI
+1 NAME Abraham Józef /Rosen/
+1 SEX M
+1 BIRT
+2 DATE ABT 1790
+1 NOTE Born about 1790; died 28 February 1840, Mława
+1 NOTE A merchant who lived on Mława’s market square in 1824. He left four children: Beniamin, Rojza Laja, Estera and Perla.
+1 NOTE Source: Mława births 1824, no. 117
+1 NOTE Source: Mława births 1829, no. 27
+1 NOTE Source: Mława deaths 1840, no. 3
+1 WWW https://family.meirwarcel.com/people/abraham-jozef-rosen
+1 FAMS @F26@
+1 FAMC @F27@
+0 @rejla@ INDI
+1 NAME Rejla /Szwarc/
+1 SEX F
+1 BIRT
+2 DATE ABT 1789
+1 NOTE Born about 1789; alive in January 1859
+1 NOTE Mother of Perla. She gave her consent at both daughters’ weddings to Fajbuś. The records disagree about her: her husband’s death record calls his widow Bajla, and Rojza’s calls Rejla already dead, two
+2 CONC  months before she stood at Perla’s wedding.
+1 NOTE Source: Mława births 1829, no. 27
+1 NOTE Source: Mława marriages 1849, no. 8
+1 NOTE Source: Mława marriages 1859, no. 2
+1 WWW https://family.meirwarcel.com/people/rejla-szwarc
+1 FAMS @F26@
+0 @jozefr@ INDI
+1 NAME Józef /Fudałowicz/
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Abraham Józef Rosen. His son’s death record gives the parents the name Fudałowicz. Why the son was called Rosen is not explained.
+1 NOTE Source: Mława deaths 1840, no. 3
+1 WWW https://family.meirwarcel.com/people/jozef-fudalowicz
+1 FAMS @F27@
+0 @fajgar@ INDI
+1 NAME Fajga /Fudałowicz/
+1 SEX F
+1 NOTE Born in the 1700s
+1 NOTE Mother of Abraham Józef.
+1 NOTE Source: Mława deaths 1840, no. 3
+1 WWW https://family.meirwarcel.com/people/fajga-fudalowicz
+1 FAMS @F27@
+0 @schmoul@ INDI
+1 NAME Schmoul /Wielkobroda/
+1 SEX M
+1 BIRT
+2 DATE ABT 1846
+1 NOTE Born about 1846
+1 NOTE Father of Ruchla. Aged 73 in 1919 and living in Mława, at Warszawska 11.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 WWW https://family.meirwarcel.com/people/schmoul-wielkobroda
+1 FAMS @F24@
+0 @beila@ INDI
+1 NAME Sura Bajla /Bajłowicz/
+1 SEX F
+1 BIRT
+2 DATE ABT 1846
+2 PLAC Mława
+1 NOTE Born about 1846, Mława; dead by 1919
+1 NOTE Mother of Ruchla. Antwerp wrote her as Soura Beila Beilovitz. She married Szmul Wielkobroda in Mława in 1866.
+1 NOTE Source: Mława marriages 1866, no. 14 (index)
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 WWW https://family.meirwarcel.com/people/sura-bajla-bajlowicz
+1 FAMS @F24@
+1 FAMC @F28@
+0 @abramb@ INDI
+1 NAME Abram Mosiek /Bajłowicz/
+1 SEX M
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Szreńsk
+1 NOTE Born about 1825, Szreńsk; died 26 October 1864, Mława
+1 NOTE A teacher of children. He signed his marriage record in Hebrew letters. His death record names a daughter Sura Bajla, and she fits Ruchla’s mother in name, town and age.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/abram-mosiek-bajlowicz
+1 FAMS @F28@
+1 FAMC @F29@
+0 @szyfra@ INDI
+1 NAME Szyfra /Asz/
+1 SEX F
+1 BIRT
+2 DATE ABT 1825
+2 PLAC Mława
+1 NOTE Born about 1825, Mława
+1 NOTE Widowed in 1864 with five children under age.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/szyfra-asz
+1 FAMS @F28@
+1 FAMC @F30@
+0 @joelb@ INDI
+1 NAME Joel /Bajłowicz/
+1 SEX M
+1 NOTE Of Szreńsk; alive in 1845
+1 NOTE Father of Abram Mosiek.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 WWW https://family.meirwarcel.com/people/joel-bajlowicz
+1 FAMS @F29@
+0 @lajab@ INDI
+1 NAME Laja /Bajłowicz/
+1 SEX F
+1 NOTE Of Szreńsk; alive in 1845
+1 NOTE Mother of Abram Mosiek. The spelling of her name is hard to read.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 WWW https://family.meirwarcel.com/people/laja-bajlowicz
+1 FAMS @F29@
+0 @jakuba@ INDI
+1 NAME Jakub /Asz/
+1 SEX M
+1 NOTE Of Mława; alive in 1845
+1 NOTE Father of Szyfra.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 WWW https://family.meirwarcel.com/people/jakub-asz
+1 FAMS @F30@
+0 @raszaa@ INDI
+1 NAME Rasza /Asz/
+1 SEX F
+1 NOTE Of Mława; alive in 1845
+1 NOTE Mother of Szyfra. The spelling of her name is hard to read.
+1 NOTE Source: Mława marriages 1845, no. 13
+1 WWW https://family.meirwarcel.com/people/rasza-asz
+1 FAMS @F30@
+0 @chiel@ INDI
+1 NAME Chiel Hersz /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 24 NOV 1861
+1 DEAT
+2 DATE 5 FEB 1931
+1 NOTE 24 November 1861 – 5 February 1931
+1 NOTE Yechiel Tzvi on the gravestone at Putte, son of Pinchas. A Trisker Hasid. The birth record gives the same names and the matching year. He died in Antwerp of kidney disease. His address was in Anderlec
+2 CONC ht, Brussels.
+1 NOTE Source: Antwerp causes of death 1931, no. 518
+1 NOTE Source: Gazet van Antwerpen, 7 February 1931, p. 9
+1 NOTE Source: Warsaw births 1862, no. 184
+1 NOTE Source: Gravestone, Putte
+1 WWW https://family.meirwarcel.com/people/chiel-hersz-tygel
+1 FAMS @F21@
+1 FAMC @F31@
+0 @chaia@ INDI
+1 NAME Chaia Sura /Futerson/
+1 SEX F
+1 BIRT
+2 DATE ABT 1862
+2 PLAC married 1882
+1 NOTE Born about 1862, married 1882
+1 NOTE Mother of Icchok Mordchaj, Zelig, Chaskel and Avrom. Zelig wrote that she was brought to America during the war and was alive in 1946. Her parents here are probable: her marriage record is lost, and t
+2 CONC he link rests on the names she gave her sons.
+1 NOTE Source: Warsaw marriages 1882, no. 192 (index only)
+1 NOTE Source: Warsaw births 1887, no. 407
+1 NOTE Source: Warsaw births 1896, no. 382
+1 WWW https://family.meirwarcel.com/people/chaia-sura-futerson
+1 FAMS @F21@
+1 FAMC @F32@
+0 @pinkus@ INDI
+1 NAME Pinkus /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1839
+1 DEAT
+2 DATE 4 AUG 1908
+2 PLAC Warsaw
+1 NOTE 6 February 1839 – 4 August 1908, Warsaw
+1 NOTE The Pinchas on his son’s gravestone. His own stone says he worked nearly forty years at a Jewish school in Warsaw. He, Szejwa and both their families lived at no. 1433. They registered the marriage an
+2 CONC d their four-month-old son on the same day.
+1 NOTE Source: Warsaw births 1839, no. 64
+1 NOTE Source: Warsaw marriages 1862, no. 44
+1 NOTE Source: Gravestone, Okopowa cemetery, section 45, row 10, no. 26
+1 WWW https://family.meirwarcel.com/people/pinkus-tygel
+1 FAMS @F31@
+1 FAMC @F33@
+0 @szejwa@ INDI
+1 NAME Szejwa /Fastag/
+1 SEX F
+1 BIRT
+2 DATE 12 APR 1838
+1 DEAT
+2 DATE 16 JAN 1907
+2 PLAC Warsaw
+1 NOTE 12 April 1838 – 16 January 1907, Warsaw
+1 NOTE A midwife, her gravestone says. Her birth was registered late, in 1842. She signed her marriage record in Polish letters. The men signed in Hebrew.
+1 NOTE Source: Warsaw births 1842, no. 123
+1 NOTE Source: Warsaw marriages 1862, no. 44
+1 NOTE Source: Gravestone, Okopowa cemetery, section 56, row 30, no. 16
+1 WWW https://family.meirwarcel.com/people/szejwa-fastag
+1 FAMS @F31@
+1 FAMC @F34@
+0 @dawidt@ INDI
+1 NAME Dawid Majlech /Tygel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1817
+2 PLAC Warsaw
+1 NOTE Born about 1817, Warsaw
+1 NOTE A szkolnik, the caretaker of a synagogue. Married on 1 January 1837. Several of his children died as babies. He signed the 1862 records in Hebrew letters.
+1 NOTE Source: Warsaw marriages 1837, no. 165
+1 NOTE Source: Warsaw births 1852, no. 491
+1 WWW https://family.meirwarcel.com/people/dawid-majlech-tygel
+1 FAMS @F33@
+1 FAMC @F35@
+0 @ajdla@ INDI
+1 NAME Ajdla /Kolmajster/
+1 SEX F
+1 BIRT
+2 DATE ABT 1818
+2 PLAC Warsaw
+1 NOTE Born about 1818, Warsaw
+1 NOTE Also written Eydla Kulmayster. Before her wedding she lived with her parents on Dzika Street.
+1 NOTE Source: Warsaw marriages 1837, no. 165
+1 NOTE Source: Warsaw deaths 1846, no. 193
+1 WWW https://family.meirwarcel.com/people/ajdla-kolmajster
+1 FAMS @F33@
+1 FAMC @F36@
+0 @izrael@ INDI
+1 NAME Izrael /Tygel/
+1 SEX M
+1 NOTE About 1786–1846, Warsaw
+1 NOTE A stallholder in 1837 and a teacher when he died in the Jewish hospital in 1846. In a Jewish family that usually meant teaching boys Torah. His father’s name carried down to Pinkus, his grandson.
+1 NOTE Source: Warsaw deaths 1847, no. 331
+1 WWW https://family.meirwarcel.com/people/izrael-tygel
+1 FAMS @F35@
+1 FAMC @F37@
+0 @chaja@ INDI
+1 NAME Chaja //
+1 SEX F
+1 NOTE About 1784–1854, Warsaw
+1 NOTE Izrael’s widow. Her record names two sons, Zelik and Dawid.
+1 NOTE Source: Warsaw deaths 1854, no. 96
+1 WWW https://family.meirwarcel.com/people/chaja
+1 FAMS @F35@
+1 FAMC @F38@
+0 @pinkus1@ INDI
+1 NAME Pinkus //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Izrael Tygel, and the furthest Tygel found. Izrael was born about 1786, so Pinkus was probably born before 1770.
+1 NOTE Source: Warsaw deaths 1847, no. 331
+1 WWW https://family.meirwarcel.com/people/pinkus
+1 FAMS @F37@
+0 @herszekc@ INDI
+1 NAME Herszek //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Chaja.
+1 NOTE Source: Warsaw deaths 1854, no. 96
+1 WWW https://family.meirwarcel.com/people/herszek
+1 FAMS @F38@
+0 @bajla@ INDI
+1 NAME Bajla //
+1 SEX F
+1 NOTE Born in the 1700s
+1 NOTE Mother of Chaja.
+1 NOTE Source: Warsaw deaths 1854, no. 96
+1 WWW https://family.meirwarcel.com/people/bajla
+1 FAMS @F38@
+0 @herszekk@ INDI
+1 NAME Herszek /Kolmajster/
+1 SEX M
+1 BIRT
+2 DATE ABT 1793
+1 DEAT
+2 DATE 24 NOV 1854
+2 PLAC Warsaw
+1 NOTE Born about 1793 – 24 November 1854, Warsaw
+1 NOTE A brickmaker, later called a trader. He signed in Hebrew letters. He buried a son and a grandson in the last year of his life. His ages do not agree: 62 in January 1854, 56 when he died that November.
+1 NOTE Source: Warsaw births 1826, no. 191
+1 NOTE Source: Warsaw deaths 1854, nos. 20 and 679
+1 WWW https://family.meirwarcel.com/people/herszek-kolmajster
+1 FAMS @F36@
+1 FAMC @F39@
+0 @lewia@ INDI
+1 NAME Lewia //
+1 SEX F
+1 NOTE Born in the 1700s
+1 NOTE Mother of Herszek. The clerk wrote “Lewie, daughter of Abram”.
+1 NOTE Source: Warsaw deaths 1854, no. 679
+1 WWW https://family.meirwarcel.com/people/lewia
+1 FAMS @F39@
+1 FAMC @F40@
+0 @abraml@ INDI
+1 NAME Abram //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Lewia. Herszek had a son called Abram Icek.
+1 NOTE Source: Warsaw deaths 1854, no. 679
+1 WWW https://family.meirwarcel.com/people/abram
+1 FAMS @F40@
+0 @zelikf@ INDI
+1 NAME Zelik /Futerson/
+1 SEX M
+1 BIRT
+2 DATE 1825
+2 PLAC Warsaw
+1 NOTE Born 1825, Warsaw
+1 NOTE A trader in food. Probably Chaia Sura’s father.
+1 NOTE Source: Warsaw births 1825, no. 751 (index)
+1 NOTE Source: Warsaw births 1861, nos. 280 and 281
+1 WWW https://family.meirwarcel.com/people/zelik-futerson
+1 FAMS @F32@
+1 FAMC @F41@
+0 @gitlaf@ INDI
+1 NAME Gitla //
+1 SEX F
+1 BIRT
+2 DATE ABT 1831
+1 NOTE Born about 1831
+1 NOTE Wife of Zelik Futerson. Probably Chaia Sura’s mother.
+1 NOTE Source: Warsaw births 1861, nos. 280 and 281
+1 WWW https://family.meirwarcel.com/people/gitla
+1 FAMS @F32@
+1 FAMC @F42@
+0 @lewekf@ INDI
+1 NAME Lewek /Futerson/
+1 SEX M
+1 NOTE Lived on Lewartowska Street, Warsaw, in 1825
+1 NOTE Father of Zelik, and of Lipa and Mindla.
+1 NOTE Source: Warsaw births 1825, no. 751 (index)
+1 NOTE Source: Warsaw marriages 1839, no. 143
+1 WWW https://family.meirwarcel.com/people/lewek-futerson
+1 FAMS @F41@
+0 @royzaf@ INDI
+1 NAME Royza /Chaja/
+1 SEX F
+1 NOTE Of Warsaw
+1 NOTE Wife of Lewek Futerson.
+1 NOTE Source: Warsaw births 1825, no. 751 (index)
+1 NOTE Source: Warsaw marriages 1839, no. 143
+1 WWW https://family.meirwarcel.com/people/royza-chaja
+1 FAMS @F41@
+0 @mordkaf@ INDI
+1 NAME Mordka //
+1 SEX M
+1 BIRT
+2 DATE ABT 1800
+1 NOTE Born about 1800
+1 NOTE Father of Gitla.
+1 NOTE Source: Warsaw births 1861, nos. 280 and 281
+1 WWW https://family.meirwarcel.com/people/mordka
+1 FAMS @F42@
+0 @ruchlal@ INDI
+1 NAME Ruchla /Laja/
+1 SEX F
+1 NOTE About 1801–1858, Warsaw
+1 NOTE The index calls her Ryfka Laja in 1837. The original says Ruchla.
+1 NOTE Source: Warsaw marriages 1837, no. 165
+1 NOTE Source: Warsaw deaths 1859, no. 552
+1 WWW https://family.meirwarcel.com/people/ruchla-laja
+1 FAMS @F36@
+1 FAMC @F43@
+0 @majerk@ INDI
+1 NAME Majer /Kolmajster/
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Herszek.
+1 NOTE Source: Warsaw births 1826, no. 191
+1 WWW https://family.meirwarcel.com/people/majer-kolmajster
+1 FAMS @F39@
+0 @lewek@ INDI
+1 NAME Lewek //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Ruchla Laja.
+1 NOTE Source: Warsaw births 1826, no. 191
+1 WWW https://family.meirwarcel.com/people/lewek
+1 FAMS @F43@
+0 @pejsak@ INDI
+1 NAME Pejsak Eliasz /Fastag/
+1 SEX M
+1 NOTE Born about 1794–1801
+1 NOTE A small trader, then an attendant, then a feldsher: a barber-surgeon who treated ordinary people. Remarried in 1855, the year his wife died.
+1 NOTE Source: Warsaw deaths 1823, no. 256
+1 NOTE Source: Warsaw marriages 1855, no. 62
+1 WWW https://family.meirwarcel.com/people/pejsak-eliasz-fastag
+1 FAMS @F34@
+1 FAMC @F44@
+0 @estera@ INDI
+1 NAME Estera /Etla/
+1 SEX F
+1 NOTE About 1799–1855, Warsaw
+1 NOTE Born in Biłgoraj, in the south-east. Died of pneumonia at 56, leaving Sura, Hendla, Chaim, Nusyn and Szejna.
+1 NOTE Source: Warsaw deaths 1855, no. 120
+1 WWW https://family.meirwarcel.com/people/estera-etla
+1 FAMS @F34@
+1 FAMC @F45@
+0 @herszekf@ INDI
+1 NAME Herszek /Fastag/
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE A szkolnik, the caretaker of a synagogue. Dead by 1834, when his wife was a widow.
+1 NOTE Source: Warsaw births 1824, no. 277
+1 NOTE Source: Warsaw marriages 1855, no. 62
+1 WWW https://family.meirwarcel.com/people/herszek-fastag
+1 FAMS @F44@
+0 @chajaf@ INDI
+1 NAME Chaja /Fastag/
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+1 DEAT
+2 DATE 12 JUN 1834
+2 PLAC Warsaw
+1 NOTE Born about 1770 – 12 June 1834, Warsaw
+1 NOTE Mother of Pejsak Eliasz. She died a widow in the Jewish hospital. Two porters registered her death.
+1 NOTE Source: Warsaw deaths 1834, no. 126
+1 NOTE Source: Warsaw marriages 1855, no. 62
+1 WWW https://family.meirwarcel.com/people/chaja-fastag
+1 FAMS @F44@
+1 FAMC @F46@
+0 @surabuna@ INDI
+1 NAME Sura /Buna/
+1 SEX F
+1 NOTE Born in the 1700s
+1 NOTE Mother of Chaja.
+1 NOTE Source: Warsaw deaths 1834, no. 126
+1 WWW https://family.meirwarcel.com/people/sura-buna
+1 FAMS @F46@
+0 @dawidc@ INDI
+1 NAME Dawid //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Chaja.
+1 NOTE Source: Warsaw marriages 1855, no. 62
+1 WWW https://family.meirwarcel.com/people/dawid
+1 FAMS @F46@
+0 @wolf@ INDI
+1 NAME Wolf //
+1 SEX M
+1 NOTE Born in the 1700s
+1 NOTE Father of Estera.
+1 NOTE Source: Warsaw deaths 1855, no. 120
+1 WWW https://family.meirwarcel.com/people/wolf
+1 FAMS @F45@
+0 @hena@ INDI
+1 NAME Hena //
+1 SEX F
+1 NOTE Born in the 1700s
+1 NOTE Mother of Estera.
+1 NOTE Source: Warsaw deaths 1855, no. 120
+1 WWW https://family.meirwarcel.com/people/hena
+1 FAMS @F45@
+0 @rosa@ INDI
+1 NAME Rosa /Warcel/
+1 SEX F
+1 BIRT
+2 DATE 4 DEC 1919
+2 PLAC Łódź
+1 DEAT
+2 DATE 18 MAR 2002
+1 NOTE 4 December 1919, Łódź – 18 March 2002
+1 NOTE Eldest of the four orphans. At 14 she took charge of the others. She learned to cut diamonds and sold ties in the street. She married Benny Fabian on 31 January 1939 and reached Switzerland on 26 Sept
+2 CONC ember 1942, eight months pregnant.
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 WWW https://family.meirwarcel.com/people/rosa-warcel
+1 FAMC @F6@
+1 FAMS @F50@
+0 @micky@ INDI
+1 NAME Micky /Warcel/
+1 SEX F
+1 BIRT
+2 DATE 9 SEP 1927
+2 PLAC Łódź
+1 DEAT
+2 DATE 2 JUL 2013
+1 NOTE 9 September 1927, Łódź – 2 July 2013
+1 NOTE One of the nine. She was at an orphanage in Bern, and left for Palestine on 29 May 1945 with the first children’s transport. The passenger list has her as Miriam Warcel, no. 339, born 9 September 1927
+2 CONC , the birthday the family remembers.
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#7079* (file N05294)
+1 WWW https://family.meirwarcel.com/people/micky-machla-warcel
+1 FAMC @F6@
+0 @baruch@ INDI
+1 NAME Baruch /Warcel/
+1 SEX M
+1 BIRT
+2 DATE 13 OCT 1929
+2 PLAC Antwerp
+1 DEAT
+2 DATE 10 JAN 2004
+2 PLAC Jerusalem
+1 NOTE 13 October 1929, Antwerp – 10 January 2004, Jerusalem
+1 NOTE The youngest of the nine. He had his bar mitzvah in Geneva, moved to Israel and took the name Eyal. The Swiss knew him as Boris van Praag. In 1945 he was in the Youth Aliyah home at Bex, waiting for p
+2 CONC apers to Palestine.
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#7079* (file N05294)
+1 WWW https://family.meirwarcel.com/people/baruch-warcel-later-eyal
+1 FAMC @F6@
+0 @berta@ INDI
+1 NAME Berta /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 16 JUL 1922
+2 PLAC Borgerhout
+1 DEAT
+2 DATE 21 JAN 1982
+2 PLAC Brussels
+1 NOTE 16 July 1922, Borgerhout – 21 January 1982, Brussels
+1 NOTE Eugenie’s elder sister. In January 1939, at 16, she asked to become Belgian. She married Philip Swaab on 9 June 1942 and crossed into Switzerland with him that autumn.
+1 WWW https://family.meirwarcel.com/people/berta-tygel
+1 FAMC @F7@
+1 FAMS @F75@
+0 @rela@ INDI
+1 NAME Rela /Fabian/
+1 SEX F
+1 BIRT
+2 DATE ABT 1903
+1 NOTE Born about 1903; killed at Auschwitz, 1942 or later
+1 NOTE Chawa’s sister. She plucked chickens for a living, and stayed in Antwerp with her father. Both were deported in October 1942.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 NOTE Source: FelixArchief, Holocaust victims 2820
+1 WWW https://family.meirwarcel.com/people/rela-fabian
+1 FAMC @F22@
+1 FAMS @F47@
+0 @joseph@ INDI
+1 NAME Joseph /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 12 FEB 1927
+2 PLAC Borgerhout
+1 DEAT
+2 DATE 29 SEP 1942
+2 PLAC Auschwitz
+1 NOTE 12 February 1927, Borgerhout – 29 September 1942, Auschwitz
+1 NOTE A schoolboy, registered at Somersstraat 31, Icek’s address. He was deported alone from Mechelen on Transport XI, a week before Icek and Rela were listed. He was 15. He may have been Rela’s son or Soph
+2 CONC ie’s. No record naming his parents has been read.
+1 NOTE Source: Transport list XI, no. 2550, 25 September 1942 (State Archives of Belgium, Kazerne Dossin)
+1 NOTE Source: FelixArchief, Holocaust victims 2817
+1 WWW https://family.meirwarcel.com/people/joseph-fabian
+1 FAMC @F47@
+0 @dina@ INDI
+1 NAME Dina /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 1905
+1 NOTE Born 1905; lived in Montreal
+1 NOTE Chawa’s sister. She married the engraver Israel Tyberg. She too reached Switzerland, with her husband and sons, and was in the Münchwilen camp with Chawa in November 1942. A third son was born in Gene
+2 CONC va in 1944. That summer she fetched three of Chana Lea’s children from Antwerp. Two girls were caught on the way. The boy she brought out. Around 1960 she wrote Chawa a letter in Yiddish that the fami
+2 CONC ly still has.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 159518
+1 NOTE Source: The Gazette, Montreal, May 1990
+1 NOTE Source: USC Shoah Foundation interview 41884
+1 WWW https://family.meirwarcel.com/people/dina-fabian
+1 FAMC @F22@
+1 FAMS @F48@
+0 @samuel@ INDI
+1 NAME Samuel /Tyberg/
+1 SEX M
+1 BIRT
+2 DATE 1926
+2 PLAC Borgerhout
+1 NOTE Born 1926, Borgerhout
+1 NOTE The “Mully” of Dina’s letter. He lived in Montreal and died before his father. Of Israel Yitzchak’s family, he is the one your father knew best.
+1 WWW https://family.meirwarcel.com/people/samuel-tyberg-mully
+1 FAMC @F48@
+0 @zvi@ INDI
+1 NAME Zvi /Tyberg/
+1 SEX M
+1 NOTE Son of Dina and Israel
+1 NOTE The “Tzvi” of Dina’s letter, who kept putting off writing to a girl.
+1 WWW https://family.meirwarcel.com/people/zvi-tyberg
+1 FAMC @F48@
+0 @tuvia@ INDI
+1 NAME Tuvia /Tyberg/
+1 SEX M
+1 NOTE Son of Dina and Israel
+1 NOTE Named in his father’s death notice in 1990.
+1 WWW https://family.meirwarcel.com/people/tuvia-tyberg
+1 FAMC @F48@
+0 @sophie@ INDI
+1 NAME Sophie /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Mława
+1 NOTE Born 1909, Mława; deported from Drancy, 2 September 1942
+1 NOTE Aunt Sophie. She took the nine in at Lyon and was arrested there in August 1942. The deportation record is very probably hers.
+1 NOTE Source: FelixArchief, Borgerhout sheet 994#1147
+1 NOTE Source: AJPN, arrests in Lyon
+1 WWW https://family.meirwarcel.com/people/sophie-szyfra-fabian
+1 FAMC @F22@
+0 @chanalea@ INDI
+1 NAME Chana Lea /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 1891
+2 PLAC Mława
+1 NOTE 1891, Mława – deported 31 October 1942, Auschwitz
+1 NOTE The eldest child, two years older than Chawa. Lists spell her Chana Laja Fabjan. Her police file names Icek and Ruchla Wielkobroda as her parents. Her husband Symcha Binem Fabjan, a hawker born in Rac
+2 CONC iąż in 1888, died in Antwerp on 15 December 1937. She lived at Van den Nestlei 18 and was deported with her youngest, Bella.
+1 NOTE Source: FelixArchief, Holocaust victims 2822; causes of death 1937, no. 3593
+1 NOTE Source: Transport list XVII, no. 707, 31 October 1942 (Yad Vashem, Kazerne Dossin)
+1 NOTE Source: FelixArchief, foreigners’ file 185137
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 WWW https://family.meirwarcel.com/people/chana-lea-fabian
+1 FAMC @F22@
+1 FAMS @F49@
+0 @iser@ INDI
+1 NAME Iser /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 18 APR 1910
+2 PLAC Janowo
+1 NOTE Born 18 April 1910, Janowo
+1 NOTE Eldest son of Chana Lea and Symcha Binem. One Antwerp file has him with an Ester Kaner, born in Mława in 1907. What happened to him is not known.
+1 NOTE Source: FelixArchief, foreigners’ file 185137
+1 NOTE Source: Kazerne Dossin, person 28622
+1 WWW https://family.meirwarcel.com/people/iser-fabian
+1 FAMC @F49@
+0 @josekchaim@ INDI
+1 NAME Josek Chaim /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 10 NOV 1919
+2 PLAC Raciąż
+1 NOTE 10 November 1919, Raciąż – deported 29 August 1942, Auschwitz
+1 NOTE The deportation list calls him a teacher, the Antwerp register gives no occupation. He lived at Wipstraat 10, not with his mother. His grandfather Icek had lived at no. 28 as a widower. Deported with 
+2 CONC his sisters Dwojra and Perla, nos. 667 to 669. He was 22. Their train stopped at Kosel, before Auschwitz, and men aged 15 to 50 were ordered off for forced labour camps. He was probably one of them. I
+2 CONC f so, his first months can be followed through men from the same train who lived. Most of the group went to Klein Mangersdorf, a camp building the Breslau motorway, and in December 1942 to Babitz, nex
+2 CONC t to Auschwitz. Natan Ramet of Antwerp, 17, went that way with his father, who died at Trzebinia on 29 December 1942. Theo Z., a tailor’s son from Brussels, went the same way and kept a journal, which
+2 CONC  was later taken from him. Georges Gourary, 21, from Brussels, was in Klein Mangersdorf too. He kept a diary there and got it out to Belgium through a friend. He survived and moved to Israel around 19
+2 CONC 48. In autumn 1943 many of those still alive were sent to clear the ruins of the Warsaw ghetto. Only 35 people from the train survived, all of them men taken off at Kosel. Josek Chaim’s name has not b
+2 CONC een found in any camp record, so where and when he died is not known.
+1 NOTE Source: Yad Vashem, Transport VI, 29 August 1942
+1 NOTE Source: Kazerne Dossin, biography of Natan Ramet
+1 NOTE Source: Fortunoff Video Archive, testimony of Theo Z., HVT-4084
+1 NOTE Source: Arolsen Archives, document 134438175, his papers from Transport VI (listed, not shown)
+1 NOTE Source: Memorial book Mecheln-Auschwitz 1942–1944, vol. 1
+1 NOTE Source: Transport list VI, no. 668, 29 August 1942 (Yad Vashem, Kazerne Dossin)
+1 NOTE Source: FelixArchief, foreigners’ file 185137
+1 WWW https://family.meirwarcel.com/people/josek-chaim-fabian
+1 FAMC @F49@
+0 @dwojra@ INDI
+1 NAME Dwojra Rajzel /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 30 SEP 1921
+2 PLAC Raciąż
+1 NOTE 30 September 1921, Raciąż – deported 29 August 1942, Auschwitz
+1 NOTE A diamond cutter in the Antwerp register, a tailor on the deportation list. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and si
+2 CONC ster. She was 20. No camp number is known. Most women on that train were killed on arrival, and probably she was too.
+1 NOTE Source: Memorial book Mecheln-Auschwitz 1942–1944, vol. 1
+1 NOTE Source: Transport list VI, no. 667, 29 August 1942 (Yad Vashem, Kazerne Dossin)
+1 NOTE Source: FelixArchief, foreigners’ file 185137
+1 WWW https://family.meirwarcel.com/people/dwojra-rajzel-dora-fabian
+1 FAMC @F49@
+0 @perla@ INDI
+1 NAME Perla Szyfra /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 15 JUN 1925
+2 PLAC Raciąż
+1 NOTE 15 June 1925, Raciąż – deported 29 August 1942, Auschwitz
+1 NOTE She worked as a tailor. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and sister. The transport list says born 1925, her police 
+2 CONC file 1923, so she was 17 or 19. No camp number is known. Most women on that train were killed on arrival, and probably she was too.
+1 NOTE Source: Memorial book Mecheln-Auschwitz 1942–1944, vol. 1
+1 NOTE Source: Transport list VI, no. 669, 29 August 1942 (Yad Vashem, Kazerne Dossin)
+1 NOTE Source: FelixArchief, foreigners’ file 185137
+1 WWW https://family.meirwarcel.com/people/perla-szyfra-fabian
+1 FAMC @F49@
+0 @leonf@ INDI
+1 NAME Léon /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 18 DEC 1928
+2 PLAC Antwerp
+1 DEAT
+2 DATE 3 MAY 1945
+2 PLAC Ebensee
+1 NOTE 18 December 1928, Antwerp – 3 May 1945, Ebensee
+1 NOTE A schoolboy at Van den Nestlei 18. Listed alone at 13. He lived through more than two and a half years of camps and died in Ebensee, part of Mauthausen, three days before it was freed. He was 16. He s
+2 CONC igned his Auschwitz form himself, with his true birth date. The Mauthausen papers make him a year too old. His Auschwitz number was 63225, his Mauthausen number 118710.
+1 NOTE Source: Transport list VIII, no. 397, 8 September 1942 (Yad Vashem)
+1 NOTE Source: Mauthausen Memorial, Room of Names, Léo Fabjan
+1 NOTE Source: Arolsen Archives, documents 497318 (Auschwitz) and 1280365 (Mauthausen number register) and 1320334 (Mauthausen list, trade: tailor)
+1 NOTE Source: FelixArchief, Holocaust victims 2825; foreigners’ file 185137
+1 WWW https://family.meirwarcel.com/people/leon-fabian
+1 FAMC @F49@
+0 @bella@ INDI
+1 NAME Bella /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 12 OCT 1931
+2 PLAC Antwerp
+1 NOTE 12 October 1931, Antwerp – deported 31 October 1942, Auschwitz
+1 NOTE A schoolgirl. Deported with her mother, whose number is next to hers. She was 11. The train reached Auschwitz on 3 November 1942, and they were almost certainly killed that day.
+1 NOTE Source: Memorial book Mecheln-Auschwitz 1942–1944, vol. 1
+1 NOTE Source: Transport list XVII, no. 708, 31 October 1942 (Yad Vashem, Kazerne Dossin)
+1 WWW https://family.meirwarcel.com/people/bella-fabian
+1 FAMC @F49@
+0 @benny@ INDI
+1 NAME Benny /Fabian/
+1 SEX M
+1 BIRT
+2 DATE AUG 1910
+2 PLAC Mława
+1 DEAT
+2 DATE 18 MAY 2009
+2 PLAC Jerusalem
+1 NOTE August 1910, Mława – 18 May 2009, Jerusalem
+1 NOTE The youngest. He came to Antwerp from London with his mother in 1919, married Rosa Warcel in 1939, and led the nine to Switzerland. He walked out of the Hedingen labour camp in March 1945.
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 WWW https://family.meirwarcel.com/people/benny-benzion-fabian
+1 FAMC @F22@
+1 FAMS @F50@
+0 @renee@ INDI
+1 NAME Renée /Fabian/
+1 SEX F
+1 BIRT
+2 DATE 1942
+1 NOTE Born 1942
+1 NOTE Daughter of Benny and Rosa. Rosa was carrying her when they fled Antwerp.
+1 WWW https://family.meirwarcel.com/people/renee-fabian
+1 FAMC @F50@
+0 @daniel@ INDI
+1 NAME Daniel /Fabian/
+1 SEX M
+1 NOTE Son of Benny and Rosa
+1 NOTE Dina’s letter apologises for missing his bar mitzvah.
+1 WWW https://family.meirwarcel.com/people/daniel-fabian
+1 FAMC @F50@
+0 @leybish@ INDI
+1 NAME Leybish /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 13 MAY 1883
+2 PLAC Warsaw
+1 NOTE Born 13 May 1883, Warsaw
+1 NOTE The eldest son. In Antwerp from 1908, a diamond dealer, Belgian from 1937. He married Ita Elka Juwiler. Their children reached Brazil, and Ita is in Rio’s immigration index.
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 124946
+1 WWW https://family.meirwarcel.com/people/leybish-leon-tygel
+1 FAMC @F21@
+1 FAMS @F51@
+0 @gisella@ INDI
+1 NAME Gisella /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 13 MAY 1912
+2 PLAC Antwerp
+1 NOTE Born 13 May 1912, Antwerp
+1 NOTE She married Jakob Szlezynger, a merchant of Plantin en Moretuslei 30, in 1932. They settled in Rio de Janeiro. Their son Henri named his company Unigel after her family.
+1 WWW https://family.meirwarcel.com/people/gisella-tygel
+1 FAMC @F51@
+0 @rachel@ INDI
+1 NAME Rachel /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 15 AUG 1920
+2 PLAC Antwerp
+1 NOTE Born 15 August 1920, Antwerp
+1 NOTE She is also in the index of Rio’s immigration cards.
+1 WWW https://family.meirwarcel.com/people/rachel-tygel
+1 FAMC @F51@
+0 @sigis@ INDI
+1 NAME Sigismund /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 14 SEP 1922
+2 PLAC Antwerp
+1 DEAT
+2 DATE 17 FEB 2005
+1 NOTE 14 September 1922, Antwerp – 17 February 2005
+1 NOTE A poet who wrote in French in Brazil. Father of Martin Tygel.
+1 WWW https://family.meirwarcel.com/people/sigismund-simon-tygel
+1 FAMC @F51@
+0 @icchok@ INDI
+1 NAME Icchok Mordchaj /Tygel/
+1 SEX M
+1 BIRT
+2 DATE MAY 1887
+2 PLAC Warsaw
+1 NOTE Born May 1887, Warsaw
+1 NOTE Known only from his birth record.
+1 NOTE Source: Warsaw births 1887, no. 407
+1 WWW https://family.meirwarcel.com/people/icchok-mordchaj-tygel
+1 FAMC @F21@
+0 @zelig@ INDI
+1 NAME Zelig /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 30 JUL 1890
+2 PLAC Warsaw
+1 DEAT
+2 DATE 12 MAR 1947
+2 PLAC New York
+1 NOTE 30 July 1890, Warsaw – 12 March 1947, New York
+1 NOTE A boot-stitcher who taught himself to write. Paris from 1912, Warsaw in the First World War, New York from 1919. Writer, and head of the Federation of Polish Jews in New York. His last book was eight 
+2 CONC letters in his dead father’s voice.
+1 WWW https://family.meirwarcel.com/people/zelig-tygel
+1 FAMC @F21@
+0 @chaskel@ INDI
+1 NAME Chaskel-Wolf /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 17 MAR 1896
+2 PLAC Warsaw
+1 NOTE Born 17 March 1896, Warsaw
+1 NOTE The “uncle Chaskel” of the family photo. Probably the “Ch. Tygel, 1223 8th Street, Philadelphia” whom Chawa and Jenny named as a relative in 1942.
+1 NOTE Source: Warsaw births 1896, no. 382
+1 NOTE Source: Swiss Federal Archives, E4264#1985/196#6642* (file N05075)
+1 WWW https://family.meirwarcel.com/people/chaskel-wolf-tygel
+1 FAMC @F21@
+0 @eidel@ INDI
+1 NAME Eidel /Tygel/
+1 SEX F
+1 NOTE Moved to the United States
+1 NOTE Avrom’s sister. Mother of Regina Severin.
+1 WWW https://family.meirwarcel.com/people/eidel-tygel
+1 FAMC @F21@
+0 @izak@ INDI
+1 NAME Izak /Wurcel/
+1 SEX M
+1 NOTE In Abram’s household, Łódź
+1 NOTE Listed on the cards of 1916 to 1921.
+1 WWW https://family.meirwarcel.com/people/izak-wurcel
+1 FAMC @F8@
+0 @sara@ INDI
+1 NAME Sara /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE ABT 1897
+2 PLAC Łódź
+1 NOTE Born about 1897, Łódź
+1 NOTE She married the merchant Elja Fajwel Berliński in Łódź on 18 February 1927, at midnight. Both are in the Łódź residents’ book for houses 274 to 278, together with his parents, Mordka Moszek and Małka.
+1 NOTE Source: Łódź marriages 1927, no. 333
+1 NOTE Source: Łódź residents’ book 1903 to 1931, 39/221/10058 (name index)
+1 WWW https://family.meirwarcel.com/people/sara-wurcel
+1 FAMC @F8@
+0 @szmil@ INDI
+1 NAME Szmil /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1900
+2 PLAC Łódź
+1 NOTE Born about 1900, Łódź
+1 NOTE Dawid’s brother, by his own marriage record. A trader, he married Tauba Ruchla Berkowicz in Łódź on 26 October 1930. They moved to Antwerp in the 1930s. A Tauba Ruchla Wurcel, very probably his wife, 
+2 CONC was still given a Łódź identity card in 1935. A Szmul Wurcel had a hat workshop at Północna 20 and a thread-winding shop at Wolborska 36 in 1928, possibly him. In June 1932, in Antwerp, a “Szul Wurcel
+2 CONC  from Lodz”, very probably him, fell through a glass dome onto three women at their table. He had a son, Jacques.
+1 NOTE Source: Łódź marriages 1931, no. 908
+1 NOTE Source: Łódź identity cards 1935, 39/221/86610 (name index)
+1 NOTE Source: Łódź business files 1928, 39/221/112633 and 103149 (titles only)
+1 NOTE Source: FelixArchief Antwerp, foreigners’ file 223185 (with photo, closed)
+1 WWW https://family.meirwarcel.com/people/szmil-szmul-wurcel
+1 FAMC @F8@
+1 FAMS @F74@
+0 @hanna@ INDI
+1 NAME Chana /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE ABT 1902
+2 PLAC Łódź
+1 NOTE Born about 1902, Łódź
+1 NOTE Hanna on the Łódź card. She married the worker Arja Dobrzyński in Łódź on 5 October 1936.
+1 NOTE Source: Łódź marriages 1936, no. 895
+1 WWW https://family.meirwarcel.com/people/chana-wurcel
+1 FAMC @F8@
+0 @chana@ INDI
+1 NAME Chana /Wurcel/
+1 SEX F
+1 NOTE Born 1867 or 1870, Końskie – deported 6 November 1942, Auschwitz
+1 NOTE Abram’s sister. On 17 September 1895 she married Izrael Warszawski, a barber or merchant in Sosnowiec. She was living at 241 rue de Belleville, Paris, when the French police arrested her.
+1 NOTE Source: Łódź marriages 1895, no. 432
+1 NOTE Source: Page of testimony by her grandson, Yad Vashem, 2001
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/chana-wurcel-1867
+1 FAMC @F9@
+1 FAMS @F70@
+0 @moszek2@ INDI
+1 NAME Moszek Majer /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 4 NOV 1880
+2 PLAC Piotrków
+1 DEAT
+2 DATE 5 MAR 1918
+2 PLAC Łódź
+1 NOTE 4 November 1880, Piotrków – 5 March 1918, Łódź
+1 NOTE A weaver. He died four months after his wife, Chaja Mirla Wajsfisz. Two of their children died in the same twelve months, and Chuna, 16, and Abram, 10, were left.
+1 NOTE Source: Łódź marriages 1906, no. 337
+1 WWW https://family.meirwarcel.com/people/moszek-majer-wurcel-1880
+1 FAMC @F9@
+1 FAMS @F59@
+0 @szlama@ INDI
+1 NAME Szlama Dawid /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 6 FEB 1884
+1 DEAT
+2 DATE 13 OCT 1940
+2 PLAC Łódź
+1 NOTE 6 February 1884 – 13 October 1940, Łódź
+1 NOTE A weaver, married to Hena Knobel. In August 1923 he registered four children in one go: Mordka, Chana, Mirla and Mojsze Majer. Mojsze Majer died in May 1941 at 19.
+1 NOTE Source: Łódź births 1923, nos. 2745 to 2748
+1 NOTE Source: Łódź cemetery register
+1 WWW https://family.meirwarcel.com/people/szlama-dawid-wurcel
+1 FAMC @F9@
+1 FAMS @F60@
+0 @lejb@ INDI
+1 NAME Lejb Sender /Epsztajn/
+1 SEX M
+1 NOTE Born 20 February 1879 or 1883, Łódź; in the Łódź ghetto
+1 NOTE Rywka’s brother, a watchmaker. He married Miriam Warmund, daughter of Icek Lejzor Warmund (1858–1921) and Frymeta Lewi of Koniecpol. Her brothers were Abram Herszlik and Josek, a musician. In the ghet
+2 CONC to Lejb Sender still worked as a watchmaker, and lived with Miriam at Franzstrasse 42, flat 12. Beside his name stands a date, 31 July 1944, with no explanation.
+1 NOTE Source: Łódź registration cards
+1 NOTE Source: US Holocaust Memorial Museum, names database, records 1833160, 6336167 and 1833178
+1 WWW https://family.meirwarcel.com/people/lejb-sender-epsztajn
+1 FAMC @F16@
+1 FAMS @F52@
+0 @lmala@ INDI
+1 NAME Mala /Epsztajn/
+1 SEX F
+1 NOTE Dates not known
+1 NOTE Daughter of Lejb Sender and Miriam. No trace of her in the ghetto lists under that name.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/mala-epsztajn
+1 FAMC @F52@
+0 @rachele@ INDI
+1 NAME Rachel /Epstein/
+1 SEX F
+1 NOTE In Michał’s household, Łódź
+1 NOTE Listed on the cards of 1916 to 1921, very likely a daughter.
+1 WWW https://family.meirwarcel.com/people/rachel-epstein
+1 FAMC @F16@
+0 @cypra@ INDI
+1 NAME Cypra /Epstein/
+1 SEX F
+1 BIRT
+2 DATE 5 OCT 1894
+2 PLAC Łódź
+1 NOTE Born 5 October 1894, Łódź
+1 NOTE Listed on the cards of 1916 to 1921, very likely a daughter. The birth date comes from the tree on Geni.
+1 WWW https://family.meirwarcel.com/people/cypra-epstein
+1 FAMC @F16@
+0 @zelig1@ INDI
+1 NAME Moshe Asher Zelig /Tygel/
+1 SEX M
+1 NOTE Married 1824, Warsaw – probably died before March 1876
+1 NOTE Dawid Majlech’s brother, “called by everyone R’ Zelig Mashgiach” on his gravestone. He married Ester, daughter of Kielman Grauszepszel. A grandson got his name in March 1876, so he had probably died b
+2 CONC y then.
+1 NOTE Source: Warsaw marriages 1824, no. 85
+1 NOTE Source: His gravestone, Warsaw, section 12b
+1 WWW https://family.meirwarcel.com/people/moshe-asher-zelig-tygel
+1 FAMC @F35@
+1 FAMS @F53@
+0 @zruchla@ INDI
+1 NAME Ruchla Szajndla /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 10 SEP 1826
+1 DEAT
+2 DATE DEC 1828
+2 PLAC Warsaw
+1 NOTE 10 September 1826 – December 1828, Warsaw
+1 NOTE Zelig and Estera’s first known child.
+1 NOTE Source: JRI-Poland index: Warsaw births 1826, no. 106; deaths 1828, no. 146
+1 WWW https://family.meirwarcel.com/people/ruchla-szajndla-tygel
+1 FAMC @F53@
+0 @zpinkus@ INDI
+1 NAME Pinkus /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 15 JUN 1828
+2 PLAC Warsaw
+1 NOTE 15 June 1828, Warsaw – 1905 or 1906
+1 NOTE Zelig and Estera’s son. His stone stands in the same Warsaw cemetery as his father’s and speaks of his ancestor, the holy Kalman.
+1 NOTE Source: JRI-Poland index: Warsaw births 1828, no. 119
+1 NOTE Source: Gravestone, Warsaw, section 51
+1 WWW https://family.meirwarcel.com/people/pinkus-tygel-1828
+1 FAMC @F53@
+0 @binemt@ INDI
+1 NAME Binem /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 16 SEP 1834
+2 PLAC Warsaw
+1 NOTE Born 16 September 1834, Warsaw; alive in March 1876
+1 NOTE A trader. He married Bajla Kajchensztejn and signed his son’s birth record in Russian letters. First cousin of Pinkus, Avrom’s grandfather.
+1 NOTE Source: JRI-Poland index: Warsaw births 1848, no. 43
+1 NOTE Source: Warsaw births 1876, district VII, no. 94
+1 WWW https://family.meirwarcel.com/people/binem-tygel
+1 FAMC @F53@
+1 FAMS @F54@
+0 @zichok@ INDI
+1 NAME Ichok /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 20 JUL 1836
+2 PLAC Warsaw
+1 NOTE Born 20 July 1836, Warsaw
+1 NOTE Zelig and Estera’s son.
+1 NOTE Source: JRI-Poland index: Warsaw births 1836, no. 267
+1 WWW https://family.meirwarcel.com/people/ichok-tygel
+1 FAMC @F53@
+0 @zkielman@ INDI
+1 NAME Kielman /Tygel/
+1 SEX M
+1 BIRT
+2 DATE OCT 1839
+1 DEAT
+2 DATE NOV 1840
+2 PLAC Warsaw
+1 NOTE October 1839 – November 1840, Warsaw
+1 NOTE Named after his mother’s father. He died at about one.
+1 NOTE Source: JRI-Poland index: Warsaw births 1840, no. 150; deaths 1840, no. 72
+1 WWW https://family.meirwarcel.com/people/kielman-tygel
+1 FAMC @F53@
+0 @zpessa@ INDI
+1 NAME Pessa Fejga /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 22 OCT 1842
+2 PLAC Warsaw
+1 NOTE Born 22 October 1842, Warsaw
+1 NOTE Zelig and Estera’s daughter.
+1 NOTE Source: JRI-Poland index: Warsaw births 1842, no. 270
+1 WWW https://family.meirwarcel.com/people/pessa-fejga-tygel
+1 FAMC @F53@
+0 @bbrajndla@ INDI
+1 NAME Brajndla Ruchla /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 13 JUN 1861
+2 PLAC Warsaw
+1 NOTE Born 13 June 1861, Warsaw
+1 NOTE Binem and Bajla’s daughter.
+1 NOTE Source: JRI-Poland index: Warsaw births 1862, no. 724
+1 WWW https://family.meirwarcel.com/people/brajndla-ruchla-tygel
+1 FAMC @F54@
+0 @bkelman@ INDI
+1 NAME Kelman Mordka /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 28 FEB 1865
+2 PLAC Warsaw
+1 NOTE Born 28 February 1865, Warsaw
+1 NOTE Binem and Bajla’s son.
+1 NOTE Source: JRI-Poland index: Warsaw births 1865, no. 277
+1 WWW https://family.meirwarcel.com/people/kelman-mordka-tygel
+1 FAMC @F54@
+0 @zelikp@ INDI
+1 NAME Zelik Oucher /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 8 MAR 1876
+2 PLAC Warsaw
+1 DEAT
+2 DATE 5 JUL 1944
+2 PLAC Auschwitz
+1 NOTE 8 March 1876, Warsaw – 5 July 1944, Auschwitz
+1 NOTE A leather worker in Paris who had studied to be a rabbi. Second cousin of Chiel Hersz. He married Gitla Treismann, born in Warsaw in 1871. They left Poland in 1905. Arrested in Toulouse on 25 May 1944
+2 CONC  and deported from Drancy on 30 June with his wife, his daughter Blanche and her baby.
+1 NOTE Source: Warsaw births 1876, district VII, no. 94
+1 NOTE Source: AJPN, arrests in Toulouse
+1 NOTE Source: US Holocaust Memorial Museum names database
+1 WWW https://family.meirwarcel.com/people/zelik-oucher-uszer-zelik-tygel
+1 FAMC @F54@
+1 FAMS @F55@
+0 @esthert@ INDI
+1 NAME Esther /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 1901
+2 PLAC Warsaw
+1 DEAT
+2 DATE 1989
+1 NOTE 1901, Warsaw – 1989
+1 NOTE She came to Paris as a child of three. In 1931 she and her husband Jankiel Lipszyc opened a leather shop in Toulouse. He was shot at Miremont on 2 June 1944. She survived in hiding at Revel with her c
+2 CONC hildren.
+1 NOTE Source: AJPN
+1 NOTE Source: Wikipedia, Magdalith
+1 WWW https://family.meirwarcel.com/people/esther-tygel
+1 FAMC @F55@
+1 FAMS @F57@
+0 @blanchet@ INDI
+1 NAME Blanche /Tygel/
+1 SEX F
+1 BIRT
+2 DATE 12 AUG 1908
+2 PLAC Paris
+1 DEAT
+2 DATE 1944
+2 PLAC Auschwitz
+1 NOTE 12 August 1908, Paris – 1944, Auschwitz
+1 NOTE She was followed by the Gestapo while bringing food to her brother-in-law in hiding. Her husband Yehouda Gelernter escaped during the arrest.
+1 NOTE Source: AJPN, arrests in Toulouse
+1 WWW https://family.meirwarcel.com/people/blanche-tygel
+1 FAMC @F55@
+1 FAMS @F56@
+0 @micheleg@ INDI
+1 NAME Michèle /Gelernter/
+1 SEX F
+1 BIRT
+2 DATE 14 JUL 1943
+2 PLAC Toulouse
+1 DEAT
+2 DATE 1944
+2 PLAC Auschwitz
+1 NOTE 14 July 1943, Toulouse – 1944, Auschwitz
+1 NOTE Blanche’s baby. She was not yet one.
+1 NOTE Source: AJPN, arrests in Toulouse
+1 WWW https://family.meirwarcel.com/people/michele-gelernter
+1 FAMC @F56@
+0 @magdalith@ INDI
+1 NAME Madeleine /Lipszyc/
+1 SEX F
+1 BIRT
+2 DATE 4 AUG 1932
+2 PLAC Toulouse
+1 DEAT
+2 DATE 14 SEP 2013
+2 PLAC Draveil
+1 NOTE 4 August 1932, Toulouse – 14 September 2013, Draveil
+1 NOTE Singer and composer. She recorded the prophets and the Song of Songs in Hebrew, and won the Grand Prix du Disque in 1961. She turned Catholic at 19 and kept calling herself Jewish.
+1 NOTE Source: Wikipedia, Magdalith
+1 WWW https://family.meirwarcel.com/people/madeleine-lipszyc-magdalith
+1 FAMC @F57@
+0 @louisl@ INDI
+1 NAME Louis /Lipszyc/
+1 SEX M
+1 BIRT
+2 DATE 1937
+1 DEAT
+2 DATE ABT 1940
+2 PLAC Toulouse
+1 NOTE 1937 – about 1940, Toulouse
+1 NOTE Esther’s son. He died at about three.
+1 NOTE Source: Wikipedia, Magdalith
+1 WWW https://family.meirwarcel.com/people/louis-lipszyc
+1 FAMC @F57@
+0 @sura@ INDI
+1 NAME Sura Krajndla /Fastag/
+1 SEX F
+1 NOTE Of Warsaw
+1 NOTE Szejwa’s sister. She married Mosiek Aron Rajnfeld.
+1 NOTE Source: JRI-Poland, Warsaw registers (index)
+1 WWW https://family.meirwarcel.com/people/sura-krajndla-fastag
+1 FAMC @F34@
+0 @hendla@ INDI
+1 NAME Sura Hendla /Fastag/
+1 SEX F
+1 NOTE Married 4 June 1840; alive in 1855
+1 NOTE Szejwa’s sister. She married Dawid Zylberbart. Her mother’s death record writes “Sura, Hendla”, as if they were two people.
+1 NOTE Source: Warsaw marriages 1840, no. 62 (index)
+1 NOTE Source: Warsaw deaths 1855, no. 120
+1 WWW https://family.meirwarcel.com/people/sura-hendla-fastag
+1 FAMC @F34@
+0 @chaimf@ INDI
+1 NAME Chaim Nusyn /Fastag/
+1 SEX M
+1 NOTE Alive in 1855
+1 NOTE Szejwa’s brother. He married Chana Mitman, and in 1874 named a son Pejsach Eliasz, so his father was dead by then. The 1855 record writes “Chaim, Nusyn”, very probably one man.
+1 NOTE Source: Warsaw deaths 1855, no. 120
+1 NOTE Source: JRI-Poland, Warsaw births 1874 (index)
+1 WWW https://family.meirwarcel.com/people/chaim-nusyn-fastag
+1 FAMC @F34@
+0 @majerb@ INDI
+1 NAME Majer /Kolmajster/
+1 SEX M
+1 NOTE 1826, Warsaw
+1 NOTE He lived three days.
+1 NOTE Source: Warsaw births 1826, no. 191
+1 WWW https://family.meirwarcel.com/people/majer-kolmajster-1826
+1 FAMC @F36@
+0 @jta@ INDI
+1 NAME Jta Laia /Epsztajn/
+1 SEX F
+1 NOTE Alive in 1845
+1 NOTE Named in her father’s death record.
+1 WWW https://family.meirwarcel.com/people/jta-laia-epsztajn
+1 FAMC @F18@
+0 @blima@ INDI
+1 NAME Blima /Epsztajn/
+1 SEX F
+1 NOTE Alive in 1845
+1 NOTE Named in her father’s death record.
+1 WWW https://family.meirwarcel.com/people/blima-epsztajn
+1 FAMC @F18@
+0 @abrami@ INDI
+1 NAME Abram Icek /Epsztajn/
+1 SEX M
+1 NOTE Alive in 1845
+1 NOTE Named in his father’s death record.
+1 WWW https://family.meirwarcel.com/people/abram-icek-epsztajn
+1 FAMC @F18@
+0 @bruria@ INDI
+1 NAME Bruria /Hogeg/
+1 SEX F
+1 NOTE From Moshe’s first marriage
+1 NOTE Her mother was Leah’s sister. Masuda was her sister.
+1 WWW https://family.meirwarcel.com/people/bruria-hogeg
+1 FAMC @F58@
+0 @masuda@ INDI
+1 NAME Masuda /Hogeg/
+1 SEX F
+1 NOTE From Moshe’s first marriage
+1 NOTE Bruria’s sister. Almost certainly the Masouda who married her cousin Hevron Hagège.
+1 WWW https://family.meirwarcel.com/people/masuda-hogeg
+1 FAMC @F58@
+0 @lahder@ INDI
+1 NAME Lahder /Hagège/
+1 SEX M
+1 NOTE Moshe’s brother
+1 NOTE His name means “green” in Arabic, and is often written Lakhdar.
+1 WWW https://family.meirwarcel.com/people/lahder-hagege
+1 FAMC @F4@
+0 @shaul@ INDI
+1 NAME Shaul /Hagège/
+1 SEX M
+1 BIRT
+2 DATE ABT 1908
+1 DEAT
+2 DATE 6 FEB 1986
+1 NOTE About 1908 – 6 February 1986
+1 NOTE Moshe’s brother. His stone, spelled שאול חגג, reads “son of Nisa”, the same mother. He died at 77. It says he was taken suddenly.
+1 NOTE Source: Gravestone, Be’er Sheva old cemetery, block י, plot 36, row 8, no. 14
+1 WWW https://family.meirwarcel.com/people/shaul-hagege
+1 FAMC @F4@
+0 @raphael@ INDI
+1 NAME Raphael Mordechai /Shimoni/
+1 SEX M
+1 NOTE Died 26 June 1996
+1 NOTE Leah’s brother. His stone reads “son of Hai and Shalbia”, the same parents. Yvette Shimoni, who died in 2008, lies beside him and was probably his wife.
+1 NOTE Source: Gravestone, Be’er Sheva new cemetery, block 7, plot 2, row 8, no. 1
+1 WWW https://family.meirwarcel.com/people/raphael-mordechai-shimoni
+1 FAMC @F5@
+0 @jacqueline@ INDI
+1 NAME Jacqueline /Shimoni/
+1 SEX F
+1 NOTE Leah’s sister
+1 NOTE She lived in Jerusalem.
+1 WWW https://family.meirwarcel.com/people/jacqueline-shimoni
+1 FAMC @F5@
+0 @funed@ INDI
+1 NAME Funed /Shimoni/
+1 SEX F
+1 NOTE Leah’s sister
+1 NOTE She lived in Be’er Sheva. The spelling of her name is a guess.
+1 WWW https://family.meirwarcel.com/people/funed-shimoni
+1 FAMC @F5@
+0 @kabram@ INDI
+1 NAME Abram Icek /Kolmajster/
+1 SEX M
+1 BIRT
+2 DATE ABT 1824
+1 DEAT
+2 DATE 17 JAN 1854
+2 PLAC Warsaw
+1 NOTE About 1824 – 17 January 1854, Warsaw
+1 NOTE A mason. Ajdla’s brother. He died of “nerve fever” and left a wife, Sura, and a baby, Mosiek Aron, who died four weeks later.
+1 NOTE Source: Warsaw deaths 1854, no. 20
+1 WWW https://family.meirwarcel.com/people/abram-icek-kolmajster
+1 FAMC @F36@
+0 @kdawid@ INDI
+1 NAME Dawid /Kolmajster/
+1 SEX M
+1 BIRT
+2 DATE ABT 1835
+1 DEAT
+2 DATE 24 JAN 1855
+2 PLAC Warsaw
+1 NOTE About 1835 – 24 January 1855, Warsaw
+1 NOTE Ajdla’s brother. He lived with his mother and died at 20 in the Jewish hospital, at eleven at night.
+1 NOTE Source: Warsaw deaths 1855, no. 249
+1 WWW https://family.meirwarcel.com/people/dawid-kolmajster
+1 FAMC @F36@
+0 @klewek@ INDI
+1 NAME Lewek /Kolmajster/
+1 SEX M
+1 NOTE Married 1839, Warsaw
+1 NOTE Ajdla’s brother. He married Fajga. A trader called Lewek Kohlmejster registered Herszek’s death, probably this son.
+1 NOTE Source: Warsaw marriages 1839 (index)
+1 NOTE Source: Warsaw deaths 1854, no. 679
+1 WWW https://family.meirwarcel.com/people/lewek-kolmajster
+1 FAMC @F36@
+0 @kjakob@ INDI
+1 NAME Jakób /Kolmajster/
+1 SEX M
+1 BIRT
+2 DATE ABT 1832
+1 DEAT
+2 DATE 22 MAY 1836
+2 PLAC Warsaw
+1 NOTE About 1832 – 22 May 1836, Warsaw
+1 NOTE Ajdla’s brother. He died at four.
+1 NOTE Source: JRI-Poland, Warsaw deaths (index)
+1 WWW https://family.meirwarcel.com/people/jakob-kolmajster
+1 FAMC @F36@
+0 @kjosek@ INDI
+1 NAME Josek /Kolmajster/
+1 SEX M
+1 BIRT
+2 DATE 1835
+2 PLAC Warsaw
+1 NOTE Born 1835, Warsaw
+1 NOTE Ajdla’s brother. He married Sura Kalbfeld.
+1 NOTE Source: JRI-Poland, Warsaw registers (index)
+1 WWW https://family.meirwarcel.com/people/josek-kolmajster
+1 FAMC @F36@
+0 @kryfka@ INDI
+1 NAME Ryfka /Kolmajster/
+1 SEX F
+1 NOTE Married 23 May 1852, Warsaw
+1 NOTE Ajdla’s sister. She married Szaja Mosek Gelber.
+1 NOTE Source: JRI-Poland, Warsaw marriages (index)
+1 WWW https://family.meirwarcel.com/people/ryfka-kolmajster
+1 FAMC @F36@
+0 @hanaf@ INDI
+1 NAME Hana Fajga /Fastag/
+1 SEX F
+1 NOTE Died 30 May 1823, Warsaw
+1 NOTE Szejwa’s sister. She died aged one.
+1 NOTE Source: Warsaw deaths 1823, no. 256
+1 WWW https://family.meirwarcel.com/people/hana-fajga-fastag
+1 FAMC @F34@
+0 @pesaf@ INDI
+1 NAME Pesa Hinda /Fastag/
+1 SEX F
+1 BIRT
+2 DATE 23 MAR 1824
+2 PLAC Warsaw
+1 NOTE Born 23 March 1824, Warsaw
+1 NOTE Szejwa’s sister.
+1 NOTE Source: Warsaw births 1824, no. 277
+1 WWW https://family.meirwarcel.com/people/pesa-hinda-fastag
+1 FAMC @F34@
+0 @cywiaf@ INDI
+1 NAME Cywia /Futerson/
+1 SEX F
+1 BIRT
+2 DATE 1 SEP 1856
+2 PLAC Warsaw
+1 NOTE Born 1 September 1856, Warsaw
+1 NOTE Probably Chaia Sura’s sister. Registered when she was almost five.
+1 NOTE Source: Warsaw births 1861, no. 280
+1 WWW https://family.meirwarcel.com/people/cywia-futerson
+1 FAMC @F32@
+0 @rechlaf@ INDI
+1 NAME Rechla /Futerson/
+1 SEX F
+1 BIRT
+2 DATE 2 APR 1859
+2 PLAC Warsaw
+1 NOTE Born 2 April 1859, Warsaw
+1 NOTE Probably Chaia Sura’s sister. Registered on the same day as Cywia.
+1 NOTE Source: Warsaw births 1861, no. 281
+1 WWW https://family.meirwarcel.com/people/rechla-futerson
+1 FAMC @F32@
+0 @lipaf@ INDI
+1 NAME Lipa /Futerson/
+1 SEX M
+1 NOTE Married 3 October 1839, Warsaw
+1 NOTE Zelik’s brother. A widower of 26 when he married Sura Brańszczyk.
+1 NOTE Source: Warsaw marriages 1839, no. 143
+1 WWW https://family.meirwarcel.com/people/lipa-futerson
+1 FAMC @F41@
+0 @mindlaf@ INDI
+1 NAME Mindla /Futerson/
+1 SEX F
+1 NOTE Married 20 January 1847, Warsaw
+1 NOTE Zelik’s sister. A widow of 22 when she married Aron Getrajde.
+1 NOTE Source: Warsaw marriages 1847, no. 34 (index)
+1 WWW https://family.meirwarcel.com/people/mindla-futerson
+1 FAMC @F41@
+0 @tizrael@ INDI
+1 NAME Izrael /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 1847
+1 DEAT
+2 DATE 18 JAN 1915
+2 PLAC Warsaw
+1 NOTE 1847 – 18 January 1915, Warsaw
+1 NOTE Pinkus’s brother. He lies in the Okopowa cemetery, section 77.
+1 NOTE Source: Gravestone register, Okopowa cemetery
+1 WWW https://family.meirwarcel.com/people/izrael-tygel-1847
+1 FAMC @F33@
+0 @tbajla@ INDI
+1 NAME Bajla /Tygel/
+1 SEX F
+1 NOTE 1846, Warsaw
+1 NOTE Pinkus’s sister. She lived eight days.
+1 NOTE Source: JRI-Poland, Warsaw deaths (index)
+1 WWW https://family.meirwarcel.com/people/bajla-tygel
+1 FAMC @F33@
+0 @tperla@ INDI
+1 NAME Perla /Tygel/
+1 SEX F
+1 NOTE Died 1850, Warsaw
+1 NOTE Pinkus’s sister. She lived three months.
+1 NOTE Source: JRI-Poland, Warsaw deaths (index)
+1 WWW https://family.meirwarcel.com/people/perla-tygel
+1 FAMC @F33@
+0 @tmosiek@ INDI
+1 NAME Mosiek /Tygel/
+1 SEX M
+1 NOTE Died 1851, Warsaw
+1 NOTE Pinkus’s brother. He lived two months.
+1 NOTE Source: JRI-Poland, Warsaw deaths (index)
+1 WWW https://family.meirwarcel.com/people/mosiek-tygel
+1 FAMC @F33@
+0 @tabraham@ INDI
+1 NAME Abraham /Tygel/
+1 SEX M
+1 NOTE Died 1852, Warsaw
+1 NOTE Pinkus’s brother. He lived two months.
+1 NOTE Source: JRI-Poland, Warsaw deaths (index)
+1 WWW https://family.meirwarcel.com/people/abraham-tygel
+1 FAMC @F33@
+0 @tlaja@ INDI
+1 NAME Laja /Tygel/
+1 SEX F
+1 NOTE Of Warsaw
+1 NOTE Pinkus’s sister.
+1 NOTE Source: JRI-Poland, Warsaw registers (index)
+1 WWW https://family.meirwarcel.com/people/laja-tygel
+1 FAMC @F33@
+0 @tlewek@ INDI
+1 NAME Lewek /Tygel/
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC Warsaw
+1 NOTE Born 1860, Warsaw
+1 NOTE Pinkus’s brother.
+1 NOTE Source: JRI-Poland, Warsaw births (index)
+1 WWW https://family.meirwarcel.com/people/lewek-tygel
+1 FAMC @F33@
+0 @wicek@ INDI
+1 NAME Icek Hersz /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1873
+2 PLAC Końskie
+1 NOTE Born 1873, Końskie
+1 NOTE Abram’s brother. The index spells him Worcal.
+1 NOTE Source: Końskie births 1873, no. 8 (index)
+1 WWW https://family.meirwarcel.com/people/icek-hersz-wurcel
+1 FAMC @F9@
+0 @wbina@ INDI
+1 NAME Bina /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 1879
+2 PLAC Piotrków
+1 NOTE Born 1879, Piotrków
+1 NOTE Very probably Abram’s sister. She married Judel Gellade. Her son was called Berek and a Mirla Gellade was born in 1920: the names of Abram’s parents. The index does not show her own parents.
+1 NOTE Source: Piotrków births 1879, no. 178 (index)
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 8215634
+1 WWW https://family.meirwarcel.com/people/bina-wurcel
+1 FAMC @F9@
+1 FAMS @F71@
+0 @wzlata@ INDI
+1 NAME Złata Ryfka /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 22 AUG 1850
+2 PLAC Piotrków
+1 NOTE Born 22 August 1850, Piotrków
+1 NOTE Berek’s sister, by the family tree on Geni. She married Moszek Abramowicz in 1871. In Łódź in 1919 they were Zofja and Maurycy, a lawyer.
+1 NOTE Source: Piotrków births 1850, no. 132 (index)
+1 NOTE Source: Piotrków marriages 1871, no. 60 (index)
+1 WWW https://family.meirwarcel.com/people/zlata-ryfka-wurcel-later-zofja-abramowicz
+1 FAMC @F10@
+0 @wchuna@ INDI
+1 NAME Chuna /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 4 MAR 1902
+1 NOTE Born 4 March 1902
+1 NOTE Moszek Majer’s son. Left an orphan at 16, with his brother Abram.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/chuna-wurcel
+1 FAMC @F59@
+0 @wsimcha@ INDI
+1 NAME Simcha /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1 MAY 1904
+1 DEAT
+2 DATE 1 OCT 1918
+2 PLAC Łódź
+1 NOTE 1 May 1904 – 1 October 1918, Łódź
+1 NOTE Moszek Majer’s son. He died at 14, seven months after his father.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/simcha-wurcel
+1 FAMC @F59@
+0 @wabram@ INDI
+1 NAME Abram /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 12 MAR 1908
+1 NOTE Born 12 March 1908
+1 NOTE Moszek Majer’s son. Left an orphan at ten.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/abram-wurcel
+1 FAMC @F59@
+0 @wszewa@ INDI
+1 NAME Szewa /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 10 FEB 1913
+1 DEAT
+2 DATE 17 OCT 1917
+2 PLAC Łódź
+1 NOTE 10 February 1913 – 17 October 1917, Łódź
+1 NOTE Moszek Majer’s daughter. She died at four, three weeks before her mother.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/szewa-wurcel
+1 FAMC @F59@
+0 @wmordcha@ INDI
+1 NAME Mordcha /Wurcel/
+1 SEX M
+1 NOTE Born 1906 or 1919
+1 NOTE Child of Szlama Dawid and Hena. The registration card says 1906, the birth registered in 1923 says 20 June 1919. The Łódź ghetto had a Mordka Wurcel, a tailor, born on 20 June 1909, very probably him.
+2 CONC  His wife Sara Bach died there on 9 July 1940, four days after giving birth.
+1 NOTE Source: Łódź registration cards
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 2018788
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 6285408
+1 WWW https://family.meirwarcel.com/people/mordcha-mordka-wurcel
+1 FAMC @F60@
+1 FAMS @F72@
+0 @wchana@ INDI
+1 NAME Chana /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 1910
+1 DEAT
+2 DATE 18 DEC 1935
+2 PLAC Łódź
+1 NOTE 1910 – 18 December 1935, Łódź
+1 NOTE Szlama Dawid’s daughter.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/chana-wurcel-1910
+1 FAMC @F60@
+0 @wgitel@ INDI
+1 NAME Gitel /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 1912
+1 NOTE Born 1912
+1 NOTE Szlama Dawid’s daughter.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/gitel-wurcel
+1 FAMC @F60@
+0 @wberek@ INDI
+1 NAME Berek /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1916
+1 NOTE Born 1916
+1 NOTE Szlama Dawid’s son. He carried his grandfather’s name.
+1 NOTE Source: Łódź registration cards
+1 WWW https://family.meirwarcel.com/people/berek-wurcel
+1 FAMC @F60@
+0 @wmojsze@ INDI
+1 NAME Mojsze Majer /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1922
+1 DEAT
+2 DATE 13 MAY 1941
+2 PLAC Łódź ghetto
+1 NOTE 10 January 1922 – 13 May 1941, Łódź ghetto
+1 NOTE Szlama Dawid’s son, a labourer. He died at 19 at Bleigasse 9. His grave is listed in section P IV, no. 322.
+1 NOTE Source: Łódź cemetery register
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 6297342
+1 WWW https://family.meirwarcel.com/people/mojsze-majer-wurcel
+1 FAMC @F60@
+0 @eliba@ INDI
+1 NAME Liba /Epsztajn/
+1 SEX F
+1 NOTE Married 1861, Stryków
+1 NOTE Michał’s sister, named after her grandmother. She married Szmerel Olszer.
+1 NOTE Source: Stryków marriages 1861 (index)
+1 WWW https://family.meirwarcel.com/people/liba-epsztajn
+1 FAMC @F17@
+1 FAMS @F63@
+0 @elewek@ INDI
+1 NAME Lewek /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 1843
+2 PLAC Stryków
+1 NOTE Born 1843, Stryków
+1 NOTE Michał’s brother. He moved to Częstochowa.
+1 NOTE Source: Stryków births 1843 (index)
+1 WWW https://family.meirwarcel.com/people/lewek-epsztajn
+1 FAMC @F17@
+1 FAMS @F61@
+0 @ehaim@ INDI
+1 NAME Chaim /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 1845
+2 PLAC Stryków
+1 NOTE Born 1845, Stryków
+1 NOTE Michał’s brother.
+1 NOTE Source: Stryków births 1845 (index)
+1 WWW https://family.meirwarcel.com/people/chaim-epsztajn
+1 FAMC @F17@
+0 @gehenoch@ INDI
+1 NAME Henoch /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 24 APR 1877
+2 PLAC Częstochowa
+1 NOTE Born 24 April 1877, Częstochowa
+1 NOTE Lewek and Rajzla Herszlikowicz’s son. Rywka’s first cousin.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/henoch-epsztajn
+1 FAMC @F61@
+0 @gebluma@ INDI
+1 NAME Bluma /Epsztajn/
+1 SEX F
+1 BIRT
+2 DATE 23 DEC 1886
+2 PLAC Częstochowa
+1 NOTE Born 23 December 1886, Częstochowa
+1 NOTE Lewek and Rajzla’s daughter.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/bluma-epsztajn
+1 FAMC @F61@
+0 @gelajzer@ INDI
+1 NAME Lajzer /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 16 APR 1893
+2 PLAC Częstochowa
+1 NOTE Born 16 April 1893, Częstochowa
+1 NOTE Lewek and Rajzla’s son. The tree gives Chana the same birthday, so they were probably twins.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/lajzer-epsztajn
+1 FAMC @F61@
+0 @gechana@ INDI
+1 NAME Chana /Epsztajn/
+1 SEX F
+1 BIRT
+2 DATE 16 APR 1893
+2 PLAC Częstochowa
+1 NOTE Born 16 April 1893, Częstochowa
+1 NOTE Lewek and Rajzla’s daughter, probably Lajzer’s twin.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/chana-epsztajn
+1 FAMC @F61@
+0 @gegolda@ INDI
+1 NAME Golda /Epsztajn/
+1 SEX F
+1 BIRT
+2 DATE 1892
+2 PLAC Stryków
+1 NOTE Born 1892, Stryków
+1 NOTE Ezryel’s daughter. Rywka’s first cousin.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/golda-epsztajn
+1 FAMC @F62@
+0 @geudla@ INDI
+1 NAME Udla /Olszer/
+1 SEX F
+1 BIRT
+2 DATE 1862
+2 PLAC Stryków
+1 NOTE Born 1862, Stryków
+1 NOTE Liba and Szmerel’s daughter. She was given the first name of her great-grandmother Udla Pomeranc, who died that year.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/udla-olszer
+1 FAMC @F63@
+0 @eezryel@ INDI
+1 NAME Ezryel /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 1851
+2 PLAC Stryków
+1 NOTE Born 1851, Stryków
+1 NOTE Michał’s brother.
+1 NOTE Source: Stryków births 1851 (index)
+1 WWW https://family.meirwarcel.com/people/ezryel-epsztajn
+1 FAMC @F17@
+1 FAMS @F62@
+0 @etowia@ INDI
+1 NAME Towia /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE ABT 1856
+1 NOTE Born about 1856
+1 NOTE Michał’s brother. Later in Łęczyca.
+1 NOTE Source: JRI-Poland, Stryków registers (index)
+1 WWW https://family.meirwarcel.com/people/towia-epsztajn
+1 FAMC @F17@
+0 @efaywie@ INDI
+1 NAME Faywie /Epsztajn/
+1 SEX M
+1 BIRT
+2 DATE 1857
+2 PLAC Stryków
+1 NOTE Born 1857, Stryków
+1 NOTE Michał’s brother.
+1 NOTE Source: Stryków births 1857 (index)
+1 WWW https://family.meirwarcel.com/people/faywie-epsztajn
+1 FAMC @F17@
+0 @eestera@ INDI
+1 NAME Estera Malka /Epsztajn/
+1 SEX F
+1 NOTE Died 1860, Stryków
+1 NOTE Michał’s sister.
+1 NOTE Source: Stryków deaths 1860 (index)
+1 WWW https://family.meirwarcel.com/people/estera-malka-epsztajn
+1 FAMC @F17@
+0 @fabram@ INDI
+1 NAME Abram /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 22 AUG 1860
+2 PLAC Mława
+1 NOTE Born 22 August 1860, Mława
+1 NOTE Icek’s elder brother, named after Perla’s father.
+1 NOTE Source: Mława births 1860, no. 58
+1 WWW https://family.meirwarcel.com/people/abram-fabian
+1 FAMC @F23@
+0 @rbeniamin@ INDI
+1 NAME Beniamin /Rosen/
+1 SEX M
+1 NOTE Birth registered 1 August 1824, Mława
+1 NOTE Perla’s brother.
+1 NOTE Source: Mława births 1824, no. 117
+1 WWW https://family.meirwarcel.com/people/beniamin-rosen
+1 FAMC @F26@
+0 @rrojza@ INDI
+1 NAME Rojza Laja /Rosen/
+1 SEX F
+1 BIRT
+2 DATE 15 JUL 1829
+1 DEAT
+2 DATE 4 NOV 1858
+2 PLAC Mława
+1 NOTE 15 July 1829 – 4 November 1858, Mława
+1 NOTE Perla’s elder sister, and Fajbuś’s first wife. She left two children.
+1 NOTE Source: Mława births 1829, no. 27
+1 NOTE Source: Mława deaths 1858, no. 34
+1 WWW https://family.meirwarcel.com/people/rojza-laja-rosen
+1 FAMC @F26@
+0 @restera@ INDI
+1 NAME Estera /Rosen/
+1 SEX F
+1 BIRT
+2 DATE ABT 1833
+2 PLAC Mława
+1 NOTE Born about 1833, Mława
+1 NOTE Perla’s sister. She married Josef Icek Kant in 1852.
+1 NOTE Source: Mława deaths 1840, no. 3
+1 NOTE Source: Mława marriages 1852, no. 7 (index)
+1 WWW https://family.meirwarcel.com/people/estera-rosen
+1 FAMC @F26@
+0 @bhawa@ INDI
+1 NAME Hawa /Bajłowicz/
+1 SEX F
+1 NOTE A child in 1864, Mława
+1 NOTE Named in Abram Mosiek’s death record as one of his five young children.
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/hawa-bajlowicz
+1 FAMC @F28@
+0 @bszyja@ INDI
+1 NAME Szyja /Bajłowicz/
+1 SEX M
+1 NOTE A child in 1864, Mława
+1 NOTE Named in Abram Mosiek’s death record as one of his five young children.
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/szyja-bajlowicz
+1 FAMC @F28@
+0 @bicka@ INDI
+1 NAME Icka /Bajłowicz/
+1 SEX M
+1 NOTE A child in 1864, Mława
+1 NOTE Named in Abram Mosiek’s death record as one of his five young children.
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/icka-bajlowicz
+1 FAMC @F28@
+0 @bpessa@ INDI
+1 NAME Pessa Raszka /Bajłowicz/
+1 SEX F
+1 NOTE A child in 1864, Mława
+1 NOTE Named in Abram Mosiek’s death record as one of his five young children.
+1 NOTE Source: Mława deaths 1864, no. 56
+1 WWW https://family.meirwarcel.com/people/pessa-raszka-bajlowicz
+1 FAMC @F28@
+0 @mabraham@ INDI
+1 NAME Abraham /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1838
+2 PLAC Piotrków
+1 NOTE Born 1838, Piotrków
+1 NOTE Berek’s eldest brother.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/abraham-wurcel
+1 FAMC @F10@
+0 @mszaja@ INDI
+1 NAME Izrael Szaja /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1840
+2 PLAC Piotrków
+1 NOTE Born 1840, Piotrków
+1 NOTE Berek’s brother.
+1 NOTE Source: Family tree on Geni
+1 NOTE Source: Piotrków births 1840, no. 102 (index)
+1 WWW https://family.meirwarcel.com/people/izrael-szaja-wurcel
+1 FAMC @F10@
+0 @mbinem@ INDI
+1 NAME Binem /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1844
+2 PLAC Piotrków
+1 DEAT
+2 DATE 6 FEB 1920
+2 PLAC Radomsko
+1 NOTE 1844, Piotrków – 6 February 1920, Radomsko
+1 NOTE Berek’s brother. In 1863 he married Ruchla Bugajska in Radomsko. His gravestone is recorded in the Jewish cemetery of Radomsko, row p10, no. 33: Simcha Binem, son of Moshe Meir. Ruchla, daughter of Me
+2 CONC shulam Feivel Bugajski, very probably lies there too. She died on 15 October 1903.
+1 NOTE Source: Family tree on Geni
+1 NOTE Source: Radomsko Jewish cemetery list, ids 130950, 136454 and 132019 (cemetery.jewish.org.pl)
+1 NOTE Source: Piotrków births 1844, no. 73 (index)
+1 NOTE Source: Radomsko marriages 1863 (index)
+1 WWW https://family.meirwarcel.com/people/binem-wurcel
+1 FAMC @F10@
+1 FAMS @F65@
+0 @mbina@ INDI
+1 NAME Bina Rojze /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 1847
+2 PLAC Piotrków
+1 NOTE Born 1847, Piotrków
+1 NOTE Berek’s sister.
+1 NOTE Source: Family tree on Geni
+1 NOTE Source: Piotrków births 1847, no. 30 (index)
+1 WWW https://family.meirwarcel.com/people/bina-rojze-wurcel
+1 FAMC @F10@
+0 @mruchla@ INDI
+1 NAME Ruchla Dwojra Wurcel /Fenigsztejn/
+1 SEX F
+1 DEAT
+2 DATE 19 JUN 1940
+2 PLAC Łódź ghetto
+1 NOTE 1861 or 1863, Piotrków – 19 June 1940, Łódź ghetto
+1 NOTE Berek’s sister. A housewife, she died in the ghetto. Her death notice names her parents as Moszek and Chana Wurcel. The tree on Geni makes her the daughter of the second wife, Hawa, and the dates fit 
+2 CONC that better: Chana Laja died in 1853.
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 6284901
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/ruchla-dwojra-wurcel-fenigsztejn
+1 FAMC @F64@
+0 @bestera@ INDI
+1 NAME Chaja Estera /Wurcel/
+1 SEX F
+1 NOTE 1872–1873
+1 NOTE Binem’s daughter. She died as a baby.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/chaja-estera-wurcel
+1 FAMC @F65@
+0 @bicyk@ INDI
+1 NAME Icyk Majer /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1874
+1 NOTE Born 1874
+1 NOTE Binem’s son.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/icyk-majer-wurcel
+1 FAMC @F65@
+0 @bmojsiej@ INDI
+1 NAME Mojsiej /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1876
+2 PLAC Radomsko
+1 DEAT
+2 DATE 1957
+2 PLAC Brussels
+1 NOTE About 1876, Radomsko – 1957, Brussels
+1 NOTE Binem’s son, so a first cousin of Abram. He married Blima Przechocka and was the father of Hercel, Fajwel and Hanelah. The tree on Geni places him in Belgium and gives him four children. His granddaug
+2 CONC hter Bluma confirms Belgium: in 1957 he brought Hercel and Mariam there, and a photo shows him in Brussels that year. His birth is indexed in Radomsko in 1876, not 1874.
+1 NOTE Source: Barbara Urbas, USC Shoah Foundation interview 22035
+1 NOTE Source: Family tree on Geni
+1 NOTE Source: Radomsko births 1876, no. 110 (JRI-Poland index)
+1 NOTE Source: Auschwitz death register 32679/1942 (Yad Vashem)
+1 WWW https://family.meirwarcel.com/people/mojsiej-wurcel
+1 FAMC @F65@
+1 FAMS @F66@
+0 @bhercel@ INDI
+1 NAME Hercel /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 15 APR 1899
+2 PLAC Radomsko
+1 DEAT
+2 DATE JUN 1977
+2 PLAC United States
+1 NOTE 15 April 1899, Radomsko – June 1977, United States
+1 NOTE Fajwel’s brother and Dawid’s second cousin, a grain dealer. He hid his wife Mariam and their three children on farms, then bought them places in the Częstochowa arms camp. All five survived. In 1957 h
+2 CONC is father Mojsiej brought him and Mariam to Belgium, where he was mashgiach at a synagogue. Mariam died in Belgium. Hercel died in America, where Bluma lived. He also had a younger son, not named here
+2 CONC .
+1 NOTE Source: US Social Security death index, June 1977
+1 NOTE Source: Włoszczowa municipal court, file 1694 (CRARG)
+1 NOTE Source: Barbara Urbas, USC Shoah Foundation interview 22035
+1 NOTE Source: ’45 Aid Society, memorial quilt
+1 NOTE Source: Hasag Pelcery prisoners’ list (CRARG)
+1 WWW https://family.meirwarcel.com/people/hercel-wurcel
+1 FAMC @F66@
+1 FAMS @F67@
+0 @bbronia@ INDI
+1 NAME Bronia Wurcel /Krzeszower/
+1 SEX F
+1 BIRT
+2 DATE 25 DEC 1925
+2 PLAC Radomsko
+1 NOTE 25 December 1925, Radomsko – before October 2008
+1 NOTE Hercel’s daughter, a seamstress in the Częstochowa camp. After the war she was in a camp for survivors near Munich, where Bluma joined her. She later lived in Belgium and died there.
+1 NOTE Source: Hasag Pelcery prisoners’ list (CRARG)
+1 NOTE Source: Barbara Urbas, USC Shoah Foundation interview 22035
+1 NOTE Source: Boston Globe, 18 October 2008
+1 WWW https://family.meirwarcel.com/people/bronia-wurcel-krzeszower
+1 FAMC @F67@
+0 @bbluma@ INDI
+1 NAME Bluma Wurcel /Urbas/
+1 SEX F
+1 BIRT
+2 DATE 2 MAY 1926
+2 PLAC Radomsko
+1 DEAT
+2 DATE 17 OCT 2008
+1 NOTE 2 May 1926, Radomsko – 17 October 2008
+1 NOTE Hercel’s daughter, named after his mother Blima. Hidden on farms, then in the Częstochowa camp. Flown to England in August 1945 with “the Boys”. Married Binem Urbas at Föhrenwald and settled near Bost
+2 CONC on. She recorded her story in 1996.
+1 NOTE Source: USC Shoah Foundation interview 22035
+1 NOTE Source: ’45 Aid Society
+1 NOTE Source: Boston Globe, 18 October 2008
+1 NOTE Source: Yad Vashem 14499806
+1 WWW https://family.meirwarcel.com/people/bluma-barbara-wurcel-urbas
+1 FAMC @F67@
+0 @bhanela@ INDI
+1 NAME Hanelah Wurcel /Zomberk/
+1 SEX F
+1 NOTE Dates not known
+1 NOTE Sister of Hercel and Fajwel. Known only from her niece Bluma’s interview. She may be the Chana Sura Wurcel born in Radomsko in 1896. That is a guess from the name.
+1 NOTE Source: Barbara Urbas, USC Shoah Foundation interview 22035
+1 WWW https://family.meirwarcel.com/people/hanelah-wurcel-zomberk
+1 FAMC @F66@
+0 @bnatan@ INDI
+1 NAME Natan /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 30 JUN 1902
+2 PLAC Radomsko
+1 NOTE Born 30 June 1902, Radomsko
+1 NOTE A merchant, at Narutowicza 26 in Radomsko in 1939. Probably a brother of Hercel and Fajwel, named after Blima’s father, Nuta. That is a guess from the names.
+1 NOTE Source: Radomsko identity cards 1935 and residents 1939 (CRARG)
+1 WWW https://family.meirwarcel.com/people/natan-wurcel
+1 FAMC @F66@
+0 @bbinem2@ INDI
+1 NAME Binem /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1920
+2 PLAC Radomsko
+1 NOTE Born about 1920, Radomsko
+1 NOTE A painter, 19 in 1939, living with Herszlik at Reymonta 20. Very probably his son, named after old Binem, who died in February 1920.
+1 NOTE Source: Radomsko residents 1939 (CRARG)
+1 WWW https://family.meirwarcel.com/people/binem-wurcel-1920
+1 FAMC @F68@
+0 @bfajwel@ INDI
+1 NAME Fajwel /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 20 JAN 1905
+2 PLAC Radomsko
+1 DEAT
+2 DATE 25 SEP 1942
+2 PLAC Auschwitz
+1 NOTE 20 January 1905, Radomsko – 25 September 1942, Auschwitz
+1 NOTE A driver, and Dawid’s second cousin. He lived in Liège and then Antwerp with his wife Perla Tuchklaper, born in 1902. Both were deported on 25 August 1942 with their two children. That he is this Mojs
+2 CONC iej’s son is almost certain: the register names his father Mozes.
+1 NOTE Source: Transport list V, no. 452 (Yad Vashem)
+1 NOTE Source: Auschwitz death register 32679/1942 (Yad Vashem)
+1 NOTE Source: Antwerp file 481#208392
+1 WWW https://family.meirwarcel.com/people/fajwel-wurcel
+1 FAMC @F66@
+1 FAMS @F69@
+0 @bberta@ INDI
+1 NAME Berta /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 21 MAY 1928
+2 PLAC Liège
+1 NOTE 21 May 1928, Liège – deported 25 August 1942, aged 14
+1 NOTE Fajwel and Perla’s daughter. Murdered with her parents and brother.
+1 NOTE Source: Transport list V (Yad Vashem)
+1 NOTE Source: Antwerp file 481#208392
+1 WWW https://family.meirwarcel.com/people/berta-wurcel
+1 FAMC @F69@
+0 @bbernhard@ INDI
+1 NAME Bernhard /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1931
+2 PLAC Antwerp
+1 NOTE 1931, Antwerp – deported 25 August 1942, aged 11
+1 NOTE A schoolboy, on the same transport as Fajwel, Perla and Berta. Very probably their son.
+1 NOTE Source: Transport list V (Yad Vashem)
+1 WWW https://family.meirwarcel.com/people/bernhard-wurcel
+1 FAMC @F69@
+0 @bherszlik@ INDI
+1 NAME Herszlik /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE ABT 1881
+2 PLAC Radomsko
+1 NOTE Born about 1881, Radomsko
+1 NOTE Binem’s son. A merchant, still in Radomsko in 1939, at Reymonta 20.
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/herszlik-wurcel
+1 FAMC @F65@
+1 FAMS @F68@
+0 @wasz@ INDI
+1 NAME Szajndla /Warszawski/
+1 SEX F
+1 BIRT
+2 DATE 1897
+1 NOTE Born 1897
+1 NOTE Chana’s daughter.
+1 NOTE Source: JRI-Poland index
+1 WWW https://family.meirwarcel.com/people/szajndla-warszawski
+1 FAMC @F70@
+0 @wanoach@ INDI
+1 NAME Avraham Noach /Warszawski/
+1 SEX M
+1 BIRT
+2 DATE 1900
+1 DEAT
+2 DATE 11 AUG 1942
+1 NOTE 1900 – 11 August 1942
+1 NOTE Chana’s son. His gravestone calls him Avraham Waks, “an activist and fighter for the workers”.
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Gravestone
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/avraham-noach-warszawski-waks
+1 FAMC @F70@
+0 @wszpr@ INDI
+1 NAME Szprynca /Warszawski/
+1 SEX F
+1 BIRT
+2 DATE 1901
+1 DEAT
+2 DATE ABT 1942
+1 NOTE 1901 – about 1942
+1 NOTE Chana’s daughter.
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/szprynca-warszawski
+1 FAMC @F70@
+0 @wjoach@ INDI
+1 NAME Joachim Jakow /Warszawski/
+1 SEX M
+1 BIRT
+2 DATE 10 JAN 1903
+2 PLAC Sosnowiec
+1 DEAT
+2 DATE AUG 1942
+2 PLAC Auschwitz
+1 NOTE 10 January 1903, Sosnowiec – August 1942, Auschwitz
+1 NOTE Chana’s son, an upholsterer in Paris and a volunteer in the French army. Arrested on 14 May 1941, held at Pithiviers, deported on convoy 4 on 25 June 1942.
+1 NOTE Source: Page of testimony by his son, Yad Vashem, 2001
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/joachim-jakow-warszawski
+1 FAMC @F70@
+0 @wjosef@ INDI
+1 NAME Josef /Warszawski/
+1 SEX M
+1 BIRT
+2 DATE 11 DEC 1904
+2 PLAC Sosnowiec
+1 DEAT
+2 DATE 22 APR 1977
+2 PLAC Campo Grande, Brazil
+1 NOTE 11 December 1904, Sosnowiec – 22 April 1977, Campo Grande, Brazil
+1 NOTE Chana’s son. He went to Brazil and died there.
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/josef-warszawski
+1 FAMC @F70@
+0 @wrivka@ INDI
+1 NAME Rywka /Warszawski/
+1 SEX F
+1 BIRT
+2 DATE 1909
+2 PLAC Sosnowiec
+1 DEAT
+2 DATE 12 OCT 1983
+2 PLAC Israel
+1 NOTE 1909, Sosnowiec – 12 October 1983, Israel
+1 NOTE Chana’s daughter. She came to Israel.
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/rywka-warszawski-later-lasocki
+1 FAMC @F70@
+0 @wsura@ INDI
+1 NAME Sura /Warszawski/
+1 SEX F
+1 BIRT
+2 DATE 1910
+1 DEAT
+2 DATE ABT 1942
+1 NOTE 1910 – about 1942
+1 NOTE Chana’s daughter.
+1 NOTE Source: JRI-Poland index
+1 NOTE Source: Family tree on Geni
+1 WWW https://family.meirwarcel.com/people/sura-warszawski-later-korman
+1 FAMC @F70@
+0 @wmirla@ INDI
+1 NAME Mirla /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1919
+2 PLAC Łódź
+1 NOTE Born 15 September 1919, Łódź
+1 NOTE Szlama Dawid’s daughter, named after her grandmother. Very probably the mother of little Hena. In the ghetto she brought up a younger sister too. Her fate is not known.
+1 NOTE Source: Łódź births 1923
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 2018787
+1 WWW https://family.meirwarcel.com/people/mirla-wurcel
+1 FAMC @F60@
+1 FAMS @F73@
+0 @wbgellade@ INDI
+1 NAME Berek /Gellade/
+1 SEX M
+1 BIRT
+2 DATE 1910
+2 PLAC Łódź
+1 NOTE Born 1910, Łódź
+1 NOTE Bina’s son. He survived, and registered in Warsaw on 4 August 1945. Before the war he lived on Ogrodowa Street.
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 8215634
+1 WWW https://family.meirwarcel.com/people/berek-gellade
+1 FAMC @F71@
+0 @wmbaby@ INDI
+1 NAME A baby /boy/
+1 SEX M
+1 DEAT
+2 DATE 5 SEP 1940
+2 PLAC Łódź ghetto
+1 NOTE 5 July – 5 September 1940, Łódź ghetto
+1 NOTE Son of Mordka Wurcel and Sara Bach. His mother died when he was four days old. The record gives him no name.
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 6287316
+1 WWW https://family.meirwarcel.com/people/a-baby-boy
+1 FAMC @F72@
+0 @whena@ INDI
+1 NAME Hena /Wurcel/
+1 SEX F
+1 BIRT
+2 DATE 1939
+1 DEAT
+2 DATE 24 FEB 1943
+2 PLAC Łódź ghetto
+1 NOTE 1939 – 24 February 1943, Łódź ghetto
+1 NOTE Very probably Mirla’s daughter, named after her grandmother Hena. They lived in the same flat.
+1 NOTE Source: Łódź cemetery register
+1 NOTE Source: US Holocaust Memorial Museum, names database, record 8613467
+1 WWW https://family.meirwarcel.com/people/hena-wurcel
+1 FAMC @F73@
+0 @philip@ INDI
+1 NAME Philip /Swaab/
+1 SEX M
+1 DEAT
+2 DATE 1997
+1 NOTE Amsterdam – 1997
+1 NOTE Berta’s husband.
+1 NOTE Source: Swiss Federal Archives
+1 NOTE Source: A family memoir in French
+1 NOTE Source: Kazerne Dossin, Swaab-Tygel collection
+1 WWW https://family.meirwarcel.com/people/philip-swaab-flup
+1 FAMS @F75@
+0 @israel@ INDI
+1 NAME Israel Yitzchak /Tyberg/
+1 SEX M
+1 NOTE Died 2 May 1990, Montreal
+1 NOTE Dina’s husband, an engraver. The police wrote his name Srul Icek or Sral Ysek, which is Israel Yitzchak in Yiddish. The family still remembers the name.
+1 NOTE Source: FelixArchief, Antwerp, foreigners’ files 159518 and 174178
+1 NOTE Source: The Gazette, Montreal, death notice, May 1990
+1 NOTE Source: USC Shoah Foundation, interview 41884
+1 NOTE Source: Family memory, told in December 2026
+1 WWW https://family.meirwarcel.com/people/israel-yitzchak-tyberg
+1 FAMS @F48@
+0 @salomon@ INDI
+1 NAME Shmuel /Fabian/
+1 SEX M
+1 BIRT
+2 DATE 1927
+2 PLAC Antwerp
+1 NOTE Born 1927, Antwerp; reached Switzerland in 1942 and Palestine in 1945
+1 NOTE Chana Lea’s son, and the only one of her children known to have lived. He got through to Switzerland, landed in Palestine on 11 September 1945, and later lived in Bnei Brak with his wife Yaffa. His co
+2 CONC usin Zvi Tyberg names him and shows his photo from the 1960s. That Salomon and Shmuel are one person is as good as certain, but not written on any paper found so far. His own story is still missing.
+1 NOTE Source: Swiss Federal Archives, file N06348
+1 NOTE Source: USC Shoah Foundation, interview 41884, index
+1 WWW https://family.meirwarcel.com/people/shmuel-salomon-fabian
+1 FAMC @F49@
+0 @dawids@ INDI
+1 NAME Dawid /Wurcel/
+1 SEX M
+1 BIRT
+2 DATE 1930
+2 PLAC Łódź
+1 NOTE Born 1930, Łódź
+1 NOTE Szmil and Tauba Ruchla’s son. Their marriage record of 1931 names him.
+1 NOTE Source: Marriage record, 1931 no. 908
+1 WWW https://family.meirwarcel.com/people/dawid-wurcel
+1 FAMC @F74@
+0 @bberek@ INDI
+1 NAME Berek /Wurzel/
+1 SEX M
+1 BIRT
+2 DATE 1930
+2 PLAC Radomsko
+1 NOTE Born 1930, Radomsko
+1 NOTE Hercel and Mariam’s son, brother of Bronia and Bluma. He was living in Manchester in 2008, by his sister’s obituary.
+1 NOTE Source: USC Shoah Foundation, interview 22035, index
+1 NOTE Source: Boston Globe, 18 October 2008
+1 WWW https://family.meirwarcel.com/people/berek-wurzel
+1 FAMC @F67@
+0 @F1@ FAM
+1 HUSB @andre@
+1 WIFE @osnat@
+1 CHIL @me@
+0 @F2@ FAM
+1 HUSB @meirw@
+1 WIFE @eug@
+1 CHIL @andre@
+0 @F3@ FAM
+1 HUSB @moshe@
+1 WIFE @leah@
+1 CHIL @osnat@
+0 @F4@ FAM
+1 HUSB @yaakov@
+1 WIFE @nisa@
+1 CHIL @moshe@
+1 CHIL @lahder@
+1 CHIL @shaul@
+0 @F5@ FAM
+1 HUSB @haim@
+1 WIFE @shalbia@
+1 CHIL @leah@
+1 CHIL @raphael@
+1 CHIL @jacqueline@
+1 CHIL @funed@
+0 @F6@ FAM
+1 HUSB @dawid@
+1 WIFE @rywka@
+1 CHIL @meirw@
+1 CHIL @rosa@
+1 CHIL @micky@
+1 CHIL @baruch@
+0 @F7@ FAM
+1 HUSB @avrom@
+1 WIFE @chawa@
+1 CHIL @eug@
+1 CHIL @berta@
+0 @F8@ FAM
+1 HUSB @abram@
+1 WIFE @udel@
+1 CHIL @dawid@
+1 CHIL @izak@
+1 CHIL @sara@
+1 CHIL @szmil@
+1 CHIL @hanna@
+0 @F9@ FAM
+1 HUSB @berek@
+1 WIFE @mirla@
+1 CHIL @abram@
+1 CHIL @chana@
+1 CHIL @moszek2@
+1 CHIL @szlama@
+1 CHIL @wicek@
+1 CHIL @wbina@
+0 @F10@ FAM
+1 HUSB @moszek@
+1 WIFE @chanal@
+1 CHIL @berek@
+1 CHIL @wzlata@
+1 CHIL @mabraham@
+1 CHIL @mszaja@
+1 CHIL @mbinem@
+1 CHIL @mbina@
+0 @F11@ FAM
+1 HUSB @srulg@
+1 WIFE @chajag@
+1 CHIL @mirla@
+0 @F12@ FAM
+1 HUSB @hiler@
+1 WIFE @hanar@
+1 CHIL @srulg@
+0 @F13@ FAM
+1 HUSB @lejzorg@
+1 WIFE @hendlag@
+1 CHIL @chajag@
+0 @F14@ FAM
+1 HUSB @dawidg@
+1 WIFE @lajag@
+1 CHIL @lejzorg@
+0 @F15@ FAM
+1 HUSB @lajbj@
+1 WIFE @szandlaj@
+1 CHIL @hendlag@
+0 @F16@ FAM
+1 HUSB @michal@
+1 WIFE @ruchel@
+1 CHIL @rywka@
+1 CHIL @lejb@
+1 CHIL @rachele@
+1 CHIL @cypra@
+0 @F17@ FAM
+1 HUSB @sender@
+1 WIFE @szajndla@
+1 CHIL @michal@
+1 CHIL @eliba@
+1 CHIL @elewek@
+1 CHIL @ehaim@
+1 CHIL @eezryel@
+1 CHIL @etowia@
+1 CHIL @efaywie@
+1 CHIL @eestera@
+0 @F18@ FAM
+1 HUSB @hersz@
+1 WIFE @liba@
+1 CHIL @sender@
+1 CHIL @jta@
+1 CHIL @blima@
+1 CHIL @abrami@
+0 @F19@ FAM
+1 HUSB @faywie@
+1 WIFE @udla@
+1 CHIL @szajndla@
+0 @F20@ FAM
+1 HUSB @abraamp@
+1 WIFE @malkap@
+1 CHIL @faywie@
+0 @F21@ FAM
+1 HUSB @chiel@
+1 WIFE @chaia@
+1 CHIL @avrom@
+1 CHIL @leybish@
+1 CHIL @icchok@
+1 CHIL @zelig@
+1 CHIL @chaskel@
+1 CHIL @eidel@
+0 @F22@ FAM
+1 HUSB @icek@
+1 WIFE @ruchlaw@
+1 CHIL @chawa@
+1 CHIL @rela@
+1 CHIL @dina@
+1 CHIL @sophie@
+1 CHIL @chanalea@
+1 CHIL @benny@
+0 @F23@ FAM
+1 HUSB @feiwich@
+1 WIFE @perel@
+1 CHIL @icek@
+1 CHIL @fabram@
+0 @F24@ FAM
+1 HUSB @schmoul@
+1 WIFE @beila@
+1 CHIL @ruchlaw@
+0 @F25@ FAM
+1 HUSB @beniaminf@
+1 WIFE @esteraf@
+1 CHIL @feiwich@
+0 @F26@ FAM
+1 HUSB @abrahamr@
+1 WIFE @rejla@
+1 CHIL @perel@
+1 CHIL @rbeniamin@
+1 CHIL @rrojza@
+1 CHIL @restera@
+0 @F27@ FAM
+1 HUSB @jozefr@
+1 WIFE @fajgar@
+1 CHIL @abrahamr@
+0 @F28@ FAM
+1 HUSB @abramb@
+1 WIFE @szyfra@
+1 CHIL @beila@
+1 CHIL @bhawa@
+1 CHIL @bszyja@
+1 CHIL @bicka@
+1 CHIL @bpessa@
+0 @F29@ FAM
+1 HUSB @joelb@
+1 WIFE @lajab@
+1 CHIL @abramb@
+0 @F30@ FAM
+1 HUSB @jakuba@
+1 WIFE @raszaa@
+1 CHIL @szyfra@
+0 @F31@ FAM
+1 HUSB @pinkus@
+1 WIFE @szejwa@
+1 CHIL @chiel@
+0 @F32@ FAM
+1 HUSB @zelikf@
+1 WIFE @gitlaf@
+1 CHIL @chaia@
+1 CHIL @cywiaf@
+1 CHIL @rechlaf@
+0 @F33@ FAM
+1 HUSB @dawidt@
+1 WIFE @ajdla@
+1 CHIL @pinkus@
+1 CHIL @tizrael@
+1 CHIL @tbajla@
+1 CHIL @tperla@
+1 CHIL @tmosiek@
+1 CHIL @tabraham@
+1 CHIL @tlaja@
+1 CHIL @tlewek@
+0 @F34@ FAM
+1 HUSB @pejsak@
+1 WIFE @estera@
+1 CHIL @szejwa@
+1 CHIL @sura@
+1 CHIL @hendla@
+1 CHIL @chaimf@
+1 CHIL @hanaf@
+1 CHIL @pesaf@
+0 @F35@ FAM
+1 HUSB @izrael@
+1 WIFE @chaja@
+1 CHIL @dawidt@
+1 CHIL @zelig1@
+0 @F36@ FAM
+1 HUSB @herszekk@
+1 WIFE @ruchlal@
+1 CHIL @ajdla@
+1 CHIL @majerb@
+1 CHIL @kabram@
+1 CHIL @kdawid@
+1 CHIL @klewek@
+1 CHIL @kjakob@
+1 CHIL @kjosek@
+1 CHIL @kryfka@
+0 @F37@ FAM
+1 HUSB @pinkus1@
+1 CHIL @izrael@
+0 @F38@ FAM
+1 HUSB @herszekc@
+1 WIFE @bajla@
+1 CHIL @chaja@
+0 @F39@ FAM
+1 HUSB @majerk@
+1 WIFE @lewia@
+1 CHIL @herszekk@
+0 @F40@ FAM
+1 HUSB @abraml@
+1 CHIL @lewia@
+0 @F41@ FAM
+1 HUSB @lewekf@
+1 WIFE @royzaf@
+1 CHIL @zelikf@
+1 CHIL @lipaf@
+1 CHIL @mindlaf@
+0 @F42@ FAM
+1 HUSB @mordkaf@
+1 CHIL @gitlaf@
+0 @F43@ FAM
+1 HUSB @lewek@
+1 CHIL @ruchlal@
+0 @F44@ FAM
+1 HUSB @herszekf@
+1 WIFE @chajaf@
+1 CHIL @pejsak@
+0 @F45@ FAM
+1 HUSB @wolf@
+1 WIFE @hena@
+1 CHIL @estera@
+0 @F46@ FAM
+1 HUSB @dawidc@
+1 WIFE @surabuna@
+1 CHIL @chajaf@
+0 @F47@ FAM
+1 WIFE @rela@
+1 CHIL @joseph@
+0 @F48@ FAM
+1 HUSB @israel@
+1 WIFE @dina@
+1 CHIL @samuel@
+1 CHIL @zvi@
+1 CHIL @tuvia@
+0 @F49@ FAM
+1 WIFE @chanalea@
+1 CHIL @iser@
+1 CHIL @josekchaim@
+1 CHIL @dwojra@
+1 CHIL @perla@
+1 CHIL @leonf@
+1 CHIL @bella@
+1 CHIL @salomon@
+0 @F50@ FAM
+1 HUSB @benny@
+1 WIFE @rosa@
+1 CHIL @renee@
+1 CHIL @daniel@
+0 @F51@ FAM
+1 HUSB @leybish@
+1 CHIL @gisella@
+1 CHIL @rachel@
+1 CHIL @sigis@
+0 @F52@ FAM
+1 HUSB @lejb@
+1 CHIL @lmala@
+0 @F53@ FAM
+1 HUSB @zelig1@
+1 CHIL @zruchla@
+1 CHIL @zpinkus@
+1 CHIL @binemt@
+1 CHIL @zichok@
+1 CHIL @zkielman@
+1 CHIL @zpessa@
+0 @F54@ FAM
+1 HUSB @binemt@
+1 CHIL @bbrajndla@
+1 CHIL @bkelman@
+1 CHIL @zelikp@
+0 @F55@ FAM
+1 HUSB @zelikp@
+1 CHIL @esthert@
+1 CHIL @blanchet@
+0 @F56@ FAM
+1 WIFE @blanchet@
+1 CHIL @micheleg@
+0 @F57@ FAM
+1 WIFE @esthert@
+1 CHIL @magdalith@
+1 CHIL @louisl@
+0 @F58@ FAM
+1 HUSB @moshe@
+1 CHIL @bruria@
+1 CHIL @masuda@
+0 @F59@ FAM
+1 HUSB @moszek2@
+1 CHIL @wchuna@
+1 CHIL @wsimcha@
+1 CHIL @wabram@
+1 CHIL @wszewa@
+0 @F60@ FAM
+1 HUSB @szlama@
+1 CHIL @wmordcha@
+1 CHIL @wchana@
+1 CHIL @wgitel@
+1 CHIL @wberek@
+1 CHIL @wmojsze@
+1 CHIL @wmirla@
+0 @F61@ FAM
+1 HUSB @elewek@
+1 CHIL @gehenoch@
+1 CHIL @gebluma@
+1 CHIL @gelajzer@
+1 CHIL @gechana@
+0 @F62@ FAM
+1 HUSB @eezryel@
+1 CHIL @gegolda@
+0 @F63@ FAM
+1 WIFE @eliba@
+1 CHIL @geudla@
+0 @F64@ FAM
+1 HUSB @moszek@
+1 CHIL @mruchla@
+0 @F65@ FAM
+1 HUSB @mbinem@
+1 CHIL @bestera@
+1 CHIL @bicyk@
+1 CHIL @bmojsiej@
+1 CHIL @bherszlik@
+0 @F66@ FAM
+1 HUSB @bmojsiej@
+1 CHIL @bhercel@
+1 CHIL @bhanela@
+1 CHIL @bnatan@
+1 CHIL @bfajwel@
+0 @F67@ FAM
+1 HUSB @bhercel@
+1 CHIL @bbronia@
+1 CHIL @bbluma@
+1 CHIL @bberek@
+0 @F68@ FAM
+1 HUSB @bherszlik@
+1 CHIL @bbinem2@
+0 @F69@ FAM
+1 HUSB @bfajwel@
+1 CHIL @bberta@
+1 CHIL @bbernhard@
+0 @F70@ FAM
+1 WIFE @chana@
+1 CHIL @wasz@
+1 CHIL @wanoach@
+1 CHIL @wszpr@
+1 CHIL @wjoach@
+1 CHIL @wjosef@
+1 CHIL @wrivka@
+1 CHIL @wsura@
+0 @F71@ FAM
+1 WIFE @wbina@
+1 CHIL @wbgellade@
+0 @F72@ FAM
+1 HUSB @wmordcha@
+1 CHIL @wmbaby@
+0 @F73@ FAM
+1 WIFE @wmirla@
+1 CHIL @whena@
+0 @F74@ FAM
+1 HUSB @szmil@
+1 CHIL @dawids@
+0 @F75@ FAM
+1 HUSB @philip@
+1 WIFE @berta@
+0 TRLR
