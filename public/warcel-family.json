@@ -157,7 +157,13 @@
     "FelixArchief Antwerp, foreigners’ file 206665",
     "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
    ],
-   "note": "Called Marcel or Maurice. His grandson Meir is named after him. An orphan from Łódź who took a false Dutch name to save himself and his little brother."
+   "note": "Called Marcel or Maurice. His grandson Meir is named after him. An orphan from Łódź who took a false Dutch name to save himself and his little brother.",
+   "namedAfter": {
+    "people": [
+     "moszek-majer-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "jenny-eugenie-tygel",
@@ -1033,7 +1039,13 @@
     "Warsaw births 1862, no. 184",
     "Gravestone, Putte"
    ],
-   "note": "Yechiel Tzvi on the gravestone at Putte, son of Pinchas. A Trisker Hasid. The birth record gives the same names and the matching year. He died in Antwerp of kidney disease. His address was in Anderlecht, Brussels."
+   "note": "Yechiel Tzvi on the gravestone at Putte, son of Pinchas. A Trisker Hasid. The birth record gives the same names and the matching year. He died in Antwerp of kidney disease. His address was in Anderlecht, Brussels.",
+   "namedAfter": {
+    "people": [
+     "herszek-kolmajster"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "chaia-sura-futerson",
@@ -1073,7 +1085,13 @@
     "Warsaw marriages 1862, no. 44",
     "Gravestone, Okopowa cemetery, section 45, row 10, no. 26"
    ],
-   "note": "The Pinchas on his son’s gravestone. His own stone says he worked nearly forty years at a Jewish school in Warsaw. He, Szejwa and both their families lived at no. 1433. They registered the marriage and their four-month-old son on the same day."
+   "note": "The Pinchas on his son’s gravestone. His own stone says he worked nearly forty years at a Jewish school in Warsaw. He, Szejwa and both their families lived at no. 1433. They registered the marriage and their four-month-old son on the same day.",
+   "namedAfter": {
+    "people": [
+     "pinkus"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "szejwa-fastag",
@@ -1567,7 +1585,13 @@
    "sources": [
     "Swiss Federal Archives, E4264#1985/196#7079* (file N05294)"
    ],
-   "note": "The youngest of the nine. He had his bar mitzvah in Geneva, moved to Israel and took the name Eyal. The Swiss knew him as Boris van Praag. In 1945 he was in the Youth Aliyah home at Bex, waiting for papers to Palestine."
+   "note": "The youngest of the nine. He had his bar mitzvah in Geneva, moved to Israel and took the name Eyal. The Swiss knew him as Boris van Praag. In 1945 he was in the Youth Aliyah home at Bex, waiting for papers to Palestine.",
+   "namedAfter": {
+    "people": [
+     "berek-izrael-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "berta-tygel",
@@ -1583,7 +1607,13 @@
    ],
    "certainty": "From records",
    "sources": [],
-   "note": "Eugenie’s elder sister. In January 1939, at 16, she asked to become Belgian. She married Philip Swaab on 9 June 1942 and crossed into Switzerland with him that autumn."
+   "note": "Eugenie’s elder sister. In January 1939, at 16, she asked to become Belgian. She married Philip Swaab on 9 June 1942 and crossed into Switzerland with him that autumn.",
+   "namedAfter": {
+    "people": [
+     "sura-bajla-bajlowicz"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "rela-fabian",
@@ -1600,7 +1630,13 @@
     "FelixArchief Antwerp, foreigners’ file 159518",
     "FelixArchief, Holocaust victims 2820"
    ],
-   "note": "Chawa’s sister. She plucked chickens for a living, and stayed in Antwerp with her father. Both were deported in October 1942."
+   "note": "Chawa’s sister. She plucked chickens for a living, and stayed in Antwerp with her father. Both were deported in October 1942.",
+   "namedAfter": {
+    "people": [
+     "rejla-szwarc"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "joseph-fabian",
@@ -1650,7 +1686,13 @@
    "married": [],
    "certainty": "From records",
    "sources": [],
-   "note": "The “Mully” of Dina’s letter. He lived in Montreal and died before his father. Of Israel Yitzchak’s family, he is the one André knew best."
+   "note": "The “Mully” of Dina’s letter. He lived in Montreal and died before his father. Of Israel Yitzchak’s family, he is the one André knew best.",
+   "namedAfter": {
+    "people": [
+     "schmoul-wielkobroda"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "zvi-tyberg",
@@ -1695,7 +1737,13 @@
     "FelixArchief, Borgerhout sheet 994#1147",
     "AJPN, arrests in Lyon"
    ],
-   "note": "Chawa’s youngest sister. She took the nine in at Lyon and was arrested there."
+   "note": "Chawa’s youngest sister. She took the nine in at Lyon and was arrested there.",
+   "namedAfter": {
+    "people": [
+     "szyfra-asz"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "chana-lea-fabian",
@@ -1791,7 +1839,13 @@
     "Transport list VI, no. 669, 29 August 1942 (Yad Vashem, Kazerne Dossin)",
     "FelixArchief, foreigners’ file 185137"
    ],
-   "note": "She worked as a tailor. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and sister. The transport list says born 1925, her police file 1923, so she was 17 or 19. No camp number is known. Most women on that train were killed on arrival, and probably she was too."
+   "note": "She worked as a tailor. Almost certainly one of the two sisters caught on the way to Brussels with their aunt Dina. Deported with her brother and sister. The transport list says born 1925, her police file 1923, so she was 17 or 19. No camp number is known. Most women on that train were killed on arrival, and probably she was too.",
+   "namedAfter": {
+    "people": [
+     "perel-perla-rosen"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "leon-fabian",
@@ -1827,7 +1881,13 @@
     "Memorial book Mecheln-Auschwitz 1942–1944, vol. 1",
     "Transport list XVII, no. 708, 31 October 1942 (Yad Vashem, Kazerne Dossin)"
    ],
-   "note": "A schoolgirl. Deported with her mother, whose number is next to hers. She was 11. The train reached Auschwitz on 3 November 1942, and they were almost certainly killed that day."
+   "note": "A schoolgirl. Deported with her mother, whose number is next to hers. She was 11. The train reached Auschwitz on 3 November 1942, and they were almost certainly killed that day.",
+   "namedAfter": {
+    "people": [
+     "sura-bajla-bajlowicz"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "benny-benzion-fabian",
@@ -1997,7 +2057,13 @@
    "married": [],
    "certainty": "From the family and earlier research",
    "sources": [],
-   "note": "Avrom’s sister. Mother of Regina Severin."
+   "note": "Avrom’s sister. Mother of Regina Severin.",
+   "namedAfter": {
+    "people": [
+     "ajdla-kolmajster"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "izak-wurcel",
@@ -2085,7 +2151,13 @@
     "Page of testimony by her grandson, Yad Vashem, 2001",
     "Family tree on Geni"
    ],
-   "note": "Abram’s sister. On 17 September 1895 she married Izrael Warszawski, a barber or merchant in Sosnowiec. She was living at 241 rue de Belleville, Paris, when the French police arrested her."
+   "note": "Abram’s sister. On 17 September 1895 she married Izrael Warszawski, a barber or merchant in Sosnowiec. She was living at 241 rue de Belleville, Paris, when the French police arrested her.",
+   "namedAfter": {
+    "people": [
+     "chana-laja-flato"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "moszek-majer-wurcel-1880",
@@ -2101,7 +2173,13 @@
    "sources": [
     "Łódź marriages 1906, no. 337"
    ],
-   "note": "A weaver. He died four months after his wife, Chaja Mirla Wajsfisz. Two of their children died in the same twelve months, and Chuna, 16, and Abram, 10, were left."
+   "note": "A weaver. He died four months after his wife, Chaja Mirla Wajsfisz. Two of their children died in the same twelve months, and Chuna, 16, and Abram, 10, were left.",
+   "namedAfter": {
+    "people": [
+     "moszek-majer-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "szlama-dawid-wurcel",
@@ -2334,7 +2412,13 @@
     "AJPN, arrests in Toulouse",
     "US Holocaust Memorial Museum names database"
    ],
-   "note": "A leather worker in Paris who had studied to be a rabbi. Second cousin of Chiel Hersz. He married Gitla Treismann, born in Warsaw in 1871. They left Poland in 1905. Arrested in Toulouse on 25 May 1944 and deported from Drancy on 30 June with his wife, his daughter Blanche and her baby."
+   "note": "A leather worker in Paris who had studied to be a rabbi. Second cousin of Chiel Hersz. He married Gitla Treismann, born in Warsaw in 1871. They left Poland in 1905. Arrested in Toulouse on 25 May 1944 and deported from Drancy on 30 June with his wife, his daughter Blanche and her baby.",
+   "namedAfter": {
+    "people": [
+     "moshe-asher-zelig-tygel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "esther-tygel",
@@ -2476,7 +2560,13 @@
    "sources": [
     "Warsaw births 1826, no. 191"
    ],
-   "note": "He lived three days."
+   "note": "He lived three days.",
+   "namedAfter": {
+    "people": [
+     "majer-kolmajster"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "jta-laia-epsztajn",
@@ -2827,7 +2917,13 @@
    "sources": [
     "Gravestone register, Okopowa cemetery"
    ],
-   "note": "Pinkus’s brother. He lies in the Okopowa cemetery, section 77."
+   "note": "Pinkus’s brother. He lies in the Okopowa cemetery, section 77.",
+   "namedAfter": {
+    "people": [
+     "izrael-tygel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "bajla-tygel",
@@ -3095,7 +3191,13 @@
    "sources": [
     "Łódź registration cards"
    ],
-   "note": "Szlama Dawid’s son. He carried his grandfather’s name."
+   "note": "Szlama Dawid’s son. He carried his grandfather’s name.",
+   "namedAfter": {
+    "people": [
+     "berek-izrael-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "mojsze-majer-wurcel",
@@ -3111,7 +3213,13 @@
     "Łódź cemetery register",
     "US Holocaust Memorial Museum, names database, record 6297342"
    ],
-   "note": "Szlama Dawid’s son, a labourer. He died at 19 at Bleigasse 9. His grave is listed in section P IV, no. 322."
+   "note": "Szlama Dawid’s son, a labourer. He died at 19 at Bleigasse 9. His grave is listed in section P IV, no. 322.",
+   "namedAfter": {
+    "people": [
+     "moszek-majer-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "liba-epsztajn",
@@ -3127,7 +3235,13 @@
    "sources": [
     "Stryków marriages 1861 (index)"
    ],
-   "note": "Michał’s sister, named after her grandmother. She married Szmerel Olszer."
+   "note": "Michał’s sister, named after her grandmother. She married Szmerel Olszer.",
+   "namedAfter": {
+    "people": [
+     "liba"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "lewek-epsztajn",
@@ -3297,7 +3411,13 @@
    "sources": [
     "Stryków births 1857 (index)"
    ],
-   "note": "Michał’s brother."
+   "note": "Michał’s brother.",
+   "namedAfter": {
+    "people": [
+     "faywie-pomeranc"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "estera-malka-epsztajn",
@@ -3313,7 +3433,13 @@
    "sources": [
     "Stryków deaths 1860 (index)"
    ],
-   "note": "Michał’s sister."
+   "note": "Michał’s sister.",
+   "namedAfter": {
+    "people": [
+     "malka-pomeranc"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "abram-fabian",
@@ -3329,7 +3455,13 @@
    "sources": [
     "Mława births 1860, no. 58"
    ],
-   "note": "Icek’s elder brother, named after Perla’s father."
+   "note": "Icek’s elder brother, named after Perla’s father.",
+   "namedAfter": {
+    "people": [
+     "abraham-jozef-rosen"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "beniamin-rosen",
@@ -3562,7 +3694,13 @@
    "sources": [
     "Family tree on Geni"
    ],
-   "note": "Binem’s son."
+   "note": "Binem’s son.",
+   "namedAfter": {
+    "people": [
+     "moszek-majer-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "mojsiej-wurcel",
@@ -3583,7 +3721,13 @@
     "Radomsko births 1876, no. 110 (JRI-Poland index)",
     "Auschwitz death register 32679/1942 (Yad Vashem)"
    ],
-   "note": "Binem’s son, so a first cousin of Abram. He married Blima Przechocka and was the father of Hercel, Fajwel and Hanelah. The tree on Geni places him in Belgium and gives him four children. His granddaughter Bluma confirms Belgium: in 1957 he brought Hercel and Mariam there, and a photo shows him in Brussels that year. His birth is indexed in Radomsko in 1876, not 1874."
+   "note": "Binem’s son, so a first cousin of Abram. He married Blima Przechocka and was the father of Hercel, Fajwel and Hanelah. The tree on Geni places him in Belgium and gives him four children. His granddaughter Bluma confirms Belgium: in 1957 he brought Hercel and Mariam there, and a photo shows him in Brussels that year. His birth is indexed in Radomsko in 1876, not 1874.",
+   "namedAfter": {
+    "people": [
+     "moszek-majer-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "hercel-wurcel",
@@ -3642,7 +3786,13 @@
     "Boston Globe, 18 October 2008",
     "Yad Vashem 14499806"
    ],
-   "note": "Hercel’s daughter, named after his mother Blima. Hidden on farms, then in the Częstochowa camp. Flown to England in August 1945 with “the Boys”. Married Binem Urbas at Föhrenwald and settled near Boston. She recorded her story in 1996."
+   "note": "Hercel’s daughter, named after his mother Blima. Hidden on farms, then in the Częstochowa camp. Flown to England in August 1945 with “the Boys”. Married Binem Urbas at Föhrenwald and settled near Boston. She recorded her story in 1996.",
+   "namedAfter": {
+    "people": [
+     "blima-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "hanelah-wurcel-zomberk",
@@ -3689,7 +3839,13 @@
    "sources": [
     "Radomsko residents 1939 (CRARG)"
    ],
-   "note": "A painter, 19 in 1939, living with Herszlik at Reymonta 20. Very probably his son, named after old Binem, who died in February 1920."
+   "note": "A painter, 19 in 1939, living with Herszlik at Reymonta 20. Very probably his son, named after old Binem, who died in February 1920.",
+   "namedAfter": {
+    "people": [
+     "binem-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "fajwel-wurcel",
@@ -3896,7 +4052,13 @@
     "Łódź births 1923",
     "US Holocaust Memorial Museum, names database, record 2018787"
    ],
-   "note": "Szlama Dawid’s daughter, named after her grandmother. Very probably the mother of little Hena. In the ghetto she brought up a younger sister too. Her fate is not known."
+   "note": "Szlama Dawid’s daughter, named after her grandmother. Very probably the mother of little Hena. In the ghetto she brought up a younger sister too. Her fate is not known.",
+   "namedAfter": {
+    "people": [
+     "mirla-grundman"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "berek-gellade",
@@ -3911,7 +4073,13 @@
    "sources": [
     "US Holocaust Memorial Museum, names database, record 8215634"
    ],
-   "note": "Bina’s son. He survived, and registered in Warsaw on 4 August 1945. Before the war he lived on Ogrodowa Street."
+   "note": "Bina’s son. He survived, and registered in Warsaw on 4 August 1945. Before the war he lived on Ogrodowa Street.",
+   "namedAfter": {
+    "people": [
+     "berek-izrael-wurcel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "a-baby-boy",
@@ -3994,7 +4162,13 @@
     "Swiss Federal Archives, file N06348",
     "USC Shoah Foundation, interview 41884, index"
    ],
-   "note": "Chana Lea’s son, and the only one of her children known to have lived. He got through to Switzerland, landed in Palestine on 11 September 1945, and later lived in Bnei Brak with his wife Yaffa. His cousin Zvi Tyberg names him and shows his photo from the 1960s. That Salomon and Shmuel are one person is as good as certain, but not written on any paper found so far. His own story is still missing."
+   "note": "Chana Lea’s son, and the only one of her children known to have lived. He got through to Switzerland, landed in Palestine on 11 September 1945, and later lived in Bnei Brak with his wife Yaffa. His cousin Zvi Tyberg names him and shows his photo from the 1960s. That Salomon and Shmuel are one person is as good as certain, but not written on any paper found so far. His own story is still missing.",
+   "namedAfter": {
+    "people": [
+     "schmoul-wielkobroda"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "dawid-wurcel",
