@@ -29,7 +29,13 @@
    ],
    "certainty": "From the family and earlier research",
    "sources": [],
-   "note": "Joins the Wurcel and Tygel lines."
+   "note": "Joins the Wurcel and Tygel lines.",
+   "namedAfter": {
+    "people": [
+     "avrom-aron-tygel"
+    ],
+    "certainty": "Probable, from names and dates"
+   }
   },
   {
    "id": "osnat-hogeg",
